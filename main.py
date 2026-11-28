@@ -1,15 +1,22 @@
 """
 main.py — Menu de consultas de la Plataforma de Reservaciones de Viajes.
 
+Al iniciar la sesion se pide el email del usuario y se guarda en la variable
+global users_email_session, que se envia como parametro a cada consulta.
+
 Por ahora el menu solo muestra que datos pedira cada opcion y que consultas
 ejecutara. La logica se implementara despues.
 """
+
+# Email del usuario que inicia la aplicación (usuario que entra al menú).
+# Se captura y guarda al principio.
+users_email_session = None
 
 MENU = [
     {
         "title": "Mi actividad de búsqueda",
         "description": "Revisa qué has buscado, cuándo y hacia dónde.",
-        "inputs": ["user_id", "fecha (para la actividad de un día)", "destino (opcional)"],
+        "inputs": ["fecha (para la actividad de un día)", "destino (opcional)"],
         "queries": [
             ("C1", "Historial de búsquedas del usuario, de la más reciente a la más antigua"),
             ("C2", "Búsquedas de vuelos hacia un destino"),
@@ -18,7 +25,7 @@ MENU = [
     {
         "title": "Mis reservaciones",
         "description": "Consulta tus reservaciones, hoteles y cancelaciones, y el detalle de cualquiera de ellas.",
-        "inputs": ["user_id", "id de vuelo o de reserva de hotel (para ver el detalle)"],
+        "inputs": ["id de vuelo o de reserva de hotel (para ver el detalle)"],
         "queries": [
             ("C6", "Reservaciones del usuario ordenadas por precio"),
             ("C8", "Historial de hoteles reservados"),
@@ -42,7 +49,7 @@ MENU = [
     {
         "title": "Hoteles",
         "description": "Descubre hoteles de una ciudad recomendados por tus amigos y consulta su información.",
-        "inputs": ["user_id", "ciudad", "hotel elegido"],
+        "inputs": ["ciudad", "hotel elegido"],
         "queries": [
             ("D7", "Hoteles de la ciudad recomendados por amigos (calificación de 4 o más)"),
             ("M4", "Información completa del hotel elegido"),
@@ -54,7 +61,7 @@ MENU = [
     {
         "title": "Descubrir destinos",
         "description": "Recomendaciones de destinos y atracciones según tus intereses y tus amigos.",
-        "inputs": ["user_id", "destino de referencia"],
+        "inputs": ["destino de referencia"],
         "queries": [
             ("D2", "Destinos recomendados por amigos"),
             ("D4", "Destinos de interés con vuelo directo desde tu ciudad"),
@@ -66,7 +73,6 @@ MENU = [
     {
         "title": "Viajeros y conectividad",
         "description": "Conecta con viajeros afines y conoce las ciudades mejor conectadas.",
-        "inputs": ["user_id"],
         "queries": [
             ("D5", "Sugerencia de viajeros para conectar"),
             ("D6", "Ciudades con mayor conectividad aérea"),
@@ -77,19 +83,29 @@ MENU = [
 DB_NAMES = {"C": "Cassandra", "M": "MongoDB", "D": "Dgraph"}
 
 
-def print_menu():
+def ask_session_email():
+    """Pide el email del usuario hasta que capture uno y lo regresa."""
+    while True:
+        email = input("Ingresa tu email para iniciar sesión: ").strip()
+        if email:
+            return email
+        print("El email no puede estar vacío, intenta de nuevo.")
+
+def print_menu(user_email):
     print("\n" + "=" * 60)
     print("  PLATAFORMA DE RESERVACIONES DE VIAJES")
+    print(f"  Bienvenido, {user_email}")
     print("=" * 60)
     for i, option in enumerate(MENU, start=1):
         print(f"  {i}. {option['title']}")
     print("  0. Salir")
 
 
-def show_option(option):
+def show_option(option, user_email):
     print(f"\n--- {option['title']} ---")
     print(option["description"])
-    print("\nDatos que se pedirán: " + ", ".join(option["inputs"]))
+    print(f"\nUsuario de la sesión: {user_email}")
+    print("Datos que se pedirán: " + (", ".join(option["inputs"]) or "ninguno adicional"))
     print("Consultas que se ejecutarán:")
     for key, name in option["queries"]:
         print(f"  [{DB_NAMES[key[0]]:<9} {key}] {name}")
@@ -97,8 +113,11 @@ def show_option(option):
 
 
 def main():
+    global users_email_session
+    users_email_session = ask_session_email()
+
     while True:
-        print_menu()
+        print_menu(users_email_session)
         choice = input("\nSelecciona una opción: ").strip()
 
         if choice == "0":
@@ -108,8 +127,7 @@ def main():
             print("Opción no válida, intenta de nuevo.")
             continue
 
-        show_option(MENU[int(choice) - 1])
-
+        show_option(MENU[int(choice) - 1], users_email_session)
 
 if __name__ == "__main__":
     main()
