@@ -8,6 +8,10 @@ Por ahora el menu solo muestra que datos pedira cada opcion y que consultas
 ejecutara. La logica se implementara despues.
 """
 
+import sys
+from pymongo.errors import PyMongoError
+from connect import get_mongo_db
+
 # Email del usuario que inicia la aplicación (usuario que entra al menú).
 # Se captura y guarda al principio.
 users_email_session = None
@@ -83,13 +87,36 @@ MENU = [
 DB_NAMES = {"C": "Cassandra", "M": "MongoDB", "D": "Dgraph"}
 
 
+def find_session_user(db, user_email):
+    """Busca el email en la colección users de MongoDB. Regresa el usuario o None si no existe."""
+    return db.users.find_one({"user_email": user_email}, {"_id": 0, "user_email": 1, "user_name": 1})
+
+
 def ask_session_email():
-    """Pide el email del usuario hasta que capture uno y lo regresa."""
-    while True:
-        email = input("Ingresa tu email para iniciar sesión: ").strip()
-        if email:
-            return email
-        print("El email no puede estar vacío, intenta de nuevo.")
+    """Pide el email hasta que capture uno registrado en MongoDB y lo regresa."""
+    try:
+        client, db = get_mongo_db()
+    except PyMongoError:
+        print("No se pudo conectar a MongoDB para validar el usuario.")
+        print("Levanta las bases de datos con: python connect.py --up")
+        sys.exit(1)
+
+    try:
+        while True:
+            email = input("Ingresa tu email para iniciar sesión: ").strip().lower()
+            if not email:
+                print("El email no puede estar vacío, intenta de nuevo.")
+                continue
+            user = find_session_user(db, email)
+            if user:
+                print(f"\nHola, {user['user_name']}.")
+                return email
+            print("No hay ningún usuario registrado con ese email, intenta de nuevo.")
+    except PyMongoError:
+        print("Se perdió la conexión con MongoDB al validar el usuario.")
+        sys.exit(1)
+    finally:
+        client.close()
 
 def print_menu(user_email):
     print("\n" + "=" * 60)
