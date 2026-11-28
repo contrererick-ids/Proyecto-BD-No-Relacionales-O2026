@@ -8,6 +8,10 @@ Por ahora el menu solo muestra que datos pedira cada opcion y que consultas
 ejecutara. La logica se implementara despues.
 """
 
+import sys
+from pymongo.errors import PyMongoError
+from connect import get_mongo_db
+
 # Email del usuario que inicia la aplicación (usuario que entra al menú).
 # Se captura y guarda al principio.
 users_email_session = None
@@ -24,23 +28,23 @@ MENU = [
     },
     {
         "title": "Mis reservaciones",
-        "description": "Consulta tus reservaciones, hoteles y cancelaciones, y el detalle de cualquiera de ellas.",
-        "inputs": ["id de vuelo o de reserva de hotel (para ver el detalle)"],
+        "description": "Consulta tus reservaciones, hoteles y cancelaciones, y el detalle de un vuelo o una reserva de hotel tuyos.",
+        "inputs": ["id de vuelo (lo ves en el detalle de tu itinerario) o id de reserva de hotel"],
         "queries": [
             ("C6", "Reservaciones del usuario ordenadas por precio"),
             ("C8", "Historial de hoteles reservados"),
             ("C3", "Reservaciones canceladas"),
-            ("M2", "Detalle de un vuelo"),
+            ("M2", "Detalle de un vuelo reservado"),
             ("M3", "Detalle de una reserva de hotel"),
         ],
     },
     {
-        "title": "Itinerarios y paquetes",
-        "description": "Busca itinerarios por presupuesto o ciudad, revisa uno a detalle o compara varios.",
+        "title": "Mis itinerarios",
+        "description": "Busca los itinerarios que has contratado por presupuesto o ciudad, revisa uno a detalle o compara varios.",
         "inputs": ["rango de precios", "ciudad", "uno o más ids de itinerario"],
         "queries": [
-            ("M5", "Itinerarios dentro de un rango de precios"),
-            ("M8", "Itinerarios que incluyen una ciudad"),
+            ("M5", "Mis itinerarios dentro de un rango de precios"),
+            ("M8", "Mis itinerarios que incluyen una ciudad"),
             ("M1", "Detalle de un itinerario"),
             ("M6", "Resumen de días, noches y horas de vuelo del itinerario"),
             ("M7", "Resumen y costos totales de varios itinerarios"),
@@ -49,7 +53,7 @@ MENU = [
     {
         "title": "Hoteles",
         "description": "Descubre hoteles de una ciudad recomendados por tus amigos y consulta su información.",
-        "inputs": ["ciudad", "hotel elegido"],
+        "inputs": ["ciudad", "nombre del hotel elegido"],
         "queries": [
             ("D7", "Hoteles de la ciudad recomendados por amigos (calificación de 4 o más)"),
             ("M4", "Información completa del hotel elegido"),
@@ -83,13 +87,36 @@ MENU = [
 DB_NAMES = {"C": "Cassandra", "M": "MongoDB", "D": "Dgraph"}
 
 
+def find_session_user(db, user_email):
+    """Busca el email en la colección users de MongoDB. Regresa el usuario o None si no existe."""
+    return db.users.find_one({"user_email": user_email}, {"_id": 0, "user_email": 1, "user_name": 1})
+
+
 def ask_session_email():
-    """Pide el email del usuario hasta que capture uno y lo regresa."""
-    while True:
-        email = input("Ingresa tu email para iniciar sesión: ").strip()
-        if email:
-            return email
-        print("El email no puede estar vacío, intenta de nuevo.")
+    """Pide el email hasta que capture uno registrado en MongoDB y lo regresa."""
+    try:
+        client, db = get_mongo_db()
+    except PyMongoError:
+        print("No se pudo conectar a MongoDB para validar el usuario.")
+        print("Levanta las bases de datos con: python connect.py --up")
+        sys.exit(1)
+
+    try:
+        while True:
+            email = input("Ingresa tu email para iniciar sesión: ").strip().lower()
+            if not email:
+                print("El email no puede estar vacío, intenta de nuevo.")
+                continue
+            user = find_session_user(db, email)
+            if user:
+                print(f"\nHola, {user['user_name']}.")
+                return email
+            print("No hay ningún usuario registrado con ese email, intenta de nuevo.")
+    except PyMongoError:
+        print("Se perdió la conexión con MongoDB al validar el usuario.")
+        sys.exit(1)
+    finally:
+        client.close()
 
 def print_menu(user_email):
     print("\n" + "=" * 60)
