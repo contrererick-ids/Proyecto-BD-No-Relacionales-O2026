@@ -1,0 +1,439 @@
+[
+  {
+    "destination_id": "D01",
+    "destination_name": "Cancún",
+    "country": "México",
+    "categories": [
+      "CAT01",
+      "CAT06",
+      "CAT07"
+    ],
+    "served_by": "C03"
+  },
+  {
+    "destination_id": "D02",
+    "destination_name": "Tulum",
+    "country": "México",
+    "categories": [
+      "CAT01",
+      "CAT08",
+      "CAT05"
+    ],
+    "served_by": "C03"
+  },
+  {
+    "destination_id": "D03",
+    "destination_name": "Playa del Carmen",
+    "country": "México",
+    "categories": [
+      "CAT01",
+      "CAT06",
+      "CAT04"
+    ],
+    "served_by": "C03"
+  },
+  {
+    "destination_id": "D04",
+    "destination_name": "Holbox",
+    "country": "México",
+    "categories": [
+      "CAT01",
+      "CAT05"
+    ],
+    "served_by": "C03"
+  },
+  {
+    "destination_id": "D05",
+    "destination_name": "Puerto Vallarta",
+    "country": "México",
+    "categories": [
+      "CAT01",
+      "CAT04",
+      "CAT06"
+    ],
+    "served_by": "C05"
+  },
+  {
+    "destination_id": "D06",
+    "destination_name": "Riviera Nayarit",
+    "country": "México",
+    "categories": [
+      "CAT01",
+      "CAT05",
+      "CAT03"
+    ],
+    "served_by": "C05"
+  },
+  {
+    "destination_id": "D07",
+    "destination_name": "Los Cabos",
+    "country": "México",
+    "categories": [
+      "CAT01",
+      "CAT03",
+      "CAT06"
+    ],
+    "served_by": "C06"
+  },
+  {
+    "destination_id": "D08",
+    "destination_name": "Oaxaca",
+    "country": "México",
+    "categories": [
+      "CAT02",
+      "CAT04",
+      "CAT08"
+    ],
+    "served_by": "C07"
+  },
+  {
+    "destination_id": "D09",
+    "destination_name": "Mérida",
+    "country": "México",
+    "categories": [
+      "CAT02",
+      "CAT08",
+      "CAT04"
+    ],
+    "served_by": "C08"
+  },
+  {
+    "destination_id": "D10",
+    "destination_name": "Chichén Itzá",
+    "country": "México",
+    "categories": [
+      "CAT08",
+      "CAT02"
+    ],
+    "served_by": "C08"
+  },
+  {
+    "destination_id": "D11",
+    "destination_name": "Ciudad de México",
+    "country": "México",
+    "categories": [
+      "CAT02",
+      "CAT04",
+      "CAT08",
+      "CAT07"
+    ],
+    "served_by": "C02"
+  },
+  {
+    "destination_id": "D12",
+    "destination_name": "Teotihuacán",
+    "country": "México",
+    "categories": [
+      "CAT08",
+      "CAT02",
+      "CAT03"
+    ],
+    "served_by": "C02"
+  },
+  {
+    "destination_id": "D13",
+    "destination_name": "Guadalajara",
+    "country": "México",
+    "categories": [
+      "CAT02",
+      "CAT04",
+      "CAT06"
+    ],
+    "served_by": "C01"
+  },
+  {
+    "destination_id": "D14",
+    "destination_name": "Tequila",
+    "country": "México",
+    "categories": [
+      "CAT02",
+      "CAT04",
+      "CAT08"
+    ],
+    "served_by": "C01"
+  },
+  {
+    "destination_id": "D15",
+    "destination_name": "San Cristóbal de las Casas",
+    "country": "México",
+    "categories": [
+      "CAT02",
+      "CAT05",
+      "CAT08"
+    ],
+    "served_by": "C10"
+  },
+  {
+    "destination_id": "D16",
+    "destination_name": "Cañón del Sumidero",
+    "country": "México",
+    "categories": [
+      "CAT05",
+      "CAT03"
+    ],
+    "served_by": "C10"
+  },
+  {
+    "destination_id": "D17",
+    "destination_name": "Huatulco",
+    "country": "México",
+    "categories": [
+      "CAT01",
+      "CAT05"
+    ],
+    "served_by": "C11"
+  },
+  {
+    "destination_id": "D18",
+    "destination_name": "Valle de Guadalupe",
+    "country": "México",
+    "categories": [
+      "CAT04",
+      "CAT05"
+    ],
+    "served_by": "C09"
+  },
+  {
+    "destination_id": "D19",
+    "destination_name": "Nueva York",
+    "country": "Estados Unidos",
+    "categories": [
+      "CAT02",
+      "CAT07",
+      "CAT04",
+      "CAT06"
+    ],
+    "served_by": "C12"
+  },
+  {
+    "destination_id": "D20",
+    "destination_name": "Los Ángeles",
+    "country": "Estados Unidos",
+    "categories": [
+      "CAT01",
+      "CAT07",
+      "CAT06"
+    ],
+    "served_by": "C13"
+  },
+  {
+    "destination_id": "D21",
+    "destination_name": "Miami",
+    "country": "Estados Unidos",
+    "categories": [
+      "CAT01",
+      "CAT06",
+      "CAT07"
+    ],
+    "served_by": "C14"
+  },
+  {
+    "destination_id": "D22",
+    "destination_name": "Chicago",
+    "country": "Estados Unidos",
+    "categories": [
+      "CAT02",
+      "CAT04"
+    ],
+    "served_by": "C15"
+  },
+  {
+    "destination_id": "D23",
+    "destination_name": "San Francisco",
+    "country": "Estados Unidos",
+    "categories": [
+      "CAT02",
+      "CAT04",
+      "CAT05"
+    ],
+    "served_by": "C16"
+  },
+  {
+    "destination_id": "D24",
+    "destination_name": "Madrid",
+    "country": "España",
+    "categories": [
+      "CAT02",
+      "CAT04",
+      "CAT08",
+      "CAT06"
+    ],
+    "served_by": "C17"
+  },
+  {
+    "destination_id": "D25",
+    "destination_name": "Barcelona",
+    "country": "España",
+    "categories": [
+      "CAT01",
+      "CAT02",
+      "CAT04",
+      "CAT06"
+    ],
+    "served_by": "C18"
+  },
+  {
+    "destination_id": "D26",
+    "destination_name": "París",
+    "country": "Francia",
+    "categories": [
+      "CAT02",
+      "CAT08",
+      "CAT04",
+      "CAT07"
+    ],
+    "served_by": "C19"
+  },
+  {
+    "destination_id": "D27",
+    "destination_name": "Roma",
+    "country": "Italia",
+    "categories": [
+      "CAT08",
+      "CAT02",
+      "CAT04"
+    ],
+    "served_by": "C20"
+  },
+  {
+    "destination_id": "D28",
+    "destination_name": "Londres",
+    "country": "Reino Unido",
+    "categories": [
+      "CAT02",
+      "CAT08",
+      "CAT07"
+    ],
+    "served_by": "C21"
+  },
+  {
+    "destination_id": "D29",
+    "destination_name": "Lisboa",
+    "country": "Portugal",
+    "categories": [
+      "CAT02",
+      "CAT04",
+      "CAT08"
+    ],
+    "served_by": "C22"
+  },
+  {
+    "destination_id": "D30",
+    "destination_name": "Ámsterdam",
+    "country": "Países Bajos",
+    "categories": [
+      "CAT02",
+      "CAT06",
+      "CAT08"
+    ],
+    "served_by": "C23"
+  },
+  {
+    "destination_id": "D31",
+    "destination_name": "Bogotá",
+    "country": "Colombia",
+    "categories": [
+      "CAT02",
+      "CAT04"
+    ],
+    "served_by": "C24"
+  },
+  {
+    "destination_id": "D32",
+    "destination_name": "Cartagena",
+    "country": "Colombia",
+    "categories": [
+      "CAT01",
+      "CAT08",
+      "CAT02"
+    ],
+    "served_by": "C25"
+  },
+  {
+    "destination_id": "D33",
+    "destination_name": "Lima",
+    "country": "Perú",
+    "categories": [
+      "CAT04",
+      "CAT02",
+      "CAT08"
+    ],
+    "served_by": "C26"
+  },
+  {
+    "destination_id": "D34",
+    "destination_name": "Machu Picchu",
+    "country": "Perú",
+    "categories": [
+      "CAT08",
+      "CAT03",
+      "CAT05"
+    ],
+    "served_by": "C27"
+  },
+  {
+    "destination_id": "D35",
+    "destination_name": "Cusco",
+    "country": "Perú",
+    "categories": [
+      "CAT02",
+      "CAT08",
+      "CAT03"
+    ],
+    "served_by": "C27"
+  },
+  {
+    "destination_id": "D36",
+    "destination_name": "Buenos Aires",
+    "country": "Argentina",
+    "categories": [
+      "CAT02",
+      "CAT04",
+      "CAT06"
+    ],
+    "served_by": "C28"
+  },
+  {
+    "destination_id": "D37",
+    "destination_name": "Río de Janeiro",
+    "country": "Brasil",
+    "categories": [
+      "CAT01",
+      "CAT06",
+      "CAT05"
+    ],
+    "served_by": "C29"
+  },
+  {
+    "destination_id": "D38",
+    "destination_name": "Tokio",
+    "country": "Japón",
+    "categories": [
+      "CAT02",
+      "CAT04",
+      "CAT07"
+    ],
+    "served_by": "C30"
+  },
+  {
+    "destination_id": "D39",
+    "destination_name": "Cumbres de Monterrey",
+    "country": "México",
+    "categories": [
+      "CAT03",
+      "CAT05"
+    ],
+    "served_by": "C04"
+  },
+  {
+    "destination_id": "D40",
+    "destination_name": "Isla Mujeres",
+    "country": "México",
+    "categories": [
+      "CAT01",
+      "CAT05",
+      "CAT04"
+    ],
+    "served_by": "C03"
+  }
+]

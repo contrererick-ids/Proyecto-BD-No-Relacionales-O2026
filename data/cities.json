@@ -1,0 +1,242 @@
+[
+  {
+    "city_id": "C01",
+    "city_name": "Guadalajara",
+    "country": "México",
+    "region": "MX",
+    "lat": 20.67,
+    "lon": -103.35
+  },
+  {
+    "city_id": "C02",
+    "city_name": "Ciudad de México",
+    "country": "México",
+    "region": "MX",
+    "lat": 19.43,
+    "lon": -99.13
+  },
+  {
+    "city_id": "C03",
+    "city_name": "Cancún",
+    "country": "México",
+    "region": "MX",
+    "lat": 21.16,
+    "lon": -86.85
+  },
+  {
+    "city_id": "C04",
+    "city_name": "Monterrey",
+    "country": "México",
+    "region": "MX",
+    "lat": 25.69,
+    "lon": -100.32
+  },
+  {
+    "city_id": "C05",
+    "city_name": "Puerto Vallarta",
+    "country": "México",
+    "region": "MX",
+    "lat": 20.65,
+    "lon": -105.23
+  },
+  {
+    "city_id": "C06",
+    "city_name": "Los Cabos",
+    "country": "México",
+    "region": "MX",
+    "lat": 23.06,
+    "lon": -109.7
+  },
+  {
+    "city_id": "C07",
+    "city_name": "Oaxaca",
+    "country": "México",
+    "region": "MX",
+    "lat": 17.07,
+    "lon": -96.73
+  },
+  {
+    "city_id": "C08",
+    "city_name": "Mérida",
+    "country": "México",
+    "region": "MX",
+    "lat": 20.97,
+    "lon": -89.62
+  },
+  {
+    "city_id": "C09",
+    "city_name": "Tijuana",
+    "country": "México",
+    "region": "MX",
+    "lat": 32.51,
+    "lon": -117.04
+  },
+  {
+    "city_id": "C10",
+    "city_name": "Tuxtla Gutiérrez",
+    "country": "México",
+    "region": "MX",
+    "lat": 16.75,
+    "lon": -93.12
+  },
+  {
+    "city_id": "C11",
+    "city_name": "Huatulco",
+    "country": "México",
+    "region": "MX",
+    "lat": 15.77,
+    "lon": -96.13
+  },
+  {
+    "city_id": "C12",
+    "city_name": "Nueva York",
+    "country": "Estados Unidos",
+    "region": "US",
+    "lat": 40.71,
+    "lon": -74.01
+  },
+  {
+    "city_id": "C13",
+    "city_name": "Los Ángeles",
+    "country": "Estados Unidos",
+    "region": "US",
+    "lat": 34.05,
+    "lon": -118.24
+  },
+  {
+    "city_id": "C14",
+    "city_name": "Miami",
+    "country": "Estados Unidos",
+    "region": "US",
+    "lat": 25.76,
+    "lon": -80.19
+  },
+  {
+    "city_id": "C15",
+    "city_name": "Chicago",
+    "country": "Estados Unidos",
+    "region": "US",
+    "lat": 41.88,
+    "lon": -87.63
+  },
+  {
+    "city_id": "C16",
+    "city_name": "San Francisco",
+    "country": "Estados Unidos",
+    "region": "US",
+    "lat": 37.77,
+    "lon": -122.42
+  },
+  {
+    "city_id": "C17",
+    "city_name": "Madrid",
+    "country": "España",
+    "region": "EU",
+    "lat": 40.42,
+    "lon": -3.7
+  },
+  {
+    "city_id": "C18",
+    "city_name": "Barcelona",
+    "country": "España",
+    "region": "EU",
+    "lat": 41.39,
+    "lon": 2.17
+  },
+  {
+    "city_id": "C19",
+    "city_name": "París",
+    "country": "Francia",
+    "region": "EU",
+    "lat": 48.86,
+    "lon": 2.35
+  },
+  {
+    "city_id": "C20",
+    "city_name": "Roma",
+    "country": "Italia",
+    "region": "EU",
+    "lat": 41.9,
+    "lon": 12.5
+  },
+  {
+    "city_id": "C21",
+    "city_name": "Londres",
+    "country": "Reino Unido",
+    "region": "EU",
+    "lat": 51.51,
+    "lon": -0.13
+  },
+  {
+    "city_id": "C22",
+    "city_name": "Lisboa",
+    "country": "Portugal",
+    "region": "EU",
+    "lat": 38.72,
+    "lon": -9.14
+  },
+  {
+    "city_id": "C23",
+    "city_name": "Ámsterdam",
+    "country": "Países Bajos",
+    "region": "EU",
+    "lat": 52.37,
+    "lon": 4.9
+  },
+  {
+    "city_id": "C24",
+    "city_name": "Bogotá",
+    "country": "Colombia",
+    "region": "SA",
+    "lat": 4.71,
+    "lon": -74.07
+  },
+  {
+    "city_id": "C25",
+    "city_name": "Cartagena",
+    "country": "Colombia",
+    "region": "SA",
+    "lat": 10.39,
+    "lon": -75.48
+  },
+  {
+    "city_id": "C26",
+    "city_name": "Lima",
+    "country": "Perú",
+    "region": "SA",
+    "lat": -12.05,
+    "lon": -77.04
+  },
+  {
+    "city_id": "C27",
+    "city_name": "Cusco",
+    "country": "Perú",
+    "region": "SA",
+    "lat": -13.53,
+    "lon": -71.97
+  },
+  {
+    "city_id": "C28",
+    "city_name": "Buenos Aires",
+    "country": "Argentina",
+    "region": "SA",
+    "lat": -34.6,
+    "lon": -58.38
+  },
+  {
+    "city_id": "C29",
+    "city_name": "Río de Janeiro",
+    "country": "Brasil",
+    "region": "SA",
+    "lat": -22.91,
+    "lon": -43.17
+  },
+  {
+    "city_id": "C30",
+    "city_name": "Tokio",
+    "country": "Japón",
+    "region": "AS",
+    "lat": 35.68,
+    "lon": 139.69
+  }
+]

@@ -1,0 +1,7390 @@
+[
+  {
+    "user_email": "manuel.lomeli98@gmail.com",
+    "user_name": "Manuel Lomeli",
+    "city_id": "C04",
+    "interests": [
+      "CAT04",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "andres.montanez65@yahoo.com",
+      "gustavo.gallegos24@hotmail.com",
+      "josecarlos.amador97@yahoo.com",
+      "karina.hernandes78@hotmail.com",
+      "nancy.jaramillo35@hotmail.com",
+      "yolanda.vaca16@hotmail.com"
+    ],
+    "visited": [
+      "D05",
+      "D28",
+      "D31"
+    ],
+    "visited_attractions": [
+      "A015",
+      "A017",
+      "A109",
+      "A110",
+      "A120"
+    ]
+  },
+  {
+    "user_email": "mayte.almanza3@hotmail.com",
+    "user_name": "Mayte Almanza",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT03"
+    ],
+    "friends": [
+      "armando.vera15@hotmail.com",
+      "estefania.posada41@yahoo.com",
+      "isabela.varela4@hotmail.com",
+      "perla.gil15@yahoo.com",
+      "sandra.tejada88@yahoo.com"
+    ],
+    "visited": [
+      "D03",
+      "D04",
+      "D05",
+      "D08",
+      "D12",
+      "D16",
+      "D21",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A007",
+      "A008",
+      "A009",
+      "A011",
+      "A016",
+      "A029",
+      "A041",
+      "A042",
+      "A060",
+      "A081",
+      "A147",
+      "A148",
+      "A149"
+    ]
+  },
+  {
+    "user_email": "gustavo.gallegos24@hotmail.com",
+    "user_name": "Gustavo Gallegos",
+    "city_id": "C27",
+    "interests": [
+      "CAT04",
+      "CAT07"
+    ],
+    "friends": [
+      "armando.vera15@hotmail.com",
+      "carolina.solis18@hotmail.com",
+      "cynthia.madrid83@hotmail.com",
+      "estefania.posada41@yahoo.com",
+      "juana.bahena34@yahoo.com",
+      "manuel.lomeli98@gmail.com",
+      "noemi.reynoso61@hotmail.com",
+      "socorro.tafoya33@gmail.com"
+    ],
+    "visited": [
+      "D14",
+      "D18",
+      "D33",
+      "D36",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A051",
+      "A054",
+      "A066",
+      "A068",
+      "A070",
+      "A127",
+      "A138",
+      "A144",
+      "A145",
+      "A146"
+    ]
+  },
+  {
+    "user_email": "conchita.barraza55@gmail.com",
+    "user_name": "Conchita Barraza",
+    "city_id": "C01",
+    "interests": [
+      "CAT03",
+      "CAT06"
+    ],
+    "friends": [
+      "amanda.olmos14@yahoo.com",
+      "carla.quezada21@hotmail.com",
+      "gustavo.montoya44@gmail.com",
+      "ignacio.alcantar93@gmail.com",
+      "isabela.varela4@hotmail.com",
+      "martin.amaya35@yahoo.com"
+    ],
+    "visited": [
+      "D07",
+      "D32",
+      "D34",
+      "D39",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A023",
+      "A025",
+      "A121",
+      "A129",
+      "A131",
+      "A148",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "bianca.centeno73@hotmail.com",
+    "user_name": "Bianca Centeno",
+    "city_id": "C10",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT05"
+    ],
+    "friends": [
+      "berta.galvez68@yahoo.com",
+      "dalia.vigil98@hotmail.com",
+      "eloisa.barreto51@gmail.com",
+      "emiliano.galvez65@yahoo.com",
+      "josecarlos.garcia42@yahoo.com",
+      "nancy.jaramillo35@hotmail.com",
+      "nicolas.barela77@yahoo.com",
+      "santiago.alcala99@yahoo.com"
+    ],
+    "visited": [
+      "D09",
+      "D16",
+      "D29",
+      "D30",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A031",
+      "A033",
+      "A059",
+      "A060",
+      "A061",
+      "A113",
+      "A114",
+      "A148",
+      "A150"
+    ]
+  },
+  {
+    "user_email": "gabino.cedillo43@gmail.com",
+    "user_name": "Gabino Cedillo",
+    "city_id": "C30",
+    "interests": [
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "gonzalo.preciado90@hotmail.com",
+      "humberto.soliz49@yahoo.com",
+      "vicente.delatorre49@yahoo.com",
+      "violeta.partida15@yahoo.com"
+    ],
+    "visited": [
+      "D03",
+      "D08",
+      "D25",
+      "D30"
+    ],
+    "visited_attractions": [
+      "A007",
+      "A029",
+      "A098",
+      "A114",
+      "A115"
+    ]
+  },
+  {
+    "user_email": "jos.galvez96@hotmail.com",
+    "user_name": "Jos Gálvez",
+    "city_id": "C17",
+    "interests": [
+      "CAT04",
+      "CAT05"
+    ],
+    "friends": [
+      "abel.carrasco30@gmail.com",
+      "adela.caldera22@yahoo.com",
+      "camilo.najera15@yahoo.com",
+      "catalina.torrez75@yahoo.com",
+      "irene.tejada46@yahoo.com",
+      "irma.lozano4@gmail.com",
+      "norma.covarrubias10@gmail.com",
+      "tania.hernadez38@gmail.com"
+    ],
+    "visited": [
+      "D21",
+      "D24",
+      "D27",
+      "D32",
+      "D33",
+      "D35",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A080",
+      "A094",
+      "A106",
+      "A123",
+      "A127",
+      "A132",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "liliana.ocasio47@gmail.com",
+    "user_name": "Liliana Ocasio",
+    "city_id": "C06",
+    "interests": [
+      "CAT03",
+      "CAT04"
+    ],
+    "friends": [
+      "benjamin.guerrero13@yahoo.com",
+      "gabino.velasquez98@hotmail.com",
+      "irene.regalado12@yahoo.com",
+      "isabela.najera7@gmail.com",
+      "natalia.zayas16@yahoo.com",
+      "socorro.tafoya33@gmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D12",
+      "D23",
+      "D29",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A002",
+      "A041",
+      "A042",
+      "A044",
+      "A045",
+      "A089",
+      "A112",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "irene.tejada46@yahoo.com",
+    "user_name": "Irene Tejada",
+    "city_id": "C11",
+    "interests": [
+      "CAT02",
+      "CAT05",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "frida.cardona83@gmail.com",
+      "isabel.sandoval72@yahoo.com",
+      "jos.galvez96@hotmail.com",
+      "luismanuel.carreon99@yahoo.com",
+      "salvador.bustos34@hotmail.com",
+      "sofia.olivas58@hotmail.com",
+      "sonia.montano64@yahoo.com"
+    ],
+    "visited": [
+      "D28",
+      "D33",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A108",
+      "A109",
+      "A125",
+      "A127",
+      "A147",
+      "A148",
+      "A149",
+      "A150"
+    ]
+  },
+  {
+    "user_email": "indira.ortiz13@gmail.com",
+    "user_name": "Indira Ortiz",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "amanda.olmos14@yahoo.com",
+      "armando.vera15@hotmail.com",
+      "esperanza.olvera45@gmail.com",
+      "linda.delrio51@gmail.com",
+      "sandra.tejada88@yahoo.com"
+    ],
+    "visited": [
+      "D01",
+      "D15",
+      "D16",
+      "D32",
+      "D36"
+    ],
+    "visited_attractions": [
+      "A002",
+      "A055",
+      "A059",
+      "A121",
+      "A122",
+      "A123",
+      "A124",
+      "A136",
+      "A137"
+    ]
+  },
+  {
+    "user_email": "santiago.alcala99@yahoo.com",
+    "user_name": "Santiago Alcala",
+    "city_id": "C10",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT04"
+    ],
+    "friends": [
+      "augusto.deanda16@hotmail.com",
+      "bianca.centeno73@hotmail.com",
+      "claudio.sanabria67@hotmail.com",
+      "dalia.vigil98@hotmail.com",
+      "eloisa.barreto51@gmail.com",
+      "jaqueline.armenta95@hotmail.com",
+      "pamela.orta49@yahoo.com",
+      "sonia.montano64@yahoo.com",
+      "violeta.amaya30@hotmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D07",
+      "D10",
+      "D12",
+      "D14",
+      "D16",
+      "D20",
+      "D31"
+    ],
+    "visited_attractions": [
+      "A007",
+      "A008",
+      "A025",
+      "A035",
+      "A042",
+      "A044",
+      "A051",
+      "A052",
+      "A054",
+      "A060",
+      "A061",
+      "A076",
+      "A077",
+      "A117",
+      "A120"
+    ]
+  },
+  {
+    "user_email": "vicente.delatorre49@yahoo.com",
+    "user_name": "Vicente de la Torre",
+    "city_id": "C30",
+    "interests": [
+      "CAT04",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "dolores.gallegos95@yahoo.com",
+      "elisa.arias36@yahoo.com",
+      "franciscojavier.aguayo58@gmail.com",
+      "gabino.cedillo43@gmail.com",
+      "juana.bahena34@yahoo.com",
+      "leonor.serna98@yahoo.com",
+      "miriam.aranda53@gmail.com"
+    ],
+    "visited": [
+      "D07",
+      "D17",
+      "D19",
+      "D26",
+      "D36"
+    ],
+    "visited_attractions": [
+      "A023",
+      "A026",
+      "A062",
+      "A071",
+      "A072",
+      "A100",
+      "A136"
+    ]
+  },
+  {
+    "user_email": "carolina.solis18@hotmail.com",
+    "user_name": "Carolina Solís",
+    "city_id": "C08",
+    "interests": [
+      "CAT01",
+      "CAT08"
+    ],
+    "friends": [
+      "alicia.arredondo96@gmail.com",
+      "berta.murillo18@yahoo.com",
+      "elisa.alba70@hotmail.com",
+      "gustavo.gallegos24@hotmail.com",
+      "nelly.cortez36@gmail.com",
+      "nicolas.barela77@yahoo.com",
+      "silvano.bernal4@gmail.com",
+      "veronica.guzman35@hotmail.com",
+      "virginia.casares67@yahoo.com"
+    ],
+    "visited": [
+      "D05",
+      "D07",
+      "D11",
+      "D14",
+      "D26",
+      "D32",
+      "D33",
+      "D35"
+    ],
+    "visited_attractions": [
+      "A016",
+      "A017",
+      "A024",
+      "A025",
+      "A026",
+      "A037",
+      "A039",
+      "A052",
+      "A102",
+      "A121",
+      "A122",
+      "A127",
+      "A133"
+    ]
+  },
+  {
+    "user_email": "alejandra.llamas22@hotmail.com",
+    "user_name": "Alejandra Llamas",
+    "city_id": "C09",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT05"
+    ],
+    "friends": [
+      "jaqueline.jasso55@hotmail.com",
+      "liliana.moreno39@yahoo.com",
+      "lorena.esparza68@gmail.com",
+      "nicolas.barela77@yahoo.com",
+      "raquel.duran19@gmail.com",
+      "rosario.saiz7@yahoo.com",
+      "veronica.guzman35@hotmail.com"
+    ],
+    "visited": [
+      "D09",
+      "D34",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A032",
+      "A128",
+      "A147",
+      "A149"
+    ]
+  },
+  {
+    "user_email": "israel.hidalgo16@gmail.com",
+    "user_name": "Israel Hidalgo",
+    "city_id": "C23",
+    "interests": [
+      "CAT02",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "catalina.santacruz73@hotmail.com",
+      "citlali.segovia20@yahoo.com",
+      "elena.holguin67@yahoo.com",
+      "ines.montero19@hotmail.com",
+      "yolanda.zarate87@gmail.com"
+    ],
+    "visited": [
+      "D23",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A088",
+      "A144"
+    ]
+  },
+  {
+    "user_email": "estefania.posada41@yahoo.com",
+    "user_name": "Estefanía Posada",
+    "city_id": "C27",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "gabino.velasquez98@hotmail.com",
+      "gerardo.maldonado13@hotmail.com",
+      "gustavo.gallegos24@hotmail.com",
+      "mayte.almanza3@hotmail.com",
+      "noemi.reynoso61@hotmail.com",
+      "salvador.bustos34@hotmail.com",
+      "uriel.jaimes34@hotmail.com"
+    ],
+    "visited": [
+      "D09",
+      "D15",
+      "D16",
+      "D18",
+      "D23",
+      "D30",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A031",
+      "A032",
+      "A033",
+      "A055",
+      "A056",
+      "A057",
+      "A058",
+      "A059",
+      "A060",
+      "A061",
+      "A066",
+      "A068",
+      "A089",
+      "A114",
+      "A144",
+      "A145"
+    ]
+  },
+  {
+    "user_email": "david.cortez92@hotmail.com",
+    "user_name": "David Cortez",
+    "city_id": "C17",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "alonso.anguiano52@gmail.com",
+      "clemente.ramon61@yahoo.com",
+      "josemaria.barrios33@yahoo.com",
+      "luisa.quintanilla42@yahoo.com",
+      "luz.jurado41@yahoo.com"
+    ],
+    "visited": [
+      "D04",
+      "D21",
+      "D35"
+    ],
+    "visited_attractions": [
+      "A010",
+      "A012",
+      "A013",
+      "A079",
+      "A081",
+      "A083",
+      "A134"
+    ]
+  },
+  {
+    "user_email": "rosario.saiz7@yahoo.com",
+    "user_name": "Rosario Saiz",
+    "city_id": "C09",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "agustin.manzanares93@hotmail.com",
+      "alejandra.llamas22@hotmail.com",
+      "alicia.arredondo96@gmail.com",
+      "georgina.quinones55@yahoo.com",
+      "gonzalo.peres58@yahoo.com",
+      "lorena.esparza68@gmail.com",
+      "mauro.cantu73@yahoo.com",
+      "minerva.mercado97@gmail.com",
+      "sandra.leiva24@gmail.com",
+      "veronica.guzman35@hotmail.com"
+    ],
+    "visited": [
+      "D06",
+      "D09",
+      "D24"
+    ],
+    "visited_attractions": [
+      "A021",
+      "A022",
+      "A031",
+      "A093",
+      "A094"
+    ]
+  },
+  {
+    "user_email": "pedro.rael99@yahoo.com",
+    "user_name": "Pedro Rael",
+    "city_id": "C01",
+    "interests": [
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "carla.moreno26@gmail.com",
+      "ines.paez72@gmail.com",
+      "luismiguel.gurule23@gmail.com",
+      "mauro.cantu73@yahoo.com",
+      "mayte.beltran14@hotmail.com",
+      "sandra.leiva24@gmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D05",
+      "D11",
+      "D15",
+      "D16",
+      "D29"
+    ],
+    "visited_attractions": [
+      "A008",
+      "A017",
+      "A037",
+      "A040",
+      "A055",
+      "A056",
+      "A057",
+      "A059",
+      "A113"
+    ]
+  },
+  {
+    "user_email": "concepcion.arenas63@yahoo.com",
+    "user_name": "Concepción Arenas",
+    "city_id": "C11",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "adela.caldera22@yahoo.com",
+      "arcelia.leal10@hotmail.com",
+      "gustavo.montoya44@gmail.com",
+      "luismanuel.carreon99@yahoo.com",
+      "violeta.partida15@yahoo.com",
+      "virginia.casares67@yahoo.com"
+    ],
+    "visited": [
+      "D10",
+      "D20"
+    ],
+    "visited_attractions": [
+      "A035",
+      "A036",
+      "A076",
+      "A077"
+    ]
+  },
+  {
+    "user_email": "georgina.bueno53@gmail.com",
+    "user_name": "Georgina Bueno",
+    "city_id": "C06",
+    "interests": [
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "claudio.sanabria67@hotmail.com",
+      "horacio.jimenez50@yahoo.com",
+      "ines.montero19@hotmail.com",
+      "irene.regalado12@yahoo.com",
+      "isabela.varela4@hotmail.com",
+      "sofia.paez22@hotmail.com"
+    ],
+    "visited": [
+      "D26",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A101",
+      "A149"
+    ]
+  },
+  {
+    "user_email": "perla.gil15@yahoo.com",
+    "user_name": "Perla Gil",
+    "city_id": "C01",
+    "interests": [
+      "CAT02",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "amanda.cazares38@hotmail.com",
+      "benjamin.guerrero13@yahoo.com",
+      "ivonne.pantoja16@hotmail.com",
+      "linda.mena80@yahoo.com",
+      "luismiguel.gurule23@gmail.com",
+      "mayte.almanza3@hotmail.com",
+      "minerva.mercado97@gmail.com",
+      "renato.gamboa96@gmail.com",
+      "wilfrido.ochoa64@gmail.com"
+    ],
+    "visited": [
+      "D11",
+      "D14",
+      "D20",
+      "D21",
+      "D32",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A037",
+      "A051",
+      "A075",
+      "A077",
+      "A078",
+      "A080",
+      "A081",
+      "A082",
+      "A083",
+      "A121",
+      "A123",
+      "A124",
+      "A144",
+      "A145"
+    ]
+  },
+  {
+    "user_email": "camilo.najera15@yahoo.com",
+    "user_name": "Camilo Nájera",
+    "city_id": "C24",
+    "interests": [
+      "CAT03",
+      "CAT05",
+      "CAT06",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "alonso.anguiano52@gmail.com",
+      "conchita.carranza25@hotmail.com",
+      "gabriela.quiroz4@hotmail.com",
+      "jos.galvez96@hotmail.com",
+      "juana.bahena34@yahoo.com",
+      "lilia.feliciano77@yahoo.com",
+      "martin.amaya35@yahoo.com",
+      "miriam.villagomez95@yahoo.com",
+      "nicolas.barela77@yahoo.com"
+    ],
+    "visited": [
+      "D12",
+      "D13",
+      "D27",
+      "D30",
+      "D32",
+      "D34",
+      "D35"
+    ],
+    "visited_attractions": [
+      "A045",
+      "A047",
+      "A048",
+      "A104",
+      "A114",
+      "A115",
+      "A116",
+      "A122",
+      "A128",
+      "A131",
+      "A135"
+    ]
+  },
+  {
+    "user_email": "alfredo.linares82@hotmail.com",
+    "user_name": "Alfredo Linares",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT05",
+      "CAT08"
+    ],
+    "friends": [
+      "eloisa.delatorre81@gmail.com",
+      "eric.pineda56@hotmail.com",
+      "gabriela.burgos17@gmail.com",
+      "isabela.varela4@hotmail.com",
+      "josemaria.vergara17@hotmail.com"
+    ],
+    "visited": [
+      "D08",
+      "D13",
+      "D14",
+      "D30",
+      "D35",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A027",
+      "A028",
+      "A048",
+      "A050",
+      "A052",
+      "A114",
+      "A116",
+      "A133",
+      "A134",
+      "A135",
+      "A145"
+    ]
+  },
+  {
+    "user_email": "celia.nava36@yahoo.com",
+    "user_name": "Celia Nava",
+    "city_id": "C19",
+    "interests": [
+      "CAT02",
+      "CAT05",
+      "CAT06"
+    ],
+    "friends": [
+      "arcelia.leal10@hotmail.com",
+      "berta.murillo18@yahoo.com",
+      "wendolin.gutierrez79@hotmail.com"
+    ],
+    "visited": [
+      "D08",
+      "D11",
+      "D18",
+      "D20"
+    ],
+    "visited_attractions": [
+      "A027",
+      "A029",
+      "A039",
+      "A040",
+      "A066",
+      "A069",
+      "A075"
+    ]
+  },
+  {
+    "user_email": "agustin.vasquez76@yahoo.com",
+    "user_name": "Agustín Vásquez",
+    "city_id": "C04",
+    "interests": [
+      "CAT02",
+      "CAT05"
+    ],
+    "friends": [
+      "catalina.torrez75@yahoo.com",
+      "horacio.jimenez50@yahoo.com",
+      "josecarlos.garcia42@yahoo.com",
+      "josemanuel.ibarra67@yahoo.com",
+      "serafin.noriega39@hotmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D11",
+      "D15",
+      "D18",
+      "D32",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A008",
+      "A038",
+      "A055",
+      "A057",
+      "A066",
+      "A067",
+      "A068",
+      "A121",
+      "A122",
+      "A123",
+      "A126",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "bernardo.miranda1@yahoo.com",
+    "user_name": "Bernardo Miranda",
+    "city_id": "C07",
+    "interests": [
+      "CAT04",
+      "CAT05"
+    ],
+    "friends": [
+      "berta.murillo18@yahoo.com",
+      "renato.gamboa96@gmail.com",
+      "rolando.oquendo83@yahoo.com",
+      "ruben.hernandez75@yahoo.com",
+      "uriel.jaimes34@hotmail.com"
+    ],
+    "visited": [
+      "D04",
+      "D06",
+      "D13",
+      "D33",
+      "D37"
+    ],
+    "visited_attractions": [
+      "A010",
+      "A011",
+      "A012",
+      "A014",
+      "A019",
+      "A021",
+      "A046",
+      "A125",
+      "A126",
+      "A142"
+    ]
+  },
+  {
+    "user_email": "raul.garay70@gmail.com",
+    "user_name": "Raúl Garay",
+    "city_id": "C03",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT07"
+    ],
+    "friends": [
+      "cristobal.urbina6@hotmail.com",
+      "jaqueline.jasso55@hotmail.com",
+      "natalia.zayas16@yahoo.com",
+      "salvador.partida61@gmail.com",
+      "tania.hernadez38@gmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D07",
+      "D12",
+      "D15",
+      "D16",
+      "D17",
+      "D25",
+      "D26"
+    ],
+    "visited_attractions": [
+      "A007",
+      "A025",
+      "A026",
+      "A045",
+      "A055",
+      "A056",
+      "A059",
+      "A060",
+      "A061",
+      "A062",
+      "A098",
+      "A100"
+    ]
+  },
+  {
+    "user_email": "lucas.saucedo4@yahoo.com",
+    "user_name": "Lucas Saucedo",
+    "city_id": "C16",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT05"
+    ],
+    "friends": [
+      "eloisa.barreto51@gmail.com",
+      "liliana.moreno39@yahoo.com",
+      "salma.cervantes34@gmail.com"
+    ],
+    "visited": [
+      "D10",
+      "D16",
+      "D20",
+      "D31"
+    ],
+    "visited_attractions": [
+      "A035",
+      "A036",
+      "A059",
+      "A060",
+      "A075",
+      "A076",
+      "A077",
+      "A117",
+      "A118",
+      "A120"
+    ]
+  },
+  {
+    "user_email": "yolanda.zarate87@gmail.com",
+    "user_name": "Yolanda Zarate",
+    "city_id": "C23",
+    "interests": [
+      "CAT01",
+      "CAT05",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "elena.holguin67@yahoo.com",
+      "israel.hidalgo16@gmail.com",
+      "rosa.zapata5@yahoo.com"
+    ],
+    "visited": [
+      "D19",
+      "D20",
+      "D25",
+      "D26"
+    ],
+    "visited_attractions": [
+      "A072",
+      "A075",
+      "A076",
+      "A077",
+      "A095",
+      "A096",
+      "A099",
+      "A102"
+    ]
+  },
+  {
+    "user_email": "catalina.torrez75@yahoo.com",
+    "user_name": "Catalina Tórrez",
+    "city_id": "C17",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT07"
+    ],
+    "friends": [
+      "agustin.vasquez76@yahoo.com",
+      "camila.negron98@yahoo.com",
+      "clemente.ramon61@yahoo.com",
+      "delia.tirado89@gmail.com",
+      "jos.galvez96@hotmail.com"
+    ],
+    "visited": [
+      "D16",
+      "D19",
+      "D21",
+      "D35",
+      "D36"
+    ],
+    "visited_attractions": [
+      "A059",
+      "A060",
+      "A061",
+      "A072",
+      "A073",
+      "A081",
+      "A082",
+      "A132",
+      "A133",
+      "A135",
+      "A138"
+    ]
+  },
+  {
+    "user_email": "frida.cardona83@gmail.com",
+    "user_name": "Frida Cardona",
+    "city_id": "C03",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT08"
+    ],
+    "friends": [
+      "alonso.anguiano52@gmail.com",
+      "amanda.lira60@yahoo.com",
+      "augusto.deanda16@hotmail.com",
+      "clemente.toledo23@hotmail.com",
+      "franciscojavier.aguayo58@gmail.com",
+      "irene.tejada46@yahoo.com",
+      "jaqueline.armenta95@hotmail.com",
+      "luismiguel.dejesus37@hotmail.com",
+      "raquel.salinas48@gmail.com",
+      "silvano.mena97@gmail.com"
+    ],
+    "visited": [
+      "D07",
+      "D27",
+      "D32"
+    ],
+    "visited_attractions": [
+      "A023",
+      "A107",
+      "A122",
+      "A123"
+    ]
+  },
+  {
+    "user_email": "rosa.zapata5@yahoo.com",
+    "user_name": "Rosa Zapata",
+    "city_id": "C15",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT05",
+      "CAT06"
+    ],
+    "friends": [
+      "cristobal.urbina6@hotmail.com",
+      "irma.mojica15@yahoo.com",
+      "rosalia.godinez54@gmail.com",
+      "yolanda.zarate87@gmail.com"
+    ],
+    "visited": [
+      "D07",
+      "D14",
+      "D23",
+      "D24",
+      "D30",
+      "D36",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A023",
+      "A024",
+      "A026",
+      "A052",
+      "A088",
+      "A090",
+      "A091",
+      "A093",
+      "A094",
+      "A115",
+      "A137",
+      "A144",
+      "A145"
+    ]
+  },
+  {
+    "user_email": "ruben.hernandez75@yahoo.com",
+    "user_name": "Rubén Hernández",
+    "city_id": "C07",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT06"
+    ],
+    "friends": [
+      "augusto.deanda16@hotmail.com",
+      "bernardo.miranda1@yahoo.com",
+      "david.meraz79@hotmail.com",
+      "ines.montero19@hotmail.com",
+      "karina.hernandes78@hotmail.com",
+      "nicolas.barela77@yahoo.com",
+      "norma.covarrubias10@gmail.com",
+      "sofia.paez22@hotmail.com"
+    ],
+    "visited": [
+      "D06",
+      "D11",
+      "D12",
+      "D13",
+      "D18",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A020",
+      "A021",
+      "A022",
+      "A039",
+      "A042",
+      "A044",
+      "A045",
+      "A046",
+      "A047",
+      "A050",
+      "A066",
+      "A067",
+      "A068",
+      "A126",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "claudia.zamora43@yahoo.com",
+    "user_name": "Claudia Zamora",
+    "city_id": "C05",
+    "interests": [
+      "CAT01",
+      "CAT08"
+    ],
+    "friends": [
+      "aldo.batista66@gmail.com",
+      "aurora.canales79@yahoo.com",
+      "cristobal.urbina6@hotmail.com",
+      "dalia.vigil98@hotmail.com",
+      "david.meraz79@hotmail.com",
+      "violeta.amaya30@hotmail.com",
+      "zacarias.escamilla86@yahoo.com"
+    ],
+    "visited": [
+      "D17",
+      "D32"
+    ],
+    "visited_attractions": [
+      "A062",
+      "A065",
+      "A122",
+      "A123"
+    ]
+  },
+  {
+    "user_email": "benjamin.guerrero13@yahoo.com",
+    "user_name": "Benjamín Guerrero",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT04",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "carla.quezada21@hotmail.com",
+      "claudio.sanabria67@hotmail.com",
+      "cristobal.urbina6@hotmail.com",
+      "eloisa.delatorre81@gmail.com",
+      "humberto.soliz49@yahoo.com",
+      "liliana.ocasio47@gmail.com",
+      "linda.mena80@yahoo.com",
+      "luismiguel.gurule23@gmail.com",
+      "perla.gil15@yahoo.com",
+      "sandra.tejada88@yahoo.com"
+    ],
+    "visited": [
+      "D14",
+      "D19"
+    ],
+    "visited_attractions": [
+      "A052",
+      "A053",
+      "A054",
+      "A071",
+      "A073"
+    ]
+  },
+  {
+    "user_email": "josecarlos.amador97@yahoo.com",
+    "user_name": "José Carlos Amador",
+    "city_id": "C11",
+    "interests": [
+      "CAT02",
+      "CAT03"
+    ],
+    "friends": [
+      "cynthia.madrid83@hotmail.com",
+      "eloisa.aragon75@hotmail.com",
+      "leonardo.rivera26@hotmail.com",
+      "luismanuel.carreon99@yahoo.com",
+      "manuel.lomeli98@gmail.com",
+      "rolando.oquendo83@yahoo.com",
+      "sofia.olivas58@hotmail.com",
+      "sonia.montano64@yahoo.com"
+    ],
+    "visited": [
+      "D09",
+      "D13",
+      "D35",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A033",
+      "A047",
+      "A049",
+      "A134",
+      "A144",
+      "A145",
+      "A146"
+    ]
+  },
+  {
+    "user_email": "delia.tirado89@gmail.com",
+    "user_name": "Delia Tirado",
+    "city_id": "C02",
+    "interests": [
+      "CAT01",
+      "CAT08"
+    ],
+    "friends": [
+      "berta.murillo18@yahoo.com",
+      "catalina.torrez75@yahoo.com",
+      "veronica.guzman35@hotmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D09",
+      "D16"
+    ],
+    "visited_attractions": [
+      "A003",
+      "A030",
+      "A059",
+      "A060"
+    ]
+  },
+  {
+    "user_email": "gonzalo.peres58@yahoo.com",
+    "user_name": "Gonzalo Peres",
+    "city_id": "C02",
+    "interests": [
+      "CAT02",
+      "CAT04",
+      "CAT05",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "dolores.gallegos95@yahoo.com",
+      "emiliano.galvez65@yahoo.com",
+      "josemaria.rodarte77@gmail.com",
+      "leonardo.rivera26@hotmail.com",
+      "rolando.oquendo83@yahoo.com",
+      "rosario.saiz7@yahoo.com",
+      "salvador.cotto97@yahoo.com"
+    ],
+    "visited": [
+      "D12",
+      "D13",
+      "D14",
+      "D34",
+      "D35"
+    ],
+    "visited_attractions": [
+      "A045",
+      "A047",
+      "A048",
+      "A051",
+      "A053",
+      "A054",
+      "A128",
+      "A130",
+      "A132",
+      "A134"
+    ]
+  },
+  {
+    "user_email": "abraham.romero39@yahoo.com",
+    "user_name": "Abraham Romero",
+    "city_id": "C14",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT07"
+    ],
+    "friends": [
+      "alonso.anguiano52@gmail.com",
+      "amanda.cazares38@hotmail.com",
+      "arcelia.leal10@hotmail.com",
+      "claudio.sanabria67@hotmail.com",
+      "liliana.moreno39@yahoo.com"
+    ],
+    "visited": [
+      "D24",
+      "D37",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A092",
+      "A139",
+      "A140",
+      "A141",
+      "A142",
+      "A143",
+      "A144"
+    ]
+  },
+  {
+    "user_email": "catalina.santacruz73@hotmail.com",
+    "user_name": "Catalina Santacruz",
+    "city_id": "C12",
+    "interests": [
+      "CAT01",
+      "CAT04"
+    ],
+    "friends": [
+      "cristian.tapia2@hotmail.com",
+      "elisa.arias36@yahoo.com",
+      "isabel.sandoval72@yahoo.com",
+      "israel.hidalgo16@gmail.com"
+    ],
+    "visited": [
+      "D05",
+      "D19",
+      "D20",
+      "D25",
+      "D32",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A015",
+      "A071",
+      "A076",
+      "A078",
+      "A097",
+      "A098",
+      "A121",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "carla.moreno26@gmail.com",
+    "user_name": "Carla Moreno",
+    "city_id": "C09",
+    "interests": [
+      "CAT01",
+      "CAT06"
+    ],
+    "friends": [
+      "elena.holguin67@yahoo.com",
+      "georgina.quinones55@yahoo.com",
+      "pedro.rael99@yahoo.com"
+    ],
+    "visited": [
+      "D02",
+      "D03",
+      "D17",
+      "D24",
+      "D25",
+      "D37"
+    ],
+    "visited_attractions": [
+      "A006",
+      "A009",
+      "A062",
+      "A065",
+      "A091",
+      "A092",
+      "A093",
+      "A094",
+      "A095",
+      "A096",
+      "A097",
+      "A141",
+      "A143"
+    ]
+  },
+  {
+    "user_email": "cynthia.madrid83@hotmail.com",
+    "user_name": "Cynthia Madrid",
+    "city_id": "C13",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT05",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "amanda.cazares38@hotmail.com",
+      "armando.vera15@hotmail.com",
+      "david.meraz79@hotmail.com",
+      "gustavo.gallegos24@hotmail.com",
+      "isabela.najera7@gmail.com",
+      "josecarlos.amador97@yahoo.com"
+    ],
+    "visited": [
+      "D17",
+      "D25"
+    ],
+    "visited_attractions": [
+      "A062",
+      "A064",
+      "A095"
+    ]
+  },
+  {
+    "user_email": "claudio.sanabria67@hotmail.com",
+    "user_name": "Claudio Sanabria",
+    "city_id": "C06",
+    "interests": [
+      "CAT01",
+      "CAT04",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "abraham.romero39@yahoo.com",
+      "benjamin.guerrero13@yahoo.com",
+      "elisa.arias36@yahoo.com",
+      "georgina.bueno53@gmail.com",
+      "irene.regalado12@yahoo.com",
+      "isabela.najera7@gmail.com",
+      "leonel.chavez41@gmail.com",
+      "marcos.delagarza93@gmail.com",
+      "mauro.cantu73@yahoo.com",
+      "santiago.alcala99@yahoo.com"
+    ],
+    "visited": [
+      "D04",
+      "D14",
+      "D27"
+    ],
+    "visited_attractions": [
+      "A011",
+      "A014",
+      "A052",
+      "A053",
+      "A104"
+    ]
+  },
+  {
+    "user_email": "linda.delrio51@gmail.com",
+    "user_name": "Linda del Río",
+    "city_id": "C16",
+    "interests": [
+      "CAT02",
+      "CAT04"
+    ],
+    "friends": [
+      "alonso.anguiano52@gmail.com",
+      "aurora.canales79@yahoo.com",
+      "cristian.tapia2@hotmail.com",
+      "eloisa.delatorre81@gmail.com",
+      "horacio.jimenez50@yahoo.com",
+      "indira.ortiz13@gmail.com",
+      "ivonne.pantoja16@hotmail.com",
+      "leonor.collazo7@gmail.com",
+      "marcos.delagarza93@gmail.com",
+      "pamela.orta49@yahoo.com"
+    ],
+    "visited": [
+      "D02",
+      "D19",
+      "D25",
+      "D32"
+    ],
+    "visited_attractions": [
+      "A005",
+      "A071",
+      "A072",
+      "A073",
+      "A097",
+      "A098",
+      "A123",
+      "A124"
+    ]
+  },
+  {
+    "user_email": "veronica.guzman35@hotmail.com",
+    "user_name": "Verónica Guzmán",
+    "city_id": "C09",
+    "interests": [
+      "CAT03",
+      "CAT04",
+      "CAT06",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "alejandra.llamas22@hotmail.com",
+      "altagracia.uribe34@gmail.com",
+      "carolina.solis18@hotmail.com",
+      "dalia.vigil98@hotmail.com",
+      "delia.tirado89@gmail.com",
+      "georgina.quinones55@yahoo.com",
+      "lorena.esparza68@gmail.com",
+      "rosario.saiz7@yahoo.com"
+    ],
+    "visited": [
+      "D12",
+      "D21",
+      "D27",
+      "D29"
+    ],
+    "visited_attractions": [
+      "A045",
+      "A079",
+      "A103",
+      "A105",
+      "A107",
+      "A112"
+    ]
+  },
+  {
+    "user_email": "eloisa.delatorre81@gmail.com",
+    "user_name": "Eloisa de la Torre",
+    "city_id": "C01",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "alfredo.linares82@hotmail.com",
+      "alicia.arredondo96@gmail.com",
+      "amanda.lira60@yahoo.com",
+      "benjamin.guerrero13@yahoo.com",
+      "gabriela.quiroz4@hotmail.com",
+      "linda.delrio51@gmail.com",
+      "luismiguel.gurule23@gmail.com",
+      "rosalia.godinez54@gmail.com",
+      "serafin.noriega39@hotmail.com",
+      "yolanda.vaca16@hotmail.com"
+    ],
+    "visited": [
+      "D06",
+      "D10",
+      "D12",
+      "D16",
+      "D22",
+      "D25",
+      "D26",
+      "D28"
+    ],
+    "visited_attractions": [
+      "A019",
+      "A020",
+      "A035",
+      "A036",
+      "A042",
+      "A044",
+      "A059",
+      "A086",
+      "A098",
+      "A099",
+      "A100",
+      "A108",
+      "A109"
+    ]
+  },
+  {
+    "user_email": "armando.vera15@hotmail.com",
+    "user_name": "Armando Vera",
+    "city_id": "C13",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "abelardo.batista35@gmail.com",
+      "cynthia.madrid83@hotmail.com",
+      "gustavo.gallegos24@hotmail.com",
+      "indira.ortiz13@gmail.com",
+      "leonor.serna98@yahoo.com",
+      "mayte.almanza3@hotmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D14",
+      "D15",
+      "D23",
+      "D24",
+      "D25",
+      "D26",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A009",
+      "A052",
+      "A056",
+      "A057",
+      "A088",
+      "A089",
+      "A090",
+      "A091",
+      "A092",
+      "A094",
+      "A095",
+      "A097",
+      "A098",
+      "A100",
+      "A125",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "luisa.quintanilla42@yahoo.com",
+    "user_name": "Luisa Quintanilla",
+    "city_id": "C17",
+    "interests": [
+      "CAT01",
+      "CAT08"
+    ],
+    "friends": [
+      "clemente.ramon61@yahoo.com",
+      "david.cortez92@hotmail.com",
+      "josemaria.barrios33@yahoo.com",
+      "luz.jurado41@yahoo.com",
+      "nancy.jaramillo35@hotmail.com"
+    ],
+    "visited": [
+      "D07",
+      "D08",
+      "D14",
+      "D17",
+      "D23",
+      "D24",
+      "D26",
+      "D32"
+    ],
+    "visited_attractions": [
+      "A024",
+      "A026",
+      "A027",
+      "A029",
+      "A052",
+      "A054",
+      "A063",
+      "A089",
+      "A090",
+      "A093",
+      "A094",
+      "A099",
+      "A100",
+      "A101",
+      "A122",
+      "A123"
+    ]
+  },
+  {
+    "user_email": "minerva.mercado97@gmail.com",
+    "user_name": "Minerva Mercado",
+    "city_id": "C08",
+    "interests": [
+      "CAT03",
+      "CAT04"
+    ],
+    "friends": [
+      "amanda.lira60@yahoo.com",
+      "berta.murillo18@yahoo.com",
+      "elisa.alba70@hotmail.com",
+      "leonor.collazo7@gmail.com",
+      "luz.jurado41@yahoo.com",
+      "perla.gil15@yahoo.com",
+      "rosario.saiz7@yahoo.com",
+      "sofia.olivas58@hotmail.com",
+      "virginia.casares67@yahoo.com",
+      "yolanda.vaca16@hotmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D06",
+      "D12",
+      "D26",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A007",
+      "A022",
+      "A042",
+      "A100",
+      "A151",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "raquel.salinas48@gmail.com",
+    "user_name": "Raquel Salinas",
+    "city_id": "C03",
+    "interests": [
+      "CAT02",
+      "CAT05",
+      "CAT06"
+    ],
+    "friends": [
+      "frida.cardona83@gmail.com",
+      "isabel.sandoval72@yahoo.com",
+      "julia.cavazos94@gmail.com",
+      "tania.hernadez38@gmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D05",
+      "D12",
+      "D13"
+    ],
+    "visited_attractions": [
+      "A002",
+      "A003",
+      "A017",
+      "A041",
+      "A044",
+      "A045",
+      "A046",
+      "A048",
+      "A049",
+      "A050"
+    ]
+  },
+  {
+    "user_email": "franciscojavier.aguayo58@gmail.com",
+    "user_name": "Francisco Javier Aguayo",
+    "city_id": "C30",
+    "interests": [
+      "CAT04",
+      "CAT08"
+    ],
+    "friends": [
+      "citlali.segovia20@yahoo.com",
+      "frida.cardona83@gmail.com",
+      "vicente.delatorre49@yahoo.com"
+    ],
+    "visited": [
+      "D14",
+      "D19",
+      "D26",
+      "D29"
+    ],
+    "visited_attractions": [
+      "A053",
+      "A054",
+      "A071",
+      "A100",
+      "A101",
+      "A111",
+      "A112"
+    ]
+  },
+  {
+    "user_email": "mercedes.sisneros57@hotmail.com",
+    "user_name": "Mercedes Sisneros",
+    "city_id": "C02",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "berta.murillo18@yahoo.com",
+      "gonzalo.nino60@gmail.com",
+      "timoteo.quintanilla43@hotmail.com"
+    ],
+    "visited": [
+      "D05",
+      "D11",
+      "D13",
+      "D16",
+      "D19",
+      "D21",
+      "D31",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A016",
+      "A038",
+      "A040",
+      "A047",
+      "A048",
+      "A050",
+      "A060",
+      "A072",
+      "A079",
+      "A080",
+      "A117",
+      "A120",
+      "A151",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "ivonne.pantoja16@hotmail.com",
+    "user_name": "Ivonne Pantoja",
+    "city_id": "C04",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT05"
+    ],
+    "friends": [
+      "jaqueline.jasso55@hotmail.com",
+      "linda.delrio51@gmail.com",
+      "perla.gil15@yahoo.com",
+      "serafin.noriega39@hotmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D07",
+      "D14",
+      "D16",
+      "D19",
+      "D29",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A009",
+      "A025",
+      "A052",
+      "A054",
+      "A059",
+      "A060",
+      "A072",
+      "A073",
+      "A112",
+      "A113",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "alonso.anguiano52@gmail.com",
+    "user_name": "Alonso Anguiano",
+    "city_id": "C03",
+    "interests": [
+      "CAT01",
+      "CAT02"
+    ],
+    "friends": [
+      "abraham.romero39@yahoo.com",
+      "amanda.cazares38@hotmail.com",
+      "camilo.najera15@yahoo.com",
+      "david.cortez92@hotmail.com",
+      "frida.cardona83@gmail.com",
+      "gabriela.burgos17@gmail.com",
+      "josemaria.barrios33@yahoo.com",
+      "linda.delrio51@gmail.com",
+      "natalia.zayas16@yahoo.com",
+      "rocio.toledo33@hotmail.com"
+    ],
+    "visited": [
+      "D14",
+      "D29"
+    ],
+    "visited_attractions": [
+      "A054",
+      "A111",
+      "A112"
+    ]
+  },
+  {
+    "user_email": "julia.cavazos94@gmail.com",
+    "user_name": "Julia Cavazos",
+    "city_id": "C03",
+    "interests": [
+      "CAT03",
+      "CAT08"
+    ],
+    "friends": [
+      "gabriela.bonilla51@yahoo.com",
+      "jaqueline.armenta95@hotmail.com",
+      "raquel.salinas48@gmail.com",
+      "susana.olvera88@hotmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D10",
+      "D12",
+      "D26",
+      "D33",
+      "D34"
+    ],
+    "visited_attractions": [
+      "A007",
+      "A036",
+      "A041",
+      "A042",
+      "A043",
+      "A045",
+      "A100",
+      "A101",
+      "A102",
+      "A127",
+      "A128",
+      "A129",
+      "A131"
+    ]
+  },
+  {
+    "user_email": "alberto.salcido13@gmail.com",
+    "user_name": "Alberto Salcido",
+    "city_id": "C02",
+    "interests": [
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "abelardo.batista35@gmail.com",
+      "gerardo.maldonado13@hotmail.com",
+      "guadalupe.quinonez21@yahoo.com",
+      "hernan.menchaca35@gmail.com",
+      "leonardo.rivera26@hotmail.com",
+      "norma.covarrubias10@gmail.com",
+      "rocio.perez84@gmail.com",
+      "sofia.paez22@hotmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D05",
+      "D10",
+      "D11",
+      "D19",
+      "D22",
+      "D26"
+    ],
+    "visited_attractions": [
+      "A007",
+      "A009",
+      "A015",
+      "A017",
+      "A018",
+      "A036",
+      "A038",
+      "A071",
+      "A084",
+      "A099"
+    ]
+  },
+  {
+    "user_email": "eric.pineda56@hotmail.com",
+    "user_name": "Eric Pineda",
+    "city_id": "C10",
+    "interests": [
+      "CAT04",
+      "CAT07"
+    ],
+    "friends": [
+      "abel.carrasco30@gmail.com",
+      "aldo.batista66@gmail.com",
+      "alfredo.linares82@hotmail.com",
+      "dalia.vigil98@hotmail.com",
+      "gonzalo.preciado90@hotmail.com",
+      "salvador.partida61@gmail.com",
+      "sofia.paez22@hotmail.com"
+    ],
+    "visited": [
+      "D04",
+      "D11",
+      "D15",
+      "D25",
+      "D26",
+      "D32",
+      "D34"
+    ],
+    "visited_attractions": [
+      "A011",
+      "A013",
+      "A038",
+      "A040",
+      "A057",
+      "A097",
+      "A100",
+      "A121",
+      "A122",
+      "A129",
+      "A131"
+    ]
+  },
+  {
+    "user_email": "humberto.soliz49@yahoo.com",
+    "user_name": "Humberto Soliz",
+    "city_id": "C22",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT06"
+    ],
+    "friends": [
+      "benjamin.guerrero13@yahoo.com",
+      "cristian.ruelas1@yahoo.com",
+      "gabino.cedillo43@gmail.com",
+      "josemanuel.ibarra67@yahoo.com",
+      "leonor.serna98@yahoo.com",
+      "natalia.zayas16@yahoo.com",
+      "rufino.torrez12@gmail.com",
+      "socorro.tafoya33@gmail.com",
+      "uriel.jaimes34@hotmail.com"
+    ],
+    "visited": [
+      "D13",
+      "D19",
+      "D26",
+      "D30",
+      "D36"
+    ],
+    "visited_attractions": [
+      "A049",
+      "A050",
+      "A071",
+      "A100",
+      "A101",
+      "A102",
+      "A115",
+      "A116",
+      "A136",
+      "A138"
+    ]
+  },
+  {
+    "user_email": "zacarias.escamilla86@yahoo.com",
+    "user_name": "Zacarías Escamilla",
+    "city_id": "C05",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "aldo.batista66@gmail.com",
+      "claudia.zamora43@yahoo.com",
+      "david.meraz79@hotmail.com",
+      "juana.bahena34@yahoo.com",
+      "martha.rael12@hotmail.com",
+      "raquel.duran19@gmail.com"
+    ],
+    "visited": [
+      "D09",
+      "D10",
+      "D13",
+      "D19",
+      "D25",
+      "D28"
+    ],
+    "visited_attractions": [
+      "A031",
+      "A034",
+      "A035",
+      "A036",
+      "A049",
+      "A072",
+      "A073",
+      "A097",
+      "A109"
+    ]
+  },
+  {
+    "user_email": "leonor.collazo7@gmail.com",
+    "user_name": "Leonor Collazo",
+    "city_id": "C04",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "amanda.lira60@yahoo.com",
+      "andres.urrutia73@hotmail.com",
+      "berta.galvez68@yahoo.com",
+      "caridad.corral1@yahoo.com",
+      "irene.regalado12@yahoo.com",
+      "linda.delrio51@gmail.com",
+      "minerva.mercado97@gmail.com",
+      "violeta.partida15@yahoo.com"
+    ],
+    "visited": [
+      "D03",
+      "D08",
+      "D11",
+      "D19",
+      "D24",
+      "D26",
+      "D30"
+    ],
+    "visited_attractions": [
+      "A007",
+      "A028",
+      "A039",
+      "A040",
+      "A072",
+      "A073",
+      "A091",
+      "A093",
+      "A101",
+      "A115",
+      "A116"
+    ]
+  },
+  {
+    "user_email": "caridad.corral1@yahoo.com",
+    "user_name": "Caridad Corral",
+    "city_id": "C04",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT07"
+    ],
+    "friends": [
+      "josecarlos.garcia42@yahoo.com",
+      "leonor.collazo7@gmail.com",
+      "serafin.noriega39@hotmail.com"
+    ],
+    "visited": [
+      "D04",
+      "D11",
+      "D12",
+      "D17",
+      "D31",
+      "D32",
+      "D34"
+    ],
+    "visited_attractions": [
+      "A011",
+      "A038",
+      "A039",
+      "A041",
+      "A042",
+      "A045",
+      "A062",
+      "A065",
+      "A117",
+      "A121",
+      "A123",
+      "A128",
+      "A129"
+    ]
+  },
+  {
+    "user_email": "renato.gamboa96@gmail.com",
+    "user_name": "Renato Gamboa",
+    "city_id": "C06",
+    "interests": [
+      "CAT04",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "amanda.lira60@yahoo.com",
+      "bernardo.miranda1@yahoo.com",
+      "cristian.ruelas1@yahoo.com",
+      "gonzalo.preciado90@hotmail.com",
+      "irene.regalado12@yahoo.com",
+      "jaqueline.jasso55@hotmail.com",
+      "perla.gil15@yahoo.com"
+    ],
+    "visited": [
+      "D01",
+      "D22"
+    ],
+    "visited_attractions": [
+      "A001",
+      "A084",
+      "A085"
+    ]
+  },
+  {
+    "user_email": "georgina.quinones55@yahoo.com",
+    "user_name": "Georgina Quiñones",
+    "city_id": "C09",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT05",
+      "CAT06"
+    ],
+    "friends": [
+      "carla.moreno26@gmail.com",
+      "rosario.saiz7@yahoo.com",
+      "veronica.guzman35@hotmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D09",
+      "D15",
+      "D16",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A002",
+      "A003",
+      "A030",
+      "A031",
+      "A058",
+      "A059",
+      "A060",
+      "A152",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "dulcemaria.olmos71@yahoo.com",
+    "user_name": "Dulce María Olmos",
+    "city_id": "C02",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT05",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "elena.holguin67@yahoo.com",
+      "elvia.benitez91@hotmail.com",
+      "horacio.jimenez50@yahoo.com",
+      "irma.mojica15@yahoo.com",
+      "jaqueline.jasso55@hotmail.com",
+      "josemaria.rodarte77@gmail.com",
+      "leonardo.rivera26@hotmail.com",
+      "pablo.benitez87@yahoo.com",
+      "silvano.bernal4@gmail.com"
+    ],
+    "visited": [
+      "D04",
+      "D13",
+      "D24",
+      "D32",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A010",
+      "A012",
+      "A013",
+      "A014",
+      "A048",
+      "A049",
+      "A050",
+      "A091",
+      "A093",
+      "A122",
+      "A124",
+      "A126",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "luismiguel.dejesus37@hotmail.com",
+    "user_name": "Luis Miguel de Jesús",
+    "city_id": "C21",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT04",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "adela.caldera22@yahoo.com",
+      "carla.quezada21@hotmail.com",
+      "frida.cardona83@gmail.com",
+      "miriam.villagomez95@yahoo.com"
+    ],
+    "visited": [
+      "D13",
+      "D21"
+    ],
+    "visited_attractions": [
+      "A046",
+      "A049",
+      "A050",
+      "A079",
+      "A080"
+    ]
+  },
+  {
+    "user_email": "luismanuel.carreon99@yahoo.com",
+    "user_name": "Luis Manuel Carreón",
+    "city_id": "C11",
+    "interests": [
+      "CAT01",
+      "CAT06",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "adela.caldera22@yahoo.com",
+      "concepcion.arenas63@yahoo.com",
+      "guadalupe.quinonez21@yahoo.com",
+      "irene.tejada46@yahoo.com",
+      "isabel.sandoval72@yahoo.com",
+      "isabela.varela4@hotmail.com",
+      "josecarlos.amador97@yahoo.com",
+      "josemanuel.ibarra67@yahoo.com",
+      "sofia.olivas58@hotmail.com",
+      "sonia.montano64@yahoo.com"
+    ],
+    "visited": [
+      "D13",
+      "D28",
+      "D30",
+      "D36"
+    ],
+    "visited_attractions": [
+      "A046",
+      "A108",
+      "A110",
+      "A114",
+      "A137"
+    ]
+  },
+  {
+    "user_email": "guadalupe.quinonez21@yahoo.com",
+    "user_name": "Guadalupe Quiñónez",
+    "city_id": "C02",
+    "interests": [
+      "CAT06",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "alberto.salcido13@gmail.com",
+      "citlali.segovia20@yahoo.com",
+      "elena.holguin67@yahoo.com",
+      "luismanuel.carreon99@yahoo.com",
+      "roberto.rincon36@yahoo.com"
+    ],
+    "visited": [
+      "D11",
+      "D16",
+      "D25",
+      "D33",
+      "D38",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A040",
+      "A059",
+      "A095",
+      "A127",
+      "A144",
+      "A146",
+      "A149",
+      "A150"
+    ]
+  },
+  {
+    "user_email": "norma.covarrubias10@gmail.com",
+    "user_name": "Norma Covarrubias",
+    "city_id": "C02",
+    "interests": [
+      "CAT01",
+      "CAT04",
+      "CAT05",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "alberto.salcido13@gmail.com",
+      "emiliano.galvez65@yahoo.com",
+      "gustavo.montoya44@gmail.com",
+      "hernan.menchaca35@gmail.com",
+      "jos.galvez96@hotmail.com",
+      "lilia.feliciano77@yahoo.com",
+      "ruben.hernandez75@yahoo.com",
+      "santiago.vazquez64@hotmail.com"
+    ],
+    "visited": [
+      "D02",
+      "D05",
+      "D07",
+      "D18",
+      "D23",
+      "D24",
+      "D34"
+    ],
+    "visited_attractions": [
+      "A004",
+      "A006",
+      "A016",
+      "A017",
+      "A024",
+      "A026",
+      "A068",
+      "A088",
+      "A089",
+      "A090",
+      "A092",
+      "A130",
+      "A131"
+    ]
+  },
+  {
+    "user_email": "salvador.bustos34@hotmail.com",
+    "user_name": "Salvador Bustos",
+    "city_id": "C02",
+    "interests": [
+      "CAT04",
+      "CAT05"
+    ],
+    "friends": [
+      "estefania.posada41@yahoo.com",
+      "gabriela.burgos17@gmail.com",
+      "irene.tejada46@yahoo.com",
+      "raquel.duran19@gmail.com",
+      "salvador.cotto97@yahoo.com"
+    ],
+    "visited": [
+      "D04",
+      "D05",
+      "D11",
+      "D25",
+      "D31",
+      "D33",
+      "D36",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A010",
+      "A011",
+      "A012",
+      "A013",
+      "A014",
+      "A017",
+      "A018",
+      "A039",
+      "A097",
+      "A098",
+      "A117",
+      "A118",
+      "A127",
+      "A137",
+      "A138",
+      "A152",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "berta.galvez68@yahoo.com",
+    "user_name": "Berta Gálvez",
+    "city_id": "C04",
+    "interests": [
+      "CAT03",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "alicia.arredondo96@gmail.com",
+      "andres.montanez65@yahoo.com",
+      "bianca.centeno73@hotmail.com",
+      "irma.lozano4@gmail.com",
+      "josecarlos.garcia42@yahoo.com",
+      "leonor.collazo7@gmail.com",
+      "lilia.mejia23@gmail.com"
+    ],
+    "visited": [
+      "D02",
+      "D04",
+      "D07",
+      "D10",
+      "D11",
+      "D18",
+      "D21",
+      "D34"
+    ],
+    "visited_attractions": [
+      "A004",
+      "A006",
+      "A010",
+      "A011",
+      "A012",
+      "A014",
+      "A026",
+      "A035",
+      "A038",
+      "A039",
+      "A068",
+      "A069",
+      "A080",
+      "A083",
+      "A128",
+      "A130",
+      "A131"
+    ]
+  },
+  {
+    "user_email": "timoteo.quintanilla43@hotmail.com",
+    "user_name": "Timoteo Quintanilla",
+    "city_id": "C26",
+    "interests": [
+      "CAT02",
+      "CAT04",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "citlali.segovia20@yahoo.com",
+      "mercedes.sisneros57@hotmail.com",
+      "rufino.torrez12@gmail.com"
+    ],
+    "visited": [
+      "D21",
+      "D22"
+    ],
+    "visited_attractions": [
+      "A079",
+      "A080",
+      "A081",
+      "A083",
+      "A084",
+      "A087"
+    ]
+  },
+  {
+    "user_email": "pamela.orta49@yahoo.com",
+    "user_name": "Pamela Orta",
+    "city_id": "C10",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT05"
+    ],
+    "friends": [
+      "dalia.vigil98@hotmail.com",
+      "eloisa.barreto51@gmail.com",
+      "julia.alba95@yahoo.com",
+      "leonel.chavez41@gmail.com",
+      "linda.delrio51@gmail.com",
+      "pablo.benitez87@yahoo.com",
+      "rocio.perez84@gmail.com",
+      "santiago.alcala99@yahoo.com",
+      "violeta.amaya30@hotmail.com"
+    ],
+    "visited": [
+      "D11",
+      "D25"
+    ],
+    "visited_attractions": [
+      "A038",
+      "A039",
+      "A096",
+      "A097"
+    ]
+  },
+  {
+    "user_email": "gustavo.montoya44@gmail.com",
+    "user_name": "Gustavo Montoya",
+    "city_id": "C01",
+    "interests": [
+      "CAT05",
+      "CAT08"
+    ],
+    "friends": [
+      "abel.carrasco30@gmail.com",
+      "concepcion.arenas63@yahoo.com",
+      "conchita.barraza55@gmail.com",
+      "cristobal.urbina6@hotmail.com",
+      "gabriela.quiroz4@hotmail.com",
+      "jaqueline.jasso55@hotmail.com",
+      "luismiguel.gurule23@gmail.com",
+      "martha.rael12@hotmail.com",
+      "norma.covarrubias10@gmail.com"
+    ],
+    "visited": [
+      "D05",
+      "D18",
+      "D23",
+      "D29",
+      "D37",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A016",
+      "A017",
+      "A069",
+      "A088",
+      "A111",
+      "A140",
+      "A141",
+      "A142",
+      "A152"
+    ]
+  },
+  {
+    "user_email": "cristian.tapia2@hotmail.com",
+    "user_name": "Cristian Tapia",
+    "city_id": "C12",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "abel.carrasco30@gmail.com",
+      "amanda.olmos14@yahoo.com",
+      "catalina.santacruz73@hotmail.com",
+      "fabiola.jasso69@hotmail.com",
+      "linda.delrio51@gmail.com",
+      "luz.jurado41@yahoo.com"
+    ],
+    "visited": [
+      "D02",
+      "D05",
+      "D21",
+      "D23",
+      "D29"
+    ],
+    "visited_attractions": [
+      "A004",
+      "A006",
+      "A016",
+      "A080",
+      "A081",
+      "A083",
+      "A088",
+      "A113"
+    ]
+  },
+  {
+    "user_email": "miriam.aranda53@gmail.com",
+    "user_name": "Miriam Aranda",
+    "city_id": "C30",
+    "interests": [
+      "CAT03",
+      "CAT05"
+    ],
+    "friends": [
+      "ines.montero19@hotmail.com",
+      "leonor.serna98@yahoo.com",
+      "vicente.delatorre49@yahoo.com"
+    ],
+    "visited": [
+      "D01",
+      "D14",
+      "D15",
+      "D16",
+      "D34",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A002",
+      "A051",
+      "A055",
+      "A057",
+      "A059",
+      "A061",
+      "A129",
+      "A130",
+      "A147",
+      "A148",
+      "A149"
+    ]
+  },
+  {
+    "user_email": "marcos.delagarza93@gmail.com",
+    "user_name": "Marcos de la Garza",
+    "city_id": "C05",
+    "interests": [
+      "CAT02",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "arcelia.leal10@hotmail.com",
+      "claudio.sanabria67@hotmail.com",
+      "linda.delrio51@gmail.com",
+      "salma.cervantes34@gmail.com",
+      "sandra.leiva24@gmail.com",
+      "violeta.amaya30@hotmail.com"
+    ],
+    "visited": [
+      "D06",
+      "D11",
+      "D13",
+      "D14",
+      "D15",
+      "D36"
+    ],
+    "visited_attractions": [
+      "A021",
+      "A038",
+      "A039",
+      "A040",
+      "A047",
+      "A048",
+      "A050",
+      "A051",
+      "A052",
+      "A056",
+      "A136",
+      "A137",
+      "A138"
+    ]
+  },
+  {
+    "user_email": "gonzalo.preciado90@hotmail.com",
+    "user_name": "Gonzalo Preciado",
+    "city_id": "C18",
+    "interests": [
+      "CAT03",
+      "CAT04",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "augusto.deanda16@hotmail.com",
+      "eric.pineda56@hotmail.com",
+      "gabino.cedillo43@gmail.com",
+      "isabela.najera7@gmail.com",
+      "jacobo.nazario46@hotmail.com",
+      "josemaria.barrios33@yahoo.com",
+      "lilia.mejia23@gmail.com",
+      "martha.rael12@hotmail.com",
+      "raquel.duran19@gmail.com",
+      "renato.gamboa96@gmail.com"
+    ],
+    "visited": [
+      "D05",
+      "D06",
+      "D19",
+      "D20",
+      "D24",
+      "D29",
+      "D34",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A016",
+      "A017",
+      "A018",
+      "A021",
+      "A071",
+      "A072",
+      "A075",
+      "A076",
+      "A093",
+      "A111",
+      "A112",
+      "A128",
+      "A131",
+      "A144",
+      "A146"
+    ]
+  },
+  {
+    "user_email": "citlali.segovia20@yahoo.com",
+    "user_name": "Citlali Segovia",
+    "city_id": "C26",
+    "interests": [
+      "CAT03",
+      "CAT06"
+    ],
+    "friends": [
+      "franciscojavier.aguayo58@gmail.com",
+      "guadalupe.quinonez21@yahoo.com",
+      "irma.lozano4@gmail.com",
+      "israel.hidalgo16@gmail.com",
+      "jacobo.nazario46@hotmail.com",
+      "natalia.zayas16@yahoo.com",
+      "timoteo.quintanilla43@hotmail.com"
+    ],
+    "visited": [
+      "D07",
+      "D25",
+      "D30",
+      "D31",
+      "D34",
+      "D35",
+      "D37"
+    ],
+    "visited_attractions": [
+      "A026",
+      "A095",
+      "A114",
+      "A118",
+      "A119",
+      "A120",
+      "A128",
+      "A129",
+      "A131",
+      "A134",
+      "A140"
+    ]
+  },
+  {
+    "user_email": "nelly.cortez36@gmail.com",
+    "user_name": "Nelly Cortez",
+    "city_id": "C08",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "berta.murillo18@yahoo.com",
+      "carolina.solis18@hotmail.com",
+      "elena.martinez43@yahoo.com",
+      "elisa.alba70@hotmail.com",
+      "minerva.posada43@yahoo.com",
+      "salvador.cotto97@yahoo.com",
+      "virginia.casares67@yahoo.com"
+    ],
+    "visited": [
+      "D01",
+      "D08",
+      "D35"
+    ],
+    "visited_attractions": [
+      "A003",
+      "A028",
+      "A132",
+      "A135"
+    ]
+  },
+  {
+    "user_email": "gabriela.burgos17@gmail.com",
+    "user_name": "Gabriela Burgos",
+    "city_id": "C02",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "alfredo.linares82@hotmail.com",
+      "alonso.anguiano52@gmail.com",
+      "conchita.carranza25@hotmail.com",
+      "dolores.gallegos95@yahoo.com",
+      "jaqueline.armenta95@hotmail.com",
+      "lilia.mejia23@gmail.com",
+      "salma.cervantes34@gmail.com",
+      "salvador.bustos34@hotmail.com"
+    ],
+    "visited": [
+      "D10",
+      "D11",
+      "D15",
+      "D26"
+    ],
+    "visited_attractions": [
+      "A034",
+      "A036",
+      "A039",
+      "A057",
+      "A099",
+      "A100"
+    ]
+  },
+  {
+    "user_email": "lorena.esparza68@gmail.com",
+    "user_name": "Lorena Esparza",
+    "city_id": "C09",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT05",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "alejandra.llamas22@hotmail.com",
+      "altagracia.uribe34@gmail.com",
+      "eloisa.barreto51@gmail.com",
+      "martin.amaya35@yahoo.com",
+      "rosario.saiz7@yahoo.com",
+      "veronica.guzman35@hotmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D03",
+      "D07",
+      "D12"
+    ],
+    "visited_attractions": [
+      "A002",
+      "A003",
+      "A008",
+      "A023",
+      "A024",
+      "A041",
+      "A042",
+      "A043",
+      "A045"
+    ]
+  },
+  {
+    "user_email": "jorgeluis.vallejo59@yahoo.com",
+    "user_name": "Jorge Luis Vallejo",
+    "city_id": "C25",
+    "interests": [
+      "CAT03",
+      "CAT04"
+    ],
+    "friends": [
+      "irma.lozano4@gmail.com",
+      "isabela.varela4@hotmail.com",
+      "leticia.resendez1@gmail.com",
+      "liliana.moreno39@yahoo.com"
+    ],
+    "visited": [
+      "D11",
+      "D15",
+      "D24",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A039",
+      "A057",
+      "A094",
+      "A126",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "irene.bustamante31@yahoo.com",
+    "user_name": "Irene Bustamante",
+    "city_id": "C13",
+    "interests": [
+      "CAT04",
+      "CAT05",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "julia.alba95@yahoo.com",
+      "salvador.partida61@gmail.com",
+      "sonia.montano64@yahoo.com"
+    ],
+    "visited": [
+      "D09",
+      "D12",
+      "D15",
+      "D27",
+      "D31",
+      "D34"
+    ],
+    "visited_attractions": [
+      "A030",
+      "A041",
+      "A057",
+      "A103",
+      "A106",
+      "A107",
+      "A117",
+      "A118",
+      "A129",
+      "A131"
+    ]
+  },
+  {
+    "user_email": "violeta.amaya30@hotmail.com",
+    "user_name": "Violeta Amaya",
+    "city_id": "C05",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT04",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "aldo.batista66@gmail.com",
+      "claudia.zamora43@yahoo.com",
+      "david.meraz79@hotmail.com",
+      "eloisa.aragon75@hotmail.com",
+      "jaqueline.armenta95@hotmail.com",
+      "marcos.delagarza93@gmail.com",
+      "pamela.orta49@yahoo.com",
+      "santiago.alcala99@yahoo.com"
+    ],
+    "visited": [
+      "D03",
+      "D05",
+      "D11",
+      "D15",
+      "D21",
+      "D24",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A007",
+      "A015",
+      "A018",
+      "A039",
+      "A040",
+      "A056",
+      "A079",
+      "A082",
+      "A092",
+      "A093",
+      "A125"
+    ]
+  },
+  {
+    "user_email": "gonzalo.nino60@gmail.com",
+    "user_name": "Gonzalo Niño",
+    "city_id": "C02",
+    "interests": [
+      "CAT03",
+      "CAT05",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "linda.mena80@yahoo.com",
+      "mercedes.sisneros57@hotmail.com",
+      "ricardo.benavidez58@hotmail.com",
+      "salvador.cotto97@yahoo.com"
+    ],
+    "visited": [
+      "D02",
+      "D04",
+      "D08",
+      "D14",
+      "D15",
+      "D18",
+      "D33",
+      "D37"
+    ],
+    "visited_attractions": [
+      "A005",
+      "A013",
+      "A027",
+      "A029",
+      "A052",
+      "A055",
+      "A058",
+      "A066",
+      "A069",
+      "A127",
+      "A139",
+      "A140",
+      "A141"
+    ]
+  },
+  {
+    "user_email": "raquel.duran19@gmail.com",
+    "user_name": "Raquel Durán",
+    "city_id": "C05",
+    "interests": [
+      "CAT02",
+      "CAT08"
+    ],
+    "friends": [
+      "aldo.batista66@gmail.com",
+      "alejandra.llamas22@hotmail.com",
+      "gonzalo.preciado90@hotmail.com",
+      "salvador.bustos34@hotmail.com",
+      "sonia.montano64@yahoo.com",
+      "zacarias.escamilla86@yahoo.com"
+    ],
+    "visited": [
+      "D02",
+      "D03",
+      "D06",
+      "D12",
+      "D13",
+      "D16",
+      "D29",
+      "D30"
+    ],
+    "visited_attractions": [
+      "A005",
+      "A006",
+      "A008",
+      "A022",
+      "A041",
+      "A042",
+      "A044",
+      "A048",
+      "A049",
+      "A059",
+      "A111",
+      "A115"
+    ]
+  },
+  {
+    "user_email": "irma.lozano4@gmail.com",
+    "user_name": "Irma Lozano",
+    "city_id": "C26",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT04",
+      "CAT05"
+    ],
+    "friends": [
+      "andres.urrutia73@hotmail.com",
+      "berta.galvez68@yahoo.com",
+      "citlali.segovia20@yahoo.com",
+      "jorgeluis.vallejo59@yahoo.com",
+      "jos.galvez96@hotmail.com",
+      "uriel.jaimes34@hotmail.com",
+      "yolanda.vaca16@hotmail.com"
+    ],
+    "visited": [
+      "D08",
+      "D15",
+      "D18",
+      "D20",
+      "D22",
+      "D25"
+    ],
+    "visited_attractions": [
+      "A027",
+      "A029",
+      "A055",
+      "A056",
+      "A057",
+      "A067",
+      "A068",
+      "A069",
+      "A070",
+      "A078",
+      "A086",
+      "A087",
+      "A096",
+      "A097"
+    ]
+  },
+  {
+    "user_email": "amanda.olmos14@yahoo.com",
+    "user_name": "Amanda Olmos",
+    "city_id": "C01",
+    "interests": [
+      "CAT03",
+      "CAT05",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "conchita.barraza55@gmail.com",
+      "cristian.tapia2@hotmail.com",
+      "gabriela.bonilla51@yahoo.com",
+      "indira.ortiz13@gmail.com"
+    ],
+    "visited": [
+      "D06",
+      "D09",
+      "D17"
+    ],
+    "visited_attractions": [
+      "A020",
+      "A032",
+      "A062",
+      "A063"
+    ]
+  },
+  {
+    "user_email": "isabela.varela4@hotmail.com",
+    "user_name": "Isabela Varela",
+    "city_id": "C01",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "alfredo.linares82@hotmail.com",
+      "conchita.barraza55@gmail.com",
+      "elena.martinez43@yahoo.com",
+      "georgina.bueno53@gmail.com",
+      "irma.mojica15@yahoo.com",
+      "jorgeluis.vallejo59@yahoo.com",
+      "luismanuel.carreon99@yahoo.com",
+      "mayte.almanza3@hotmail.com",
+      "socorro.tafoya33@gmail.com",
+      "sofia.paez22@hotmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D11",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A008",
+      "A009",
+      "A038",
+      "A126"
+    ]
+  },
+  {
+    "user_email": "josemaria.rodarte77@gmail.com",
+    "user_name": "José María Rodarte",
+    "city_id": "C02",
+    "interests": [
+      "CAT01",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "dulcemaria.olmos71@yahoo.com",
+      "gonzalo.peres58@yahoo.com",
+      "ignacio.alcantar93@gmail.com"
+    ],
+    "visited": [
+      "D02",
+      "D04",
+      "D07",
+      "D14",
+      "D16",
+      "D25",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A004",
+      "A005",
+      "A012",
+      "A013",
+      "A014",
+      "A024",
+      "A026",
+      "A051",
+      "A053",
+      "A059",
+      "A098",
+      "A151",
+      "A152"
+    ]
+  },
+  {
+    "user_email": "ines.paez72@gmail.com",
+    "user_name": "Inés Páez",
+    "city_id": "C01",
+    "interests": [
+      "CAT04",
+      "CAT06"
+    ],
+    "friends": [
+      "dolores.gallegos95@yahoo.com",
+      "franciscojavier.saldivar42@gmail.com",
+      "ignacio.alcantar93@gmail.com",
+      "irma.mojica15@yahoo.com",
+      "pedro.rael99@yahoo.com",
+      "sandra.tejada88@yahoo.com"
+    ],
+    "visited": [
+      "D10",
+      "D33",
+      "D37"
+    ],
+    "visited_attractions": [
+      "A035",
+      "A127",
+      "A139",
+      "A141"
+    ]
+  },
+  {
+    "user_email": "silvano.mena97@gmail.com",
+    "user_name": "Silvano Mena",
+    "city_id": "C03",
+    "interests": [
+      "CAT01",
+      "CAT04",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "aurora.canales79@yahoo.com",
+      "frida.cardona83@gmail.com",
+      "jaqueline.armenta95@hotmail.com",
+      "salma.cervantes34@gmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D06",
+      "D10",
+      "D14",
+      "D32"
+    ],
+    "visited_attractions": [
+      "A001",
+      "A019",
+      "A022",
+      "A034",
+      "A036",
+      "A051",
+      "A052",
+      "A054",
+      "A122"
+    ]
+  },
+  {
+    "user_email": "eloisa.aragon75@hotmail.com",
+    "user_name": "Eloisa Aragón",
+    "city_id": "C05",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT05",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "aldo.batista66@gmail.com",
+      "david.meraz79@hotmail.com",
+      "franciscojavier.saldivar42@gmail.com",
+      "josecarlos.amador97@yahoo.com",
+      "liliana.moreno39@yahoo.com",
+      "violeta.amaya30@hotmail.com"
+    ],
+    "visited": [
+      "D06",
+      "D21",
+      "D32"
+    ],
+    "visited_attractions": [
+      "A019",
+      "A020",
+      "A022",
+      "A079",
+      "A082",
+      "A083",
+      "A121",
+      "A122",
+      "A124"
+    ]
+  },
+  {
+    "user_email": "elena.holguin67@yahoo.com",
+    "user_name": "Elena Holguín",
+    "city_id": "C23",
+    "interests": [
+      "CAT01",
+      "CAT04",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "alicia.arredondo96@gmail.com",
+      "bruno.delatorre36@yahoo.com",
+      "carla.moreno26@gmail.com",
+      "dulcemaria.olmos71@yahoo.com",
+      "guadalupe.quinonez21@yahoo.com",
+      "israel.hidalgo16@gmail.com",
+      "leonardo.rivera26@hotmail.com",
+      "serafin.noriega39@hotmail.com",
+      "yolanda.zarate87@gmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D26",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A001",
+      "A100",
+      "A101",
+      "A151"
+    ]
+  },
+  {
+    "user_email": "abelardo.batista35@gmail.com",
+    "user_name": "Abelardo Batista",
+    "city_id": "C04",
+    "interests": [
+      "CAT03",
+      "CAT08"
+    ],
+    "friends": [
+      "alberto.salcido13@gmail.com",
+      "andres.urrutia73@hotmail.com",
+      "armando.vera15@hotmail.com",
+      "josecarlos.garcia42@yahoo.com",
+      "violeta.partida15@yahoo.com"
+    ],
+    "visited": [
+      "D02",
+      "D05",
+      "D08",
+      "D12",
+      "D14",
+      "D27",
+      "D30",
+      "D35"
+    ],
+    "visited_attractions": [
+      "A005",
+      "A015",
+      "A017",
+      "A027",
+      "A043",
+      "A051",
+      "A052",
+      "A103",
+      "A115",
+      "A116",
+      "A132",
+      "A134",
+      "A135"
+    ]
+  },
+  {
+    "user_email": "serafin.noriega39@hotmail.com",
+    "user_name": "Serafín Noriega",
+    "city_id": "C04",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT07"
+    ],
+    "friends": [
+      "agustin.vasquez76@yahoo.com",
+      "andres.montanez65@yahoo.com",
+      "caridad.corral1@yahoo.com",
+      "elena.holguin67@yahoo.com",
+      "eloisa.delatorre81@gmail.com",
+      "ivonne.pantoja16@hotmail.com",
+      "josecarlos.garcia42@yahoo.com"
+    ],
+    "visited": [
+      "D01",
+      "D05",
+      "D11",
+      "D12",
+      "D19",
+      "D25",
+      "D27"
+    ],
+    "visited_attractions": [
+      "A001",
+      "A003",
+      "A015",
+      "A016",
+      "A018",
+      "A039",
+      "A042",
+      "A043",
+      "A044",
+      "A045",
+      "A071",
+      "A072",
+      "A096",
+      "A098",
+      "A103",
+      "A104"
+    ]
+  },
+  {
+    "user_email": "salvador.partida61@gmail.com",
+    "user_name": "Salvador Partida",
+    "city_id": "C10",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "amanda.cazares38@hotmail.com",
+      "eric.pineda56@hotmail.com",
+      "irene.bustamante31@yahoo.com",
+      "leonor.serna98@yahoo.com",
+      "raul.garay70@gmail.com",
+      "ricardo.benavidez58@hotmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D07",
+      "D15",
+      "D25",
+      "D30",
+      "D37",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A008",
+      "A023",
+      "A024",
+      "A026",
+      "A055",
+      "A056",
+      "A057",
+      "A095",
+      "A097",
+      "A098",
+      "A115",
+      "A139",
+      "A143",
+      "A151"
+    ]
+  },
+  {
+    "user_email": "minerva.posada43@yahoo.com",
+    "user_name": "Minerva Posada",
+    "city_id": "C08",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03"
+    ],
+    "friends": [
+      "berta.murillo18@yahoo.com",
+      "elvia.benitez91@hotmail.com",
+      "horacio.jimenez50@yahoo.com",
+      "nelly.cortez36@gmail.com",
+      "virginia.casares67@yahoo.com"
+    ],
+    "visited": [
+      "D06",
+      "D09",
+      "D11",
+      "D17",
+      "D23",
+      "D29",
+      "D30"
+    ],
+    "visited_attractions": [
+      "A019",
+      "A022",
+      "A033",
+      "A038",
+      "A062",
+      "A065",
+      "A090",
+      "A111",
+      "A114",
+      "A116"
+    ]
+  },
+  {
+    "user_email": "sandra.tejada88@yahoo.com",
+    "user_name": "Sandra Tejada",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT05",
+      "CAT06",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "benjamin.guerrero13@yahoo.com",
+      "ignacio.alcantar93@gmail.com",
+      "indira.ortiz13@gmail.com",
+      "ines.paez72@gmail.com",
+      "jaqueline.armenta95@hotmail.com",
+      "luismiguel.gurule23@gmail.com",
+      "mauro.cantu73@yahoo.com",
+      "mayte.almanza3@hotmail.com",
+      "rocio.perez84@gmail.com",
+      "socorro.tafoya33@gmail.com"
+    ],
+    "visited": [
+      "D04",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A011",
+      "A013",
+      "A014",
+      "A151",
+      "A152"
+    ]
+  },
+  {
+    "user_email": "alicia.arredondo96@gmail.com",
+    "user_name": "Alicia Arredondo",
+    "city_id": "C01",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT06"
+    ],
+    "friends": [
+      "berta.galvez68@yahoo.com",
+      "carolina.solis18@hotmail.com",
+      "cristian.ruelas1@yahoo.com",
+      "elena.holguin67@yahoo.com",
+      "eloisa.delatorre81@gmail.com",
+      "gabriela.quiroz4@hotmail.com",
+      "irma.mojica15@yahoo.com",
+      "rosario.saiz7@yahoo.com",
+      "wilfrido.ochoa64@gmail.com"
+    ],
+    "visited": [
+      "D22",
+      "D28",
+      "D30"
+    ],
+    "visited_attractions": [
+      "A084",
+      "A087",
+      "A110",
+      "A114",
+      "A115"
+    ]
+  },
+  {
+    "user_email": "fabiola.jasso69@hotmail.com",
+    "user_name": "Fabiola Jasso",
+    "city_id": "C10",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "cristian.tapia2@hotmail.com",
+      "dalia.vigil98@hotmail.com",
+      "eloisa.barreto51@gmail.com"
+    ],
+    "visited": [
+      "D04",
+      "D20",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A010",
+      "A011",
+      "A074",
+      "A075",
+      "A077",
+      "A151",
+      "A152"
+    ]
+  },
+  {
+    "user_email": "lilia.mejia23@gmail.com",
+    "user_name": "Lilia Mejía",
+    "city_id": "C18",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT05",
+      "CAT06"
+    ],
+    "friends": [
+      "berta.galvez68@yahoo.com",
+      "camila.negron98@yahoo.com",
+      "gabriela.burgos17@gmail.com",
+      "gonzalo.preciado90@hotmail.com",
+      "lilia.feliciano77@yahoo.com",
+      "miriam.villagomez95@yahoo.com"
+    ],
+    "visited": [
+      "D05",
+      "D12",
+      "D24",
+      "D25",
+      "D33",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A015",
+      "A018",
+      "A042",
+      "A093",
+      "A095",
+      "A097",
+      "A098",
+      "A126",
+      "A127",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "rufino.torrez12@gmail.com",
+    "user_name": "Rufino Tórrez",
+    "city_id": "C10",
+    "interests": [
+      "CAT01",
+      "CAT05",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "eloisa.barreto51@gmail.com",
+      "humberto.soliz49@yahoo.com",
+      "timoteo.quintanilla43@hotmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D16"
+    ],
+    "visited_attractions": [
+      "A001",
+      "A059",
+      "A060"
+    ]
+  },
+  {
+    "user_email": "abel.carrasco30@gmail.com",
+    "user_name": "Abel Carrasco",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT05",
+      "CAT06",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "augusto.deanda16@hotmail.com",
+      "cristian.tapia2@hotmail.com",
+      "eric.pineda56@hotmail.com",
+      "gustavo.montoya44@gmail.com",
+      "irma.mojica15@yahoo.com",
+      "jos.galvez96@hotmail.com",
+      "julia.alba95@yahoo.com",
+      "virginia.casares67@yahoo.com"
+    ],
+    "visited": [
+      "D06",
+      "D39",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A019",
+      "A020",
+      "A022",
+      "A148",
+      "A149",
+      "A150",
+      "A152",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "nicolas.barela77@yahoo.com",
+    "user_name": "Nicolás Barela",
+    "city_id": "C07",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT07"
+    ],
+    "friends": [
+      "alejandra.llamas22@hotmail.com",
+      "amanda.cazares38@hotmail.com",
+      "bianca.centeno73@hotmail.com",
+      "camilo.najera15@yahoo.com",
+      "carolina.solis18@hotmail.com",
+      "elisa.arias36@yahoo.com",
+      "gabino.velasquez98@hotmail.com",
+      "gabriela.quiroz4@hotmail.com",
+      "rolando.oquendo83@yahoo.com",
+      "ruben.hernandez75@yahoo.com"
+    ],
+    "visited": [
+      "D02",
+      "D04",
+      "D07",
+      "D09",
+      "D15",
+      "D21",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A004",
+      "A011",
+      "A012",
+      "A024",
+      "A025",
+      "A026",
+      "A030",
+      "A055",
+      "A056",
+      "A079",
+      "A081",
+      "A126",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "elisa.arias36@yahoo.com",
+    "user_name": "Elisa Arias",
+    "city_id": "C05",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT04",
+      "CAT05",
+      "CAT06"
+    ],
+    "friends": [
+      "aldo.batista66@gmail.com",
+      "aurora.canales79@yahoo.com",
+      "catalina.santacruz73@hotmail.com",
+      "claudio.sanabria67@hotmail.com",
+      "david.meraz79@hotmail.com",
+      "josemaria.barrios33@yahoo.com",
+      "nicolas.barela77@yahoo.com",
+      "susana.olvera88@hotmail.com",
+      "vicente.delatorre49@yahoo.com"
+    ],
+    "visited": [
+      "D05",
+      "D07",
+      "D14",
+      "D17",
+      "D21",
+      "D25",
+      "D27",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A016",
+      "A018",
+      "A023",
+      "A024",
+      "A025",
+      "A026",
+      "A051",
+      "A052",
+      "A062",
+      "A081",
+      "A082",
+      "A098",
+      "A107",
+      "A144"
+    ]
+  },
+  {
+    "user_email": "andres.urrutia73@hotmail.com",
+    "user_name": "Andrés Urrutia",
+    "city_id": "C04",
+    "interests": [
+      "CAT01",
+      "CAT05",
+      "CAT08"
+    ],
+    "friends": [
+      "abelardo.batista35@gmail.com",
+      "andres.montanez65@yahoo.com",
+      "conchita.carranza25@hotmail.com",
+      "irma.lozano4@gmail.com",
+      "josecarlos.garcia42@yahoo.com",
+      "leonor.collazo7@gmail.com"
+    ],
+    "visited": [
+      "D08",
+      "D16",
+      "D24",
+      "D27",
+      "D28",
+      "D29",
+      "D35",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A028",
+      "A060",
+      "A061",
+      "A092",
+      "A093",
+      "A104",
+      "A110",
+      "A113",
+      "A133",
+      "A134",
+      "A135",
+      "A151",
+      "A152"
+    ]
+  },
+  {
+    "user_email": "leonardo.rivera26@hotmail.com",
+    "user_name": "Leonardo Rivera",
+    "city_id": "C02",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT04",
+      "CAT05"
+    ],
+    "friends": [
+      "alberto.salcido13@gmail.com",
+      "dulcemaria.olmos71@yahoo.com",
+      "elena.holguin67@yahoo.com",
+      "gonzalo.peres58@yahoo.com",
+      "josecarlos.amador97@yahoo.com",
+      "roberto.rincon36@yahoo.com"
+    ],
+    "visited": [
+      "D05",
+      "D06",
+      "D09",
+      "D10",
+      "D13",
+      "D18",
+      "D25"
+    ],
+    "visited_attractions": [
+      "A016",
+      "A019",
+      "A022",
+      "A030",
+      "A032",
+      "A035",
+      "A036",
+      "A047",
+      "A048",
+      "A067",
+      "A068",
+      "A069",
+      "A070",
+      "A095",
+      "A096",
+      "A097"
+    ]
+  },
+  {
+    "user_email": "david.meraz79@hotmail.com",
+    "user_name": "David Meraz",
+    "city_id": "C05",
+    "interests": [
+      "CAT04",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "claudia.zamora43@yahoo.com",
+      "cynthia.madrid83@hotmail.com",
+      "elisa.arias36@yahoo.com",
+      "eloisa.aragon75@hotmail.com",
+      "julia.alba95@yahoo.com",
+      "leticia.resendez1@gmail.com",
+      "ruben.hernandez75@yahoo.com",
+      "sofia.paez22@hotmail.com",
+      "violeta.amaya30@hotmail.com",
+      "zacarias.escamilla86@yahoo.com"
+    ],
+    "visited": [
+      "D09",
+      "D12",
+      "D15",
+      "D21",
+      "D39",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A030",
+      "A032",
+      "A042",
+      "A055",
+      "A058",
+      "A082",
+      "A147",
+      "A150",
+      "A151",
+      "A152",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "rocio.perez84@gmail.com",
+    "user_name": "Rocío Pérez",
+    "city_id": "C10",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT06",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "alberto.salcido13@gmail.com",
+      "dalia.vigil98@hotmail.com",
+      "eloisa.barreto51@gmail.com",
+      "pamela.orta49@yahoo.com",
+      "salvador.cotto97@yahoo.com",
+      "sandra.tejada88@yahoo.com",
+      "violeta.partida15@yahoo.com",
+      "yolanda.vaca16@hotmail.com"
+    ],
+    "visited": [
+      "D20",
+      "D28"
+    ],
+    "visited_attractions": [
+      "A075",
+      "A076",
+      "A108",
+      "A109"
+    ]
+  },
+  {
+    "user_email": "aldo.batista66@gmail.com",
+    "user_name": "Aldo Batista",
+    "city_id": "C05",
+    "interests": [
+      "CAT03",
+      "CAT08"
+    ],
+    "friends": [
+      "aurora.canales79@yahoo.com",
+      "claudia.zamora43@yahoo.com",
+      "elisa.arias36@yahoo.com",
+      "eloisa.aragon75@hotmail.com",
+      "eric.pineda56@hotmail.com",
+      "raquel.duran19@gmail.com",
+      "violeta.amaya30@hotmail.com",
+      "zacarias.escamilla86@yahoo.com"
+    ],
+    "visited": [
+      "D02",
+      "D07",
+      "D08",
+      "D11",
+      "D15",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A004",
+      "A006",
+      "A024",
+      "A027",
+      "A039",
+      "A057",
+      "A058",
+      "A125"
+    ]
+  },
+  {
+    "user_email": "gabino.velasquez98@hotmail.com",
+    "user_name": "Gabino Velásquez",
+    "city_id": "C19",
+    "interests": [
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "amanda.lira60@yahoo.com",
+      "arcelia.leal10@hotmail.com",
+      "cristian.ruelas1@yahoo.com",
+      "estefania.posada41@yahoo.com",
+      "josemanuel.ibarra67@yahoo.com",
+      "leonel.chavez41@gmail.com",
+      "liliana.ocasio47@gmail.com",
+      "miriam.villagomez95@yahoo.com",
+      "nicolas.barela77@yahoo.com",
+      "wendolin.gutierrez79@hotmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D05",
+      "D13",
+      "D26"
+    ],
+    "visited_attractions": [
+      "A002",
+      "A003",
+      "A015",
+      "A046",
+      "A049",
+      "A100",
+      "A102"
+    ]
+  },
+  {
+    "user_email": "amanda.lira60@yahoo.com",
+    "user_name": "Amanda Lira",
+    "city_id": "C03",
+    "interests": [
+      "CAT02",
+      "CAT04"
+    ],
+    "friends": [
+      "camila.negron98@yahoo.com",
+      "eloisa.delatorre81@gmail.com",
+      "frida.cardona83@gmail.com",
+      "gabino.velasquez98@hotmail.com",
+      "josemaria.barrios33@yahoo.com",
+      "julia.alba95@yahoo.com",
+      "leonor.collazo7@gmail.com",
+      "minerva.mercado97@gmail.com",
+      "renato.gamboa96@gmail.com",
+      "tania.hernadez38@gmail.com"
+    ],
+    "visited": [
+      "D05",
+      "D09",
+      "D15"
+    ],
+    "visited_attractions": [
+      "A018",
+      "A030",
+      "A057"
+    ]
+  },
+  {
+    "user_email": "wilfrido.ochoa64@gmail.com",
+    "user_name": "Wilfrido Ochoa",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "agustin.manzanares93@hotmail.com",
+      "alicia.arredondo96@gmail.com",
+      "perla.gil15@yahoo.com"
+    ],
+    "visited": [
+      "D01",
+      "D04",
+      "D05",
+      "D06",
+      "D16",
+      "D17",
+      "D20",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A002",
+      "A011",
+      "A012",
+      "A013",
+      "A015",
+      "A016",
+      "A019",
+      "A022",
+      "A059",
+      "A060",
+      "A062",
+      "A063",
+      "A064",
+      "A074",
+      "A076",
+      "A077",
+      "A125"
+    ]
+  },
+  {
+    "user_email": "aurora.canales79@yahoo.com",
+    "user_name": "Aurora Canales",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT05",
+      "CAT08"
+    ],
+    "friends": [
+      "aldo.batista66@gmail.com",
+      "claudia.zamora43@yahoo.com",
+      "elisa.arias36@yahoo.com",
+      "linda.delrio51@gmail.com",
+      "silvano.mena97@gmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D03",
+      "D04",
+      "D11",
+      "D14",
+      "D29",
+      "D35",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A001",
+      "A008",
+      "A014",
+      "A037",
+      "A038",
+      "A051",
+      "A052",
+      "A111",
+      "A133",
+      "A134",
+      "A151"
+    ]
+  },
+  {
+    "user_email": "ines.montero19@hotmail.com",
+    "user_name": "Inés Montero",
+    "city_id": "C07",
+    "interests": [
+      "CAT02",
+      "CAT04",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "agustin.manzanares93@hotmail.com",
+      "georgina.bueno53@gmail.com",
+      "israel.hidalgo16@gmail.com",
+      "miriam.aranda53@gmail.com",
+      "rolando.oquendo83@yahoo.com",
+      "ruben.hernandez75@yahoo.com",
+      "salma.cervantes34@gmail.com",
+      "uriel.jaimes34@hotmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D08",
+      "D27",
+      "D30",
+      "D33",
+      "D37",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A002",
+      "A003",
+      "A027",
+      "A028",
+      "A029",
+      "A103",
+      "A114",
+      "A115",
+      "A116",
+      "A126",
+      "A127",
+      "A139",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "wendolin.gutierrez79@hotmail.com",
+    "user_name": "Wendolin Gutiérrez",
+    "city_id": "C19",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT04",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "celia.nava36@yahoo.com",
+      "dalia.vigil98@hotmail.com",
+      "gabino.velasquez98@hotmail.com",
+      "josemanuel.ibarra67@yahoo.com",
+      "leonel.chavez41@gmail.com"
+    ],
+    "visited": [
+      "D12",
+      "D21"
+    ],
+    "visited_attractions": [
+      "A041",
+      "A045",
+      "A079",
+      "A081",
+      "A082"
+    ]
+  },
+  {
+    "user_email": "salma.cervantes34@gmail.com",
+    "user_name": "Salma Cervantes",
+    "city_id": "C02",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT04",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "emiliano.galvez65@yahoo.com",
+      "gabriela.burgos17@gmail.com",
+      "ines.montero19@hotmail.com",
+      "lucas.saucedo4@yahoo.com",
+      "marcos.delagarza93@gmail.com",
+      "rocio.toledo33@hotmail.com",
+      "silvano.mena97@gmail.com"
+    ],
+    "visited": [
+      "D13",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A046",
+      "A047",
+      "A048",
+      "A144",
+      "A146"
+    ]
+  },
+  {
+    "user_email": "bruno.delatorre36@yahoo.com",
+    "user_name": "Bruno de la Torre",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT06"
+    ],
+    "friends": [
+      "andres.montanez65@yahoo.com",
+      "carla.quezada21@hotmail.com",
+      "elena.holguin67@yahoo.com",
+      "ignacio.alcantar93@gmail.com"
+    ],
+    "visited": [
+      "D02",
+      "D06",
+      "D21",
+      "D36"
+    ],
+    "visited_attractions": [
+      "A004",
+      "A019",
+      "A022",
+      "A079",
+      "A080",
+      "A138"
+    ]
+  },
+  {
+    "user_email": "santiago.vazquez64@hotmail.com",
+    "user_name": "Santiago Vázquez",
+    "city_id": "C02",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT05"
+    ],
+    "friends": [
+      "emiliano.galvez65@yahoo.com",
+      "hernan.menchaca35@gmail.com",
+      "ignacio.alcantar93@gmail.com",
+      "norma.covarrubias10@gmail.com",
+      "rosalia.godinez54@gmail.com",
+      "salvador.cotto97@yahoo.com"
+    ],
+    "visited": [
+      "D07",
+      "D15",
+      "D23",
+      "D27",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A023",
+      "A024",
+      "A025",
+      "A026",
+      "A055",
+      "A057",
+      "A058",
+      "A090",
+      "A105",
+      "A106",
+      "A147",
+      "A150"
+    ]
+  },
+  {
+    "user_email": "augusto.deanda16@hotmail.com",
+    "user_name": "Augusto de Anda",
+    "city_id": "C01",
+    "interests": [
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "abel.carrasco30@gmail.com",
+      "frida.cardona83@gmail.com",
+      "gonzalo.preciado90@hotmail.com",
+      "ruben.hernandez75@yahoo.com",
+      "santiago.alcala99@yahoo.com"
+    ],
+    "visited": [
+      "D04",
+      "D09",
+      "D13",
+      "D21"
+    ],
+    "visited_attractions": [
+      "A011",
+      "A032",
+      "A046",
+      "A048",
+      "A049",
+      "A050",
+      "A080",
+      "A081"
+    ]
+  },
+  {
+    "user_email": "cristobal.urbina6@hotmail.com",
+    "user_name": "Cristobal Urbina",
+    "city_id": "C15",
+    "interests": [
+      "CAT04",
+      "CAT06"
+    ],
+    "friends": [
+      "benjamin.guerrero13@yahoo.com",
+      "claudia.zamora43@yahoo.com",
+      "gustavo.montoya44@gmail.com",
+      "irene.regalado12@yahoo.com",
+      "leticia.resendez1@gmail.com",
+      "raul.garay70@gmail.com",
+      "rosa.zapata5@yahoo.com"
+    ],
+    "visited": [
+      "D09",
+      "D23",
+      "D25",
+      "D27",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A030",
+      "A032",
+      "A090",
+      "A097",
+      "A105",
+      "A107",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "juana.bahena34@yahoo.com",
+    "user_name": "Juana Bahena",
+    "city_id": "C20",
+    "interests": [
+      "CAT02",
+      "CAT04",
+      "CAT05",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "camilo.najera15@yahoo.com",
+      "gustavo.gallegos24@hotmail.com",
+      "josemaria.vergara17@hotmail.com",
+      "martin.amaya35@yahoo.com",
+      "vicente.delatorre49@yahoo.com",
+      "zacarias.escamilla86@yahoo.com"
+    ],
+    "visited": [
+      "D15",
+      "D16",
+      "D19",
+      "D26",
+      "D27",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A055",
+      "A056",
+      "A057",
+      "A059",
+      "A072",
+      "A099",
+      "A102",
+      "A103",
+      "A105",
+      "A144",
+      "A145",
+      "A146"
+    ]
+  },
+  {
+    "user_email": "natalia.zayas16@yahoo.com",
+    "user_name": "Natalia Zayas",
+    "city_id": "C03",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT05"
+    ],
+    "friends": [
+      "alonso.anguiano52@gmail.com",
+      "citlali.segovia20@yahoo.com",
+      "humberto.soliz49@yahoo.com",
+      "jaqueline.jasso55@hotmail.com",
+      "liliana.ocasio47@gmail.com",
+      "mayte.beltran14@hotmail.com",
+      "raul.garay70@gmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D04",
+      "D19",
+      "D24"
+    ],
+    "visited_attractions": [
+      "A008",
+      "A010",
+      "A012",
+      "A073",
+      "A091"
+    ]
+  },
+  {
+    "user_email": "pablo.benitez87@yahoo.com",
+    "user_name": "Pablo Benítez",
+    "city_id": "C02",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT08"
+    ],
+    "friends": [
+      "dulcemaria.olmos71@yahoo.com",
+      "pamela.orta49@yahoo.com",
+      "silvano.bernal4@gmail.com"
+    ],
+    "visited": [
+      "D04",
+      "D07",
+      "D10",
+      "D14",
+      "D25",
+      "D26"
+    ],
+    "visited_attractions": [
+      "A010",
+      "A011",
+      "A014",
+      "A024",
+      "A026",
+      "A034",
+      "A036",
+      "A051",
+      "A052",
+      "A095",
+      "A098",
+      "A100"
+    ]
+  },
+  {
+    "user_email": "josecarlos.garcia42@yahoo.com",
+    "user_name": "José Carlos García",
+    "city_id": "C04",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "abelardo.batista35@gmail.com",
+      "agustin.vasquez76@yahoo.com",
+      "andres.montanez65@yahoo.com",
+      "andres.urrutia73@hotmail.com",
+      "berta.galvez68@yahoo.com",
+      "bianca.centeno73@hotmail.com",
+      "caridad.corral1@yahoo.com",
+      "karina.hernandes78@hotmail.com",
+      "serafin.noriega39@hotmail.com",
+      "violeta.partida15@yahoo.com"
+    ],
+    "visited": [
+      "D06",
+      "D07",
+      "D13",
+      "D16",
+      "D25"
+    ],
+    "visited_attractions": [
+      "A019",
+      "A022",
+      "A024",
+      "A025",
+      "A048",
+      "A050",
+      "A060",
+      "A061",
+      "A095",
+      "A096",
+      "A097",
+      "A098"
+    ]
+  },
+  {
+    "user_email": "rosalia.godinez54@gmail.com",
+    "user_name": "Rosalia Godínez",
+    "city_id": "C02",
+    "interests": [
+      "CAT02",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "dalia.vigil98@hotmail.com",
+      "eloisa.delatorre81@gmail.com",
+      "gerardo.maldonado13@hotmail.com",
+      "hernan.menchaca35@gmail.com",
+      "rosa.zapata5@yahoo.com",
+      "santiago.vazquez64@hotmail.com"
+    ],
+    "visited": [
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D16",
+      "D25",
+      "D28",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A034",
+      "A036",
+      "A038",
+      "A044",
+      "A045",
+      "A046",
+      "A047",
+      "A059",
+      "A096",
+      "A108",
+      "A126",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "sofia.olivas58@hotmail.com",
+    "user_name": "Sofía Olivas",
+    "city_id": "C11",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT07"
+    ],
+    "friends": [
+      "adela.caldera22@yahoo.com",
+      "irene.tejada46@yahoo.com",
+      "josecarlos.amador97@yahoo.com",
+      "luismanuel.carreon99@yahoo.com",
+      "martha.rael12@hotmail.com",
+      "minerva.mercado97@gmail.com",
+      "sonia.montano64@yahoo.com"
+    ],
+    "visited": [
+      "D02",
+      "D20",
+      "D36"
+    ],
+    "visited_attractions": [
+      "A005",
+      "A078",
+      "A138"
+    ]
+  },
+  {
+    "user_email": "martha.rael12@hotmail.com",
+    "user_name": "Martha Rael",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT04",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "gonzalo.preciado90@hotmail.com",
+      "gustavo.montoya44@gmail.com",
+      "sofia.olivas58@hotmail.com",
+      "violeta.partida15@yahoo.com",
+      "zacarias.escamilla86@yahoo.com"
+    ],
+    "visited": [
+      "D04",
+      "D16"
+    ],
+    "visited_attractions": [
+      "A010",
+      "A014",
+      "A059"
+    ]
+  },
+  {
+    "user_email": "adela.caldera22@yahoo.com",
+    "user_name": "Adela Caldera",
+    "city_id": "C11",
+    "interests": [
+      "CAT04",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "concepcion.arenas63@yahoo.com",
+      "isabel.sandoval72@yahoo.com",
+      "jos.galvez96@hotmail.com",
+      "liliana.moreno39@yahoo.com",
+      "luismanuel.carreon99@yahoo.com",
+      "luismiguel.dejesus37@hotmail.com",
+      "sofia.olivas58@hotmail.com"
+    ],
+    "visited": [
+      "D07",
+      "D08",
+      "D10",
+      "D13",
+      "D34",
+      "D36"
+    ],
+    "visited_attractions": [
+      "A024",
+      "A028",
+      "A036",
+      "A046",
+      "A047",
+      "A048",
+      "A049",
+      "A129",
+      "A136",
+      "A138"
+    ]
+  },
+  {
+    "user_email": "linda.mena80@yahoo.com",
+    "user_name": "Linda Mena",
+    "city_id": "C01",
+    "interests": [
+      "CAT02",
+      "CAT08"
+    ],
+    "friends": [
+      "benjamin.guerrero13@yahoo.com",
+      "gonzalo.nino60@gmail.com",
+      "karina.hernandes78@hotmail.com",
+      "perla.gil15@yahoo.com"
+    ],
+    "visited": [
+      "D10",
+      "D13",
+      "D23",
+      "D26",
+      "D29",
+      "D32",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A036",
+      "A050",
+      "A090",
+      "A099",
+      "A101",
+      "A102",
+      "A111",
+      "A112",
+      "A113",
+      "A122",
+      "A123",
+      "A124",
+      "A125"
+    ]
+  },
+  {
+    "user_email": "horacio.jimenez50@yahoo.com",
+    "user_name": "Horacio Jiménez",
+    "city_id": "C02",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "agustin.vasquez76@yahoo.com",
+      "dulcemaria.olmos71@yahoo.com",
+      "eloisa.barreto51@gmail.com",
+      "georgina.bueno53@gmail.com",
+      "josemaria.barrios33@yahoo.com",
+      "linda.delrio51@gmail.com",
+      "minerva.posada43@yahoo.com",
+      "miriam.villagomez95@yahoo.com"
+    ],
+    "visited": [
+      "D03",
+      "D08",
+      "D10",
+      "D12",
+      "D19",
+      "D32",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A009",
+      "A028",
+      "A035",
+      "A041",
+      "A042",
+      "A044",
+      "A073",
+      "A123",
+      "A150"
+    ]
+  },
+  {
+    "user_email": "uriel.jaimes34@hotmail.com",
+    "user_name": "Uriel Jaimes",
+    "city_id": "C07",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT05",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "bernardo.miranda1@yahoo.com",
+      "estefania.posada41@yahoo.com",
+      "humberto.soliz49@yahoo.com",
+      "ines.montero19@hotmail.com",
+      "irma.lozano4@gmail.com",
+      "luz.jurado41@yahoo.com",
+      "violeta.partida15@yahoo.com"
+    ],
+    "visited": [
+      "D09",
+      "D20",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A030",
+      "A031",
+      "A032",
+      "A033",
+      "A077",
+      "A149",
+      "A150"
+    ]
+  },
+  {
+    "user_email": "julia.alba95@yahoo.com",
+    "user_name": "Julia Alba",
+    "city_id": "C02",
+    "interests": [
+      "CAT02",
+      "CAT04",
+      "CAT06"
+    ],
+    "friends": [
+      "abel.carrasco30@gmail.com",
+      "amanda.lira60@yahoo.com",
+      "david.meraz79@hotmail.com",
+      "emiliano.galvez65@yahoo.com",
+      "hernan.menchaca35@gmail.com",
+      "irene.bustamante31@yahoo.com",
+      "lilia.feliciano77@yahoo.com",
+      "liliana.moreno39@yahoo.com",
+      "pamela.orta49@yahoo.com"
+    ],
+    "visited": [
+      "D01",
+      "D19",
+      "D26"
+    ],
+    "visited_attractions": [
+      "A003",
+      "A071",
+      "A073",
+      "A100",
+      "A102"
+    ]
+  },
+  {
+    "user_email": "nancy.jaramillo35@hotmail.com",
+    "user_name": "Nancy Jaramillo",
+    "city_id": "C04",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "bianca.centeno73@hotmail.com",
+      "luisa.quintanilla42@yahoo.com",
+      "manuel.lomeli98@gmail.com",
+      "salvador.cotto97@yahoo.com",
+      "violeta.partida15@yahoo.com"
+    ],
+    "visited": [
+      "D01",
+      "D03",
+      "D12",
+      "D31",
+      "D34",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A002",
+      "A003",
+      "A008",
+      "A041",
+      "A042",
+      "A045",
+      "A118",
+      "A120",
+      "A129",
+      "A130",
+      "A131",
+      "A152"
+    ]
+  },
+  {
+    "user_email": "jaqueline.armenta95@hotmail.com",
+    "user_name": "Jaqueline Armenta",
+    "city_id": "C03",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT06"
+    ],
+    "friends": [
+      "frida.cardona83@gmail.com",
+      "gabriela.burgos17@gmail.com",
+      "julia.cavazos94@gmail.com",
+      "noemi.reynoso61@hotmail.com",
+      "sandra.leiva24@gmail.com",
+      "sandra.tejada88@yahoo.com",
+      "santiago.alcala99@yahoo.com",
+      "silvano.mena97@gmail.com",
+      "tania.hernadez38@gmail.com",
+      "violeta.amaya30@hotmail.com"
+    ],
+    "visited": [
+      "D20",
+      "D27",
+      "D32"
+    ],
+    "visited_attractions": [
+      "A074",
+      "A075",
+      "A076",
+      "A077",
+      "A103",
+      "A104",
+      "A105",
+      "A107",
+      "A123",
+      "A124"
+    ]
+  },
+  {
+    "user_email": "camila.negron98@yahoo.com",
+    "user_name": "Camila Negrón",
+    "city_id": "C28",
+    "interests": [
+      "CAT02",
+      "CAT06"
+    ],
+    "friends": [
+      "amanda.lira60@yahoo.com",
+      "catalina.torrez75@yahoo.com",
+      "lilia.mejia23@gmail.com",
+      "mayte.beltran14@hotmail.com",
+      "noemi.reynoso61@hotmail.com"
+    ],
+    "visited": [
+      "D09",
+      "D10",
+      "D14",
+      "D25",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A030",
+      "A033",
+      "A035",
+      "A051",
+      "A052",
+      "A053",
+      "A095",
+      "A097",
+      "A098",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "liliana.moreno39@yahoo.com",
+    "user_name": "Liliana Moreno",
+    "city_id": "C10",
+    "interests": [
+      "CAT03",
+      "CAT05"
+    ],
+    "friends": [
+      "abraham.romero39@yahoo.com",
+      "adela.caldera22@yahoo.com",
+      "alejandra.llamas22@hotmail.com",
+      "eloisa.aragon75@hotmail.com",
+      "isabela.najera7@gmail.com",
+      "jorgeluis.vallejo59@yahoo.com",
+      "julia.alba95@yahoo.com",
+      "lucas.saucedo4@yahoo.com"
+    ],
+    "visited": [
+      "D08",
+      "D23",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A028",
+      "A029",
+      "A088",
+      "A089",
+      "A148",
+      "A149",
+      "A150"
+    ]
+  },
+  {
+    "user_email": "hernan.menchaca35@gmail.com",
+    "user_name": "Hernán Menchaca",
+    "city_id": "C02",
+    "interests": [
+      "CAT03",
+      "CAT05"
+    ],
+    "friends": [
+      "alberto.salcido13@gmail.com",
+      "dolores.gallegos95@yahoo.com",
+      "julia.alba95@yahoo.com",
+      "leonor.serna98@yahoo.com",
+      "miriam.villagomez95@yahoo.com",
+      "norma.covarrubias10@gmail.com",
+      "rosalia.godinez54@gmail.com",
+      "santiago.vazquez64@hotmail.com"
+    ],
+    "visited": [
+      "D05",
+      "D09",
+      "D12",
+      "D17",
+      "D35"
+    ],
+    "visited_attractions": [
+      "A017",
+      "A031",
+      "A042",
+      "A044",
+      "A064",
+      "A132",
+      "A135"
+    ]
+  },
+  {
+    "user_email": "luz.jurado41@yahoo.com",
+    "user_name": "Luz Jurado",
+    "city_id": "C17",
+    "interests": [
+      "CAT02",
+      "CAT04",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "cristian.tapia2@hotmail.com",
+      "david.cortez92@hotmail.com",
+      "leonor.serna98@yahoo.com",
+      "luisa.quintanilla42@yahoo.com",
+      "mayte.beltran14@hotmail.com",
+      "minerva.mercado97@gmail.com",
+      "uriel.jaimes34@hotmail.com"
+    ],
+    "visited": [
+      "D07",
+      "D23",
+      "D32"
+    ],
+    "visited_attractions": [
+      "A023",
+      "A025",
+      "A089",
+      "A090",
+      "A123"
+    ]
+  },
+  {
+    "user_email": "elvia.benitez91@hotmail.com",
+    "user_name": "Elvia Benítez",
+    "city_id": "C08",
+    "interests": [
+      "CAT04",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "berta.murillo18@yahoo.com",
+      "dulcemaria.olmos71@yahoo.com",
+      "minerva.posada43@yahoo.com"
+    ],
+    "visited": [
+      "D02",
+      "D08",
+      "D13",
+      "D15",
+      "D16",
+      "D20",
+      "D26",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A004",
+      "A027",
+      "A029",
+      "A047",
+      "A049",
+      "A050",
+      "A058",
+      "A061",
+      "A074",
+      "A075",
+      "A077",
+      "A078",
+      "A099",
+      "A100",
+      "A101",
+      "A151",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "dolores.gallegos95@yahoo.com",
+    "user_name": "Dolores Gallegos",
+    "city_id": "C02",
+    "interests": [
+      "CAT03",
+      "CAT04",
+      "CAT08"
+    ],
+    "friends": [
+      "emiliano.galvez65@yahoo.com",
+      "gabriela.burgos17@gmail.com",
+      "gonzalo.peres58@yahoo.com",
+      "hernan.menchaca35@gmail.com",
+      "ines.paez72@gmail.com",
+      "mauro.cantu73@yahoo.com",
+      "roberto.rincon36@yahoo.com",
+      "vicente.delatorre49@yahoo.com"
+    ],
+    "visited": [
+      "D03",
+      "D35"
+    ],
+    "visited_attractions": [
+      "A007",
+      "A009",
+      "A132",
+      "A133",
+      "A134",
+      "A135"
+    ]
+  },
+  {
+    "user_email": "andres.montanez65@yahoo.com",
+    "user_name": "Andrés Montañez",
+    "city_id": "C04",
+    "interests": [
+      "CAT02",
+      "CAT03"
+    ],
+    "friends": [
+      "andres.urrutia73@hotmail.com",
+      "berta.galvez68@yahoo.com",
+      "bruno.delatorre36@yahoo.com",
+      "josecarlos.garcia42@yahoo.com",
+      "manuel.lomeli98@gmail.com",
+      "serafin.noriega39@hotmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D08",
+      "D13",
+      "D14",
+      "D16",
+      "D19",
+      "D26"
+    ],
+    "visited_attractions": [
+      "A002",
+      "A028",
+      "A029",
+      "A050",
+      "A053",
+      "A060",
+      "A061",
+      "A073",
+      "A102"
+    ]
+  },
+  {
+    "user_email": "emiliano.galvez65@yahoo.com",
+    "user_name": "Emiliano Gálvez",
+    "city_id": "C02",
+    "interests": [
+      "CAT05",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "bianca.centeno73@hotmail.com",
+      "carla.quezada21@hotmail.com",
+      "cristian.ruelas1@yahoo.com",
+      "dolores.gallegos95@yahoo.com",
+      "esperanza.olvera45@gmail.com",
+      "gonzalo.peres58@yahoo.com",
+      "julia.alba95@yahoo.com",
+      "norma.covarrubias10@gmail.com",
+      "salma.cervantes34@gmail.com",
+      "santiago.vazquez64@hotmail.com"
+    ],
+    "visited": [
+      "D08",
+      "D21",
+      "D23",
+      "D28",
+      "D30"
+    ],
+    "visited_attractions": [
+      "A028",
+      "A029",
+      "A079",
+      "A090",
+      "A108",
+      "A114"
+    ]
+  },
+  {
+    "user_email": "isabela.najera7@gmail.com",
+    "user_name": "Isabela Nájera",
+    "city_id": "C06",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT04"
+    ],
+    "friends": [
+      "claudio.sanabria67@hotmail.com",
+      "cynthia.madrid83@hotmail.com",
+      "gonzalo.preciado90@hotmail.com",
+      "irene.regalado12@yahoo.com",
+      "liliana.moreno39@yahoo.com",
+      "liliana.ocasio47@gmail.com"
+    ],
+    "visited": [
+      "D02",
+      "D06",
+      "D12",
+      "D13",
+      "D20",
+      "D26",
+      "D39",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A006",
+      "A019",
+      "A020",
+      "A044",
+      "A046",
+      "A048",
+      "A049",
+      "A075",
+      "A076",
+      "A101",
+      "A148",
+      "A151",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "dalia.vigil98@hotmail.com",
+    "user_name": "Dalia Vigil",
+    "city_id": "C10",
+    "interests": [
+      "CAT01",
+      "CAT04",
+      "CAT05"
+    ],
+    "friends": [
+      "bianca.centeno73@hotmail.com",
+      "claudia.zamora43@yahoo.com",
+      "eric.pineda56@hotmail.com",
+      "fabiola.jasso69@hotmail.com",
+      "pamela.orta49@yahoo.com",
+      "rocio.perez84@gmail.com",
+      "rosalia.godinez54@gmail.com",
+      "santiago.alcala99@yahoo.com",
+      "veronica.guzman35@hotmail.com",
+      "wendolin.gutierrez79@hotmail.com"
+    ],
+    "visited": [
+      "D06",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A022",
+      "A147",
+      "A150"
+    ]
+  },
+  {
+    "user_email": "salvador.cotto97@yahoo.com",
+    "user_name": "Salvador Cotto",
+    "city_id": "C02",
+    "interests": [
+      "CAT03",
+      "CAT06"
+    ],
+    "friends": [
+      "gonzalo.nino60@gmail.com",
+      "gonzalo.peres58@yahoo.com",
+      "nancy.jaramillo35@hotmail.com",
+      "nelly.cortez36@gmail.com",
+      "rocio.perez84@gmail.com",
+      "salvador.bustos34@hotmail.com",
+      "santiago.vazquez64@hotmail.com"
+    ],
+    "visited": [
+      "D02",
+      "D06",
+      "D20",
+      "D24",
+      "D25",
+      "D30",
+      "D36",
+      "D37"
+    ],
+    "visited_attractions": [
+      "A005",
+      "A022",
+      "A074",
+      "A075",
+      "A091",
+      "A096",
+      "A098",
+      "A114",
+      "A115",
+      "A137",
+      "A143"
+    ]
+  },
+  {
+    "user_email": "susana.olvera88@hotmail.com",
+    "user_name": "Susana Olvera",
+    "city_id": "C03",
+    "interests": [
+      "CAT03",
+      "CAT05"
+    ],
+    "friends": [
+      "elisa.arias36@yahoo.com",
+      "jaqueline.jasso55@hotmail.com",
+      "julia.cavazos94@gmail.com"
+    ],
+    "visited": [
+      "D02",
+      "D10",
+      "D11",
+      "D34",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A004",
+      "A006",
+      "A034",
+      "A038",
+      "A130",
+      "A147",
+      "A148",
+      "A150"
+    ]
+  },
+  {
+    "user_email": "rocio.toledo33@hotmail.com",
+    "user_name": "Rocío Toledo",
+    "city_id": "C02",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT05"
+    ],
+    "friends": [
+      "alonso.anguiano52@gmail.com",
+      "cristian.ruelas1@yahoo.com",
+      "salma.cervantes34@gmail.com"
+    ],
+    "visited": [
+      "D04",
+      "D15",
+      "D30"
+    ],
+    "visited_attractions": [
+      "A010",
+      "A011",
+      "A012",
+      "A013",
+      "A014",
+      "A055",
+      "A115"
+    ]
+  },
+  {
+    "user_email": "gerardo.maldonado13@hotmail.com",
+    "user_name": "Gerardo Maldonado",
+    "city_id": "C27",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT05",
+      "CAT06"
+    ],
+    "friends": [
+      "alberto.salcido13@gmail.com",
+      "carla.quezada21@hotmail.com",
+      "estefania.posada41@yahoo.com",
+      "noemi.reynoso61@hotmail.com",
+      "rosalia.godinez54@gmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D06",
+      "D17",
+      "D19",
+      "D25",
+      "D36"
+    ],
+    "visited_attractions": [
+      "A002",
+      "A003",
+      "A020",
+      "A062",
+      "A064",
+      "A065",
+      "A073",
+      "A098",
+      "A136",
+      "A137"
+    ]
+  },
+  {
+    "user_email": "luismiguel.gurule23@gmail.com",
+    "user_name": "Luis Miguel Gurule",
+    "city_id": "C01",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "benjamin.guerrero13@yahoo.com",
+      "eloisa.delatorre81@gmail.com",
+      "gustavo.montoya44@gmail.com",
+      "ignacio.alcantar93@gmail.com",
+      "pedro.rael99@yahoo.com",
+      "perla.gil15@yahoo.com",
+      "sandra.tejada88@yahoo.com"
+    ],
+    "visited": [
+      "D05",
+      "D16",
+      "D18",
+      "D19",
+      "D29",
+      "D33",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A015",
+      "A017",
+      "A060",
+      "A061",
+      "A067",
+      "A068",
+      "A071",
+      "A112",
+      "A113",
+      "A125",
+      "A127",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "gabriela.bonilla51@yahoo.com",
+    "user_name": "Gabriela Bonilla",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT05"
+    ],
+    "friends": [
+      "amanda.olmos14@yahoo.com",
+      "carla.quezada21@hotmail.com",
+      "julia.cavazos94@gmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D04",
+      "D05",
+      "D09",
+      "D13",
+      "D23",
+      "D37"
+    ],
+    "visited_attractions": [
+      "A008",
+      "A010",
+      "A014",
+      "A017",
+      "A031",
+      "A048",
+      "A050",
+      "A088",
+      "A090",
+      "A142"
+    ]
+  },
+  {
+    "user_email": "martin.amaya35@yahoo.com",
+    "user_name": "Martín Amaya",
+    "city_id": "C24",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT04",
+      "CAT07"
+    ],
+    "friends": [
+      "camilo.najera15@yahoo.com",
+      "conchita.barraza55@gmail.com",
+      "elena.martinez43@yahoo.com",
+      "irene.regalado12@yahoo.com",
+      "josemanuel.ibarra67@yahoo.com",
+      "juana.bahena34@yahoo.com",
+      "lorena.esparza68@gmail.com"
+    ],
+    "visited": [
+      "D09",
+      "D11",
+      "D15",
+      "D20",
+      "D30",
+      "D31",
+      "D36",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A030",
+      "A032",
+      "A033",
+      "A038",
+      "A039",
+      "A040",
+      "A056",
+      "A058",
+      "A074",
+      "A076",
+      "A078",
+      "A115",
+      "A117",
+      "A136",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "roberto.rincon36@yahoo.com",
+    "user_name": "Roberto Rincón",
+    "city_id": "C02",
+    "interests": [
+      "CAT02",
+      "CAT08"
+    ],
+    "friends": [
+      "dolores.gallegos95@yahoo.com",
+      "eloisa.barreto51@gmail.com",
+      "esperanza.olvera45@gmail.com",
+      "guadalupe.quinonez21@yahoo.com",
+      "josemaria.barrios33@yahoo.com",
+      "leonardo.rivera26@hotmail.com",
+      "lilia.feliciano77@yahoo.com"
+    ],
+    "visited": [
+      "D07",
+      "D09",
+      "D14",
+      "D27",
+      "D28",
+      "D32"
+    ],
+    "visited_attractions": [
+      "A023",
+      "A024",
+      "A025",
+      "A032",
+      "A033",
+      "A051",
+      "A104",
+      "A108",
+      "A110",
+      "A122"
+    ]
+  },
+  {
+    "user_email": "esperanza.olvera45@gmail.com",
+    "user_name": "Esperanza Olvera",
+    "city_id": "C02",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT07"
+    ],
+    "friends": [
+      "emiliano.galvez65@yahoo.com",
+      "indira.ortiz13@gmail.com",
+      "roberto.rincon36@yahoo.com"
+    ],
+    "visited": [
+      "D23",
+      "D25",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A090",
+      "A096",
+      "A144",
+      "A145"
+    ]
+  },
+  {
+    "user_email": "yolanda.vaca16@hotmail.com",
+    "user_name": "Yolanda Vaca",
+    "city_id": "C26",
+    "interests": [
+      "CAT01",
+      "CAT04",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "eloisa.delatorre81@gmail.com",
+      "irma.lozano4@gmail.com",
+      "jacobo.nazario46@hotmail.com",
+      "jaqueline.jasso55@hotmail.com",
+      "lilia.feliciano77@yahoo.com",
+      "manuel.lomeli98@gmail.com",
+      "mauro.cantu73@yahoo.com",
+      "minerva.mercado97@gmail.com",
+      "miriam.villagomez95@yahoo.com",
+      "rocio.perez84@gmail.com"
+    ],
+    "visited": [
+      "D09",
+      "D14",
+      "D29",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A033",
+      "A052",
+      "A113",
+      "A125",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "sofia.paez22@hotmail.com",
+    "user_name": "Sofía Páez",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT04",
+      "CAT07"
+    ],
+    "friends": [
+      "alberto.salcido13@gmail.com",
+      "david.meraz79@hotmail.com",
+      "eric.pineda56@hotmail.com",
+      "georgina.bueno53@gmail.com",
+      "ignacio.alcantar93@gmail.com",
+      "isabela.varela4@hotmail.com",
+      "ruben.hernandez75@yahoo.com"
+    ],
+    "visited": [
+      "D17",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A062",
+      "A065",
+      "A151"
+    ]
+  },
+  {
+    "user_email": "mayte.beltran14@hotmail.com",
+    "user_name": "Mayte Beltrán",
+    "city_id": "C28",
+    "interests": [
+      "CAT03",
+      "CAT05",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "camila.negron98@yahoo.com",
+      "luz.jurado41@yahoo.com",
+      "natalia.zayas16@yahoo.com",
+      "pedro.rael99@yahoo.com"
+    ],
+    "visited": [
+      "D05",
+      "D06",
+      "D12",
+      "D16",
+      "D22",
+      "D35"
+    ],
+    "visited_attractions": [
+      "A017",
+      "A018",
+      "A020",
+      "A021",
+      "A041",
+      "A042",
+      "A045",
+      "A061",
+      "A087",
+      "A132",
+      "A134"
+    ]
+  },
+  {
+    "user_email": "agustin.manzanares93@hotmail.com",
+    "user_name": "Agustín Manzanares",
+    "city_id": "C09",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT05"
+    ],
+    "friends": [
+      "altagracia.uribe34@gmail.com",
+      "ines.montero19@hotmail.com",
+      "rosario.saiz7@yahoo.com",
+      "wilfrido.ochoa64@gmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D08"
+    ],
+    "visited_attractions": [
+      "A009",
+      "A027",
+      "A028",
+      "A029"
+    ]
+  },
+  {
+    "user_email": "ricardo.benavidez58@hotmail.com",
+    "user_name": "Ricardo Benavídez",
+    "city_id": "C29",
+    "interests": [
+      "CAT01",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "carla.quezada21@hotmail.com",
+      "gonzalo.nino60@gmail.com",
+      "leonel.chavez41@gmail.com",
+      "leticia.resendez1@gmail.com",
+      "salvador.partida61@gmail.com",
+      "sonia.montano64@yahoo.com"
+    ],
+    "visited": [
+      "D22",
+      "D32"
+    ],
+    "visited_attractions": [
+      "A085",
+      "A086",
+      "A124"
+    ]
+  },
+  {
+    "user_email": "eloisa.barreto51@gmail.com",
+    "user_name": "Eloisa Barreto",
+    "city_id": "C10",
+    "interests": [
+      "CAT02",
+      "CAT04",
+      "CAT05",
+      "CAT06"
+    ],
+    "friends": [
+      "bianca.centeno73@hotmail.com",
+      "fabiola.jasso69@hotmail.com",
+      "horacio.jimenez50@yahoo.com",
+      "lorena.esparza68@gmail.com",
+      "lucas.saucedo4@yahoo.com",
+      "pamela.orta49@yahoo.com",
+      "roberto.rincon36@yahoo.com",
+      "rocio.perez84@gmail.com",
+      "rufino.torrez12@gmail.com",
+      "santiago.alcala99@yahoo.com"
+    ],
+    "visited": [
+      "D11",
+      "D17",
+      "D24",
+      "D26",
+      "D28",
+      "D29",
+      "D31",
+      "D37"
+    ],
+    "visited_attractions": [
+      "A039",
+      "A040",
+      "A063",
+      "A064",
+      "A091",
+      "A101",
+      "A109",
+      "A110",
+      "A112",
+      "A113",
+      "A117",
+      "A118",
+      "A119",
+      "A140",
+      "A142"
+    ]
+  },
+  {
+    "user_email": "tania.hernadez38@gmail.com",
+    "user_name": "Tania Hernádez",
+    "city_id": "C03",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT04",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "amanda.lira60@yahoo.com",
+      "clemente.ramon61@yahoo.com",
+      "clemente.toledo23@hotmail.com",
+      "jaqueline.armenta95@hotmail.com",
+      "jos.galvez96@hotmail.com",
+      "raquel.salinas48@gmail.com",
+      "raul.garay70@gmail.com"
+    ],
+    "visited": [
+      "D09",
+      "D14",
+      "D22",
+      "D23",
+      "D24",
+      "D25",
+      "D28"
+    ],
+    "visited_attractions": [
+      "A030",
+      "A031",
+      "A032",
+      "A033",
+      "A053",
+      "A084",
+      "A085",
+      "A086",
+      "A087",
+      "A089",
+      "A091",
+      "A092",
+      "A093",
+      "A094",
+      "A095",
+      "A096",
+      "A098",
+      "A108"
+    ]
+  },
+  {
+    "user_email": "elena.martinez43@yahoo.com",
+    "user_name": "Elena Martínez",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT03",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "isabela.varela4@hotmail.com",
+      "martin.amaya35@yahoo.com",
+      "nelly.cortez36@gmail.com",
+      "sandra.leiva24@gmail.com"
+    ],
+    "visited": [
+      "D13",
+      "D20",
+      "D23",
+      "D25",
+      "D35",
+      "D36",
+      "D37"
+    ],
+    "visited_attractions": [
+      "A048",
+      "A074",
+      "A075",
+      "A076",
+      "A078",
+      "A088",
+      "A090",
+      "A098",
+      "A132",
+      "A133",
+      "A134",
+      "A136",
+      "A139",
+      "A142",
+      "A143"
+    ]
+  },
+  {
+    "user_email": "mauro.cantu73@yahoo.com",
+    "user_name": "Mauro Cantú",
+    "city_id": "C14",
+    "interests": [
+      "CAT01",
+      "CAT05"
+    ],
+    "friends": [
+      "arcelia.leal10@hotmail.com",
+      "claudio.sanabria67@hotmail.com",
+      "dolores.gallegos95@yahoo.com",
+      "pedro.rael99@yahoo.com",
+      "rolando.oquendo83@yahoo.com",
+      "rosario.saiz7@yahoo.com",
+      "sandra.tejada88@yahoo.com",
+      "yolanda.vaca16@hotmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D02",
+      "D19",
+      "D20",
+      "D22",
+      "D36",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A001",
+      "A004",
+      "A005",
+      "A006",
+      "A071",
+      "A075",
+      "A076",
+      "A077",
+      "A086",
+      "A087",
+      "A138",
+      "A147",
+      "A149",
+      "A150"
+    ]
+  },
+  {
+    "user_email": "josemaria.vergara17@hotmail.com",
+    "user_name": "José María Vergara",
+    "city_id": "C20",
+    "interests": [
+      "CAT01",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "alfredo.linares82@hotmail.com",
+      "juana.bahena34@yahoo.com",
+      "leticia.resendez1@gmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D07",
+      "D10",
+      "D17",
+      "D21",
+      "D38",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A001",
+      "A002",
+      "A003",
+      "A025",
+      "A035",
+      "A062",
+      "A063",
+      "A065",
+      "A079",
+      "A080",
+      "A081",
+      "A144",
+      "A151"
+    ]
+  },
+  {
+    "user_email": "arcelia.leal10@hotmail.com",
+    "user_name": "Arcelia Leal",
+    "city_id": "C14",
+    "interests": [
+      "CAT02",
+      "CAT04",
+      "CAT06",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "abraham.romero39@yahoo.com",
+      "celia.nava36@yahoo.com",
+      "clemente.toledo23@hotmail.com",
+      "concepcion.arenas63@yahoo.com",
+      "gabino.velasquez98@hotmail.com",
+      "marcos.delagarza93@gmail.com",
+      "mauro.cantu73@yahoo.com",
+      "virginia.casares67@yahoo.com"
+    ],
+    "visited": [
+      "D06",
+      "D07",
+      "D12",
+      "D18",
+      "D19",
+      "D20",
+      "D26"
+    ],
+    "visited_attractions": [
+      "A022",
+      "A025",
+      "A041",
+      "A042",
+      "A043",
+      "A068",
+      "A070",
+      "A071",
+      "A072",
+      "A074",
+      "A075",
+      "A076",
+      "A078",
+      "A099",
+      "A100"
+    ]
+  },
+  {
+    "user_email": "conchita.carranza25@hotmail.com",
+    "user_name": "Conchita Carranza",
+    "city_id": "C30",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT04",
+      "CAT06",
+      "CAT08"
+    ],
+    "friends": [
+      "andres.urrutia73@hotmail.com",
+      "camilo.najera15@yahoo.com",
+      "gabriela.burgos17@gmail.com"
+    ],
+    "visited": [
+      "D07",
+      "D08",
+      "D12",
+      "D24",
+      "D30"
+    ],
+    "visited_attractions": [
+      "A023",
+      "A029",
+      "A042",
+      "A044",
+      "A045",
+      "A091",
+      "A114"
+    ]
+  },
+  {
+    "user_email": "clemente.ramon61@yahoo.com",
+    "user_name": "Clemente Ramón",
+    "city_id": "C17",
+    "interests": [
+      "CAT03",
+      "CAT04"
+    ],
+    "friends": [
+      "catalina.torrez75@yahoo.com",
+      "david.cortez92@hotmail.com",
+      "luisa.quintanilla42@yahoo.com",
+      "tania.hernadez38@gmail.com"
+    ],
+    "visited": [
+      "D09",
+      "D31"
+    ],
+    "visited_attractions": [
+      "A030",
+      "A032",
+      "A120"
+    ]
+  },
+  {
+    "user_email": "carla.quezada21@hotmail.com",
+    "user_name": "Carla Quezada",
+    "city_id": "C01",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT04",
+      "CAT05",
+      "CAT06"
+    ],
+    "friends": [
+      "benjamin.guerrero13@yahoo.com",
+      "bruno.delatorre36@yahoo.com",
+      "conchita.barraza55@gmail.com",
+      "emiliano.galvez65@yahoo.com",
+      "gabriela.bonilla51@yahoo.com",
+      "gerardo.maldonado13@hotmail.com",
+      "ignacio.alcantar93@gmail.com",
+      "irma.mojica15@yahoo.com",
+      "luismiguel.dejesus37@hotmail.com",
+      "ricardo.benavidez58@hotmail.com"
+    ],
+    "visited": [
+      "D06",
+      "D09",
+      "D11",
+      "D14",
+      "D15",
+      "D16",
+      "D18",
+      "D34"
+    ],
+    "visited_attractions": [
+      "A020",
+      "A021",
+      "A030",
+      "A037",
+      "A040",
+      "A051",
+      "A052",
+      "A055",
+      "A058",
+      "A061",
+      "A066",
+      "A069",
+      "A070",
+      "A130"
+    ]
+  },
+  {
+    "user_email": "franciscojavier.saldivar42@gmail.com",
+    "user_name": "Francisco Javier Saldivar",
+    "city_id": "C07",
+    "interests": [
+      "CAT04",
+      "CAT05",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "eloisa.aragon75@hotmail.com",
+      "ines.paez72@gmail.com",
+      "rolando.oquendo83@yahoo.com",
+      "silvano.bernal4@gmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D05",
+      "D15",
+      "D17",
+      "D18",
+      "D26",
+      "D28",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A003",
+      "A015",
+      "A016",
+      "A017",
+      "A018",
+      "A058",
+      "A062",
+      "A063",
+      "A067",
+      "A070",
+      "A100",
+      "A101",
+      "A108",
+      "A152",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "rolando.oquendo83@yahoo.com",
+    "user_name": "Rolando Oquendo",
+    "city_id": "C07",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT04",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "bernardo.miranda1@yahoo.com",
+      "franciscojavier.saldivar42@gmail.com",
+      "gonzalo.peres58@yahoo.com",
+      "ines.montero19@hotmail.com",
+      "josecarlos.amador97@yahoo.com",
+      "mauro.cantu73@yahoo.com",
+      "nicolas.barela77@yahoo.com"
+    ],
+    "visited": [
+      "D07",
+      "D34"
+    ],
+    "visited_attractions": [
+      "A024",
+      "A025",
+      "A128",
+      "A130"
+    ]
+  },
+  {
+    "user_email": "silvano.bernal4@gmail.com",
+    "user_name": "Silvano Bernal",
+    "city_id": "C02",
+    "interests": [
+      "CAT03",
+      "CAT04",
+      "CAT06"
+    ],
+    "friends": [
+      "carolina.solis18@hotmail.com",
+      "dulcemaria.olmos71@yahoo.com",
+      "franciscojavier.saldivar42@gmail.com",
+      "pablo.benitez87@yahoo.com"
+    ],
+    "visited": [
+      "D18",
+      "D37"
+    ],
+    "visited_attractions": [
+      "A066",
+      "A067",
+      "A068",
+      "A069",
+      "A070",
+      "A141"
+    ]
+  },
+  {
+    "user_email": "ignacio.alcantar93@gmail.com",
+    "user_name": "Ignacio Alcántar",
+    "city_id": "C01",
+    "interests": [
+      "CAT03",
+      "CAT04",
+      "CAT05",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "bruno.delatorre36@yahoo.com",
+      "carla.quezada21@hotmail.com",
+      "conchita.barraza55@gmail.com",
+      "ines.paez72@gmail.com",
+      "josemaria.rodarte77@gmail.com",
+      "karina.hernandes78@hotmail.com",
+      "luismiguel.gurule23@gmail.com",
+      "sandra.tejada88@yahoo.com",
+      "santiago.vazquez64@hotmail.com",
+      "sofia.paez22@hotmail.com"
+    ],
+    "visited": [
+      "D05",
+      "D26",
+      "D30"
+    ],
+    "visited_attractions": [
+      "A015",
+      "A017",
+      "A101",
+      "A102",
+      "A114",
+      "A115",
+      "A116"
+    ]
+  },
+  {
+    "user_email": "jaqueline.jasso55@hotmail.com",
+    "user_name": "Jaqueline Jasso",
+    "city_id": "C03",
+    "interests": [
+      "CAT02",
+      "CAT04",
+      "CAT05"
+    ],
+    "friends": [
+      "alejandra.llamas22@hotmail.com",
+      "dulcemaria.olmos71@yahoo.com",
+      "gustavo.montoya44@gmail.com",
+      "ivonne.pantoja16@hotmail.com",
+      "natalia.zayas16@yahoo.com",
+      "raul.garay70@gmail.com",
+      "renato.gamboa96@gmail.com",
+      "susana.olvera88@hotmail.com",
+      "yolanda.vaca16@hotmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D08",
+      "D12",
+      "D16",
+      "D17",
+      "D20",
+      "D22",
+      "D32"
+    ],
+    "visited_attractions": [
+      "A007",
+      "A008",
+      "A027",
+      "A028",
+      "A041",
+      "A045",
+      "A059",
+      "A064",
+      "A075",
+      "A076",
+      "A077",
+      "A087",
+      "A121"
+    ]
+  },
+  {
+    "user_email": "amanda.cazares38@hotmail.com",
+    "user_name": "Amanda Cazares",
+    "city_id": "C13",
+    "interests": [
+      "CAT01",
+      "CAT04"
+    ],
+    "friends": [
+      "abraham.romero39@yahoo.com",
+      "alonso.anguiano52@gmail.com",
+      "cynthia.madrid83@hotmail.com",
+      "gabriela.quiroz4@hotmail.com",
+      "lilia.feliciano77@yahoo.com",
+      "nicolas.barela77@yahoo.com",
+      "perla.gil15@yahoo.com",
+      "salvador.partida61@gmail.com"
+    ],
+    "visited": [
+      "D02",
+      "D03",
+      "D23",
+      "D25",
+      "D35"
+    ],
+    "visited_attractions": [
+      "A005",
+      "A007",
+      "A008",
+      "A089",
+      "A095",
+      "A097",
+      "A134"
+    ]
+  },
+  {
+    "user_email": "altagracia.uribe34@gmail.com",
+    "user_name": "Alta  Gracia Uribe",
+    "city_id": "C09",
+    "interests": [
+      "CAT02",
+      "CAT04",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "agustin.manzanares93@hotmail.com",
+      "lorena.esparza68@gmail.com",
+      "veronica.guzman35@hotmail.com"
+    ],
+    "visited": [
+      "D32",
+      "D35"
+    ],
+    "visited_attractions": [
+      "A121",
+      "A123",
+      "A132"
+    ]
+  },
+  {
+    "user_email": "jacobo.nazario46@hotmail.com",
+    "user_name": "Jacobo Nazario",
+    "city_id": "C26",
+    "interests": [
+      "CAT01",
+      "CAT04",
+      "CAT08"
+    ],
+    "friends": [
+      "citlali.segovia20@yahoo.com",
+      "gonzalo.preciado90@hotmail.com",
+      "leonel.chavez41@gmail.com",
+      "yolanda.vaca16@hotmail.com"
+    ],
+    "visited": [
+      "D28",
+      "D32",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A109",
+      "A122",
+      "A125",
+      "A126"
+    ]
+  },
+  {
+    "user_email": "gabriela.quiroz4@hotmail.com",
+    "user_name": "Gabriela Quiroz",
+    "city_id": "C01",
+    "interests": [
+      "CAT02",
+      "CAT04",
+      "CAT07"
+    ],
+    "friends": [
+      "alicia.arredondo96@gmail.com",
+      "amanda.cazares38@hotmail.com",
+      "camilo.najera15@yahoo.com",
+      "eloisa.delatorre81@gmail.com",
+      "gustavo.montoya44@gmail.com",
+      "lilia.feliciano77@yahoo.com",
+      "nicolas.barela77@yahoo.com"
+    ],
+    "visited": [
+      "D04",
+      "D07",
+      "D11",
+      "D15"
+    ],
+    "visited_attractions": [
+      "A010",
+      "A014",
+      "A026",
+      "A038",
+      "A039",
+      "A056"
+    ]
+  },
+  {
+    "user_email": "cristian.ruelas1@yahoo.com",
+    "user_name": "Cristian Ruelas",
+    "city_id": "C22",
+    "interests": [
+      "CAT04",
+      "CAT05"
+    ],
+    "friends": [
+      "alicia.arredondo96@gmail.com",
+      "emiliano.galvez65@yahoo.com",
+      "gabino.velasquez98@hotmail.com",
+      "humberto.soliz49@yahoo.com",
+      "renato.gamboa96@gmail.com",
+      "rocio.toledo33@hotmail.com",
+      "socorro.tafoya33@gmail.com"
+    ],
+    "visited": [
+      "D18",
+      "D40"
+    ],
+    "visited_attractions": [
+      "A067",
+      "A068",
+      "A152",
+      "A153"
+    ]
+  },
+  {
+    "user_email": "leonor.serna98@yahoo.com",
+    "user_name": "Leonor Serna",
+    "city_id": "C30",
+    "interests": [
+      "CAT04",
+      "CAT07"
+    ],
+    "friends": [
+      "armando.vera15@hotmail.com",
+      "hernan.menchaca35@gmail.com",
+      "humberto.soliz49@yahoo.com",
+      "luz.jurado41@yahoo.com",
+      "miriam.aranda53@gmail.com",
+      "salvador.partida61@gmail.com",
+      "vicente.delatorre49@yahoo.com"
+    ],
+    "visited": [
+      "D01",
+      "D08",
+      "D13",
+      "D15",
+      "D20",
+      "D22",
+      "D33",
+      "D36"
+    ],
+    "visited_attractions": [
+      "A001",
+      "A002",
+      "A027",
+      "A028",
+      "A046",
+      "A047",
+      "A049",
+      "A058",
+      "A074",
+      "A075",
+      "A077",
+      "A078",
+      "A085",
+      "A086",
+      "A087",
+      "A125",
+      "A126",
+      "A136"
+    ]
+  },
+  {
+    "user_email": "karina.hernandes78@hotmail.com",
+    "user_name": "Karina Hernandes",
+    "city_id": "C04",
+    "interests": [
+      "CAT02",
+      "CAT04",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "ignacio.alcantar93@gmail.com",
+      "josecarlos.garcia42@yahoo.com",
+      "linda.mena80@yahoo.com",
+      "manuel.lomeli98@gmail.com",
+      "ruben.hernandez75@yahoo.com"
+    ],
+    "visited": [
+      "D06",
+      "D14",
+      "D19",
+      "D20",
+      "D22",
+      "D27",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A019",
+      "A021",
+      "A022",
+      "A051",
+      "A052",
+      "A071",
+      "A077",
+      "A078",
+      "A085",
+      "A087",
+      "A103",
+      "A105",
+      "A144",
+      "A145",
+      "A146"
+    ]
+  },
+  {
+    "user_email": "miriam.villagomez95@yahoo.com",
+    "user_name": "Miriam Villagómez",
+    "city_id": "C02",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT04",
+      "CAT08"
+    ],
+    "friends": [
+      "camilo.najera15@yahoo.com",
+      "gabino.velasquez98@hotmail.com",
+      "hernan.menchaca35@gmail.com",
+      "horacio.jimenez50@yahoo.com",
+      "josemaria.barrios33@yahoo.com",
+      "lilia.mejia23@gmail.com",
+      "luismiguel.dejesus37@hotmail.com",
+      "yolanda.vaca16@hotmail.com"
+    ],
+    "visited": [
+      "D07",
+      "D13",
+      "D16",
+      "D18",
+      "D22",
+      "D27",
+      "D32"
+    ],
+    "visited_attractions": [
+      "A023",
+      "A025",
+      "A050",
+      "A060",
+      "A061",
+      "A066",
+      "A067",
+      "A068",
+      "A069",
+      "A084",
+      "A086",
+      "A087",
+      "A105",
+      "A121",
+      "A122",
+      "A124"
+    ]
+  },
+  {
+    "user_email": "virginia.casares67@yahoo.com",
+    "user_name": "Virginia Casares",
+    "city_id": "C08",
+    "interests": [
+      "CAT01",
+      "CAT03",
+      "CAT05",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "abel.carrasco30@gmail.com",
+      "arcelia.leal10@hotmail.com",
+      "carolina.solis18@hotmail.com",
+      "concepcion.arenas63@yahoo.com",
+      "elisa.alba70@hotmail.com",
+      "minerva.mercado97@gmail.com",
+      "minerva.posada43@yahoo.com",
+      "nelly.cortez36@gmail.com"
+    ],
+    "visited": [
+      "D02",
+      "D05",
+      "D14",
+      "D25",
+      "D29"
+    ],
+    "visited_attractions": [
+      "A004",
+      "A005",
+      "A018",
+      "A053",
+      "A098",
+      "A112"
+    ]
+  },
+  {
+    "user_email": "noemi.reynoso61@hotmail.com",
+    "user_name": "Noemí Reynoso",
+    "city_id": "C27",
+    "interests": [
+      "CAT03",
+      "CAT06"
+    ],
+    "friends": [
+      "camila.negron98@yahoo.com",
+      "estefania.posada41@yahoo.com",
+      "gerardo.maldonado13@hotmail.com",
+      "gustavo.gallegos24@hotmail.com",
+      "jaqueline.armenta95@hotmail.com"
+    ],
+    "visited": [
+      "D03",
+      "D07",
+      "D10",
+      "D13",
+      "D16",
+      "D24",
+      "D26",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A009",
+      "A024",
+      "A025",
+      "A034",
+      "A035",
+      "A048",
+      "A049",
+      "A050",
+      "A060",
+      "A061",
+      "A091",
+      "A092",
+      "A100",
+      "A146"
+    ]
+  },
+  {
+    "user_email": "sonia.montano64@yahoo.com",
+    "user_name": "Sonia Montaño",
+    "city_id": "C11",
+    "interests": [
+      "CAT02",
+      "CAT06",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "irene.bustamante31@yahoo.com",
+      "irene.tejada46@yahoo.com",
+      "isabel.sandoval72@yahoo.com",
+      "josecarlos.amador97@yahoo.com",
+      "luismanuel.carreon99@yahoo.com",
+      "raquel.duran19@gmail.com",
+      "ricardo.benavidez58@hotmail.com",
+      "santiago.alcala99@yahoo.com",
+      "sofia.olivas58@hotmail.com"
+    ],
+    "visited": [
+      "D12",
+      "D27"
+    ],
+    "visited_attractions": [
+      "A043",
+      "A045",
+      "A103",
+      "A107"
+    ]
+  },
+  {
+    "user_email": "irma.mojica15@yahoo.com",
+    "user_name": "Irma Mojica",
+    "city_id": "C01",
+    "interests": [
+      "CAT05",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "abel.carrasco30@gmail.com",
+      "alicia.arredondo96@gmail.com",
+      "carla.quezada21@hotmail.com",
+      "dulcemaria.olmos71@yahoo.com",
+      "ines.paez72@gmail.com",
+      "isabela.varela4@hotmail.com",
+      "rosa.zapata5@yahoo.com"
+    ],
+    "visited": [
+      "D01",
+      "D03",
+      "D07",
+      "D15",
+      "D20",
+      "D21",
+      "D28"
+    ],
+    "visited_attractions": [
+      "A003",
+      "A007",
+      "A008",
+      "A009",
+      "A026",
+      "A058",
+      "A074",
+      "A075",
+      "A077",
+      "A078",
+      "A079",
+      "A080",
+      "A082",
+      "A083",
+      "A109",
+      "A110"
+    ]
+  },
+  {
+    "user_email": "elisa.alba70@hotmail.com",
+    "user_name": "Elisa Alba",
+    "city_id": "C08",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT05",
+      "CAT06"
+    ],
+    "friends": [
+      "carolina.solis18@hotmail.com",
+      "minerva.mercado97@gmail.com",
+      "nelly.cortez36@gmail.com",
+      "virginia.casares67@yahoo.com"
+    ],
+    "visited": [
+      "D07",
+      "D15"
+    ],
+    "visited_attractions": [
+      "A023",
+      "A024",
+      "A026",
+      "A057"
+    ]
+  },
+  {
+    "user_email": "berta.murillo18@yahoo.com",
+    "user_name": "Berta Murillo",
+    "city_id": "C08",
+    "interests": [
+      "CAT05",
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "bernardo.miranda1@yahoo.com",
+      "carolina.solis18@hotmail.com",
+      "celia.nava36@yahoo.com",
+      "delia.tirado89@gmail.com",
+      "elvia.benitez91@hotmail.com",
+      "mercedes.sisneros57@hotmail.com",
+      "minerva.mercado97@gmail.com",
+      "minerva.posada43@yahoo.com",
+      "nelly.cortez36@gmail.com"
+    ],
+    "visited": [
+      "D05",
+      "D15",
+      "D38"
+    ],
+    "visited_attractions": [
+      "A018",
+      "A056",
+      "A144"
+    ]
+  },
+  {
+    "user_email": "socorro.tafoya33@gmail.com",
+    "user_name": "Socorro Tafoya",
+    "city_id": "C22",
+    "interests": [
+      "CAT03",
+      "CAT05",
+      "CAT06"
+    ],
+    "friends": [
+      "cristian.ruelas1@yahoo.com",
+      "gustavo.gallegos24@hotmail.com",
+      "humberto.soliz49@yahoo.com",
+      "isabela.varela4@hotmail.com",
+      "liliana.ocasio47@gmail.com",
+      "sandra.tejada88@yahoo.com"
+    ],
+    "visited": [
+      "D04",
+      "D05",
+      "D07",
+      "D12",
+      "D24",
+      "D39"
+    ],
+    "visited_attractions": [
+      "A011",
+      "A013",
+      "A015",
+      "A017",
+      "A018",
+      "A025",
+      "A042",
+      "A091",
+      "A092",
+      "A147",
+      "A149",
+      "A150"
+    ]
+  },
+  {
+    "user_email": "violeta.partida15@yahoo.com",
+    "user_name": "Violeta Partida",
+    "city_id": "C04",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT05",
+      "CAT08"
+    ],
+    "friends": [
+      "abelardo.batista35@gmail.com",
+      "concepcion.arenas63@yahoo.com",
+      "gabino.cedillo43@gmail.com",
+      "josecarlos.garcia42@yahoo.com",
+      "leonel.chavez41@gmail.com",
+      "leonor.collazo7@gmail.com",
+      "martha.rael12@hotmail.com",
+      "nancy.jaramillo35@hotmail.com",
+      "rocio.perez84@gmail.com",
+      "uriel.jaimes34@hotmail.com"
+    ],
+    "visited": [
+      "D04",
+      "D09",
+      "D11",
+      "D13",
+      "D15",
+      "D19",
+      "D37"
+    ],
+    "visited_attractions": [
+      "A010",
+      "A011",
+      "A012",
+      "A013",
+      "A014",
+      "A030",
+      "A031",
+      "A032",
+      "A033",
+      "A037",
+      "A039",
+      "A047",
+      "A048",
+      "A050",
+      "A056",
+      "A058",
+      "A071",
+      "A143"
+    ]
+  },
+  {
+    "user_email": "clemente.toledo23@hotmail.com",
+    "user_name": "Clemente Toledo",
+    "city_id": "C03",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT07"
+    ],
+    "friends": [
+      "arcelia.leal10@hotmail.com",
+      "frida.cardona83@gmail.com",
+      "tania.hernadez38@gmail.com"
+    ],
+    "visited": [
+      "D07",
+      "D08",
+      "D25",
+      "D27"
+    ],
+    "visited_attractions": [
+      "A024",
+      "A027",
+      "A028",
+      "A029",
+      "A097",
+      "A103",
+      "A105"
+    ]
+  },
+  {
+    "user_email": "isabel.sandoval72@yahoo.com",
+    "user_name": "Isabel Sandoval",
+    "city_id": "C11",
+    "interests": [
+      "CAT04",
+      "CAT05",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "adela.caldera22@yahoo.com",
+      "catalina.santacruz73@hotmail.com",
+      "irene.tejada46@yahoo.com",
+      "luismanuel.carreon99@yahoo.com",
+      "raquel.salinas48@gmail.com",
+      "sonia.montano64@yahoo.com"
+    ],
+    "visited": [
+      "D08",
+      "D25",
+      "D26",
+      "D33"
+    ],
+    "visited_attractions": [
+      "A027",
+      "A028",
+      "A029",
+      "A096",
+      "A097",
+      "A099",
+      "A100",
+      "A126",
+      "A127"
+    ]
+  },
+  {
+    "user_email": "josemaria.barrios33@yahoo.com",
+    "user_name": "José María Barrios",
+    "city_id": "C02",
+    "interests": [
+      "CAT06",
+      "CAT07"
+    ],
+    "friends": [
+      "alonso.anguiano52@gmail.com",
+      "amanda.lira60@yahoo.com",
+      "david.cortez92@hotmail.com",
+      "elisa.arias36@yahoo.com",
+      "gonzalo.preciado90@hotmail.com",
+      "horacio.jimenez50@yahoo.com",
+      "luisa.quintanilla42@yahoo.com",
+      "miriam.villagomez95@yahoo.com",
+      "roberto.rincon36@yahoo.com"
+    ],
+    "visited": [
+      "D13",
+      "D21",
+      "D28"
+    ],
+    "visited_attractions": [
+      "A046",
+      "A079",
+      "A080",
+      "A081",
+      "A083",
+      "A108"
+    ]
+  },
+  {
+    "user_email": "josemanuel.ibarra67@yahoo.com",
+    "user_name": "José Manuél Ibarra",
+    "city_id": "C19",
+    "interests": [
+      "CAT02",
+      "CAT05"
+    ],
+    "friends": [
+      "agustin.vasquez76@yahoo.com",
+      "gabino.velasquez98@hotmail.com",
+      "humberto.soliz49@yahoo.com",
+      "leonel.chavez41@gmail.com",
+      "luismanuel.carreon99@yahoo.com",
+      "martin.amaya35@yahoo.com",
+      "wendolin.gutierrez79@hotmail.com"
+    ],
+    "visited": [
+      "D06",
+      "D14",
+      "D23"
+    ],
+    "visited_attractions": [
+      "A022",
+      "A051",
+      "A052",
+      "A090"
+    ]
+  },
+  {
+    "user_email": "leticia.resendez1@gmail.com",
+    "user_name": "Leticia Reséndez",
+    "city_id": "C29",
+    "interests": [
+      "CAT01",
+      "CAT04",
+      "CAT06",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "cristobal.urbina6@hotmail.com",
+      "david.meraz79@hotmail.com",
+      "jorgeluis.vallejo59@yahoo.com",
+      "josemaria.vergara17@hotmail.com",
+      "ricardo.benavidez58@hotmail.com"
+    ],
+    "visited": [
+      "D01",
+      "D02",
+      "D05",
+      "D20"
+    ],
+    "visited_attractions": [
+      "A003",
+      "A005",
+      "A006",
+      "A018",
+      "A074",
+      "A075",
+      "A076",
+      "A078"
+    ]
+  },
+  {
+    "user_email": "irene.regalado12@yahoo.com",
+    "user_name": "Irene Regalado",
+    "city_id": "C06",
+    "interests": [
+      "CAT03",
+      "CAT04",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "claudio.sanabria67@hotmail.com",
+      "cristobal.urbina6@hotmail.com",
+      "georgina.bueno53@gmail.com",
+      "isabela.najera7@gmail.com",
+      "leonor.collazo7@gmail.com",
+      "liliana.ocasio47@gmail.com",
+      "martin.amaya35@yahoo.com",
+      "renato.gamboa96@gmail.com"
+    ],
+    "visited": [
+      "D16",
+      "D26",
+      "D29"
+    ],
+    "visited_attractions": [
+      "A060",
+      "A061",
+      "A099",
+      "A102",
+      "A111",
+      "A112"
+    ]
+  },
+  {
+    "user_email": "lilia.feliciano77@yahoo.com",
+    "user_name": "Lilia Feliciano",
+    "city_id": "C02",
+    "interests": [
+      "CAT03",
+      "CAT04",
+      "CAT05",
+      "CAT07"
+    ],
+    "friends": [
+      "amanda.cazares38@hotmail.com",
+      "camilo.najera15@yahoo.com",
+      "gabriela.quiroz4@hotmail.com",
+      "julia.alba95@yahoo.com",
+      "lilia.mejia23@gmail.com",
+      "norma.covarrubias10@gmail.com",
+      "roberto.rincon36@yahoo.com",
+      "yolanda.vaca16@hotmail.com"
+    ],
+    "visited": [
+      "D12",
+      "D19",
+      "D23",
+      "D26"
+    ],
+    "visited_attractions": [
+      "A042",
+      "A071",
+      "A088",
+      "A089",
+      "A100",
+      "A101"
+    ]
+  },
+  {
+    "user_email": "sandra.leiva24@gmail.com",
+    "user_name": "Sandra Leiva",
+    "city_id": "C01",
+    "interests": [
+      "CAT02",
+      "CAT03",
+      "CAT04",
+      "CAT07",
+      "CAT08"
+    ],
+    "friends": [
+      "elena.martinez43@yahoo.com",
+      "jaqueline.armenta95@hotmail.com",
+      "marcos.delagarza93@gmail.com",
+      "pedro.rael99@yahoo.com",
+      "rosario.saiz7@yahoo.com"
+    ],
+    "visited": [
+      "D15",
+      "D16",
+      "D18",
+      "D19"
+    ],
+    "visited_attractions": [
+      "A055",
+      "A056",
+      "A057",
+      "A058",
+      "A061",
+      "A066",
+      "A068",
+      "A069",
+      "A070",
+      "A072",
+      "A073"
+    ]
+  },
+  {
+    "user_email": "leonel.chavez41@gmail.com",
+    "user_name": "Leonel Chávez",
+    "city_id": "C19",
+    "interests": [
+      "CAT01",
+      "CAT02",
+      "CAT07"
+    ],
+    "friends": [
+      "claudio.sanabria67@hotmail.com",
+      "gabino.velasquez98@hotmail.com",
+      "jacobo.nazario46@hotmail.com",
+      "josemanuel.ibarra67@yahoo.com",
+      "pamela.orta49@yahoo.com",
+      "ricardo.benavidez58@hotmail.com",
+      "violeta.partida15@yahoo.com",
+      "wendolin.gutierrez79@hotmail.com"
+    ],
+    "visited": [
+      "D24",
+      "D26"
+    ],
+    "visited_attractions": [
+      "A092",
+      "A100",
+      "A101",
+      "A102"
+    ]
+  }
+]
