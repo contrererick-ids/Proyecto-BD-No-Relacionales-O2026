@@ -73,7 +73,6 @@ MENU = [
     {
         "title": "Viajeros y conectividad",
         "description": "Conecta con viajeros afines y conoce las ciudades mejor conectadas.",
-        "inputs": [],
         "queries": [
             ("D5", "Sugerencia de viajeros para conectar"),
             ("D6", "Ciudades con mayor conectividad aérea"),
