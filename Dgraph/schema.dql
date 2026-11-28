@@ -1,0 +1,110 @@
+# schema.dql: Esquema de Dgraph de la Plataforma de Reservaciones de Viajes.
+#
+# Indices (solo lo que una consulta necesita como punto de entrada):
+#   user_email, destination_name y city_name -> hash, porque se buscan con eq().
+# @reverse solo en las relaciones que se recorren del nodo destino al origen:
+#   visited, categories, served_by, from_city, stayed_at y visited_attraction.
+
+# Atributos
+user_email: string @index(hash) .
+user_name: string .
+
+city_id: string .
+city_name: string @index(hash) .
+country: string .
+
+destination_id: string .
+destination_name: string @index(hash) .
+
+category_id: string .
+category_name: string .
+
+airline_id: string .
+airline_name: string .
+active: bool .
+
+route_id: string .
+duration_minutes: int .
+
+hotel_id: string .
+hotel_name: string .
+stars: int .
+
+attraction_id: string .
+attraction_name: string .
+
+# Relaciones
+friends: [uid] .
+lives_in: uid .
+interested_in: [uid] .
+visited: [uid] @reverse .
+stayed_at: [uid] @reverse .
+visited_attraction: [uid] @reverse .
+categories: [uid] @reverse .
+served_by: uid @reverse .
+from_city: uid @reverse .
+to_city: uid .
+operated_by: uid .
+hotel_city: uid .
+attraction_category: uid .
+attraction_destination: uid .
+
+# Tipos
+type User {
+    user_email
+    user_name
+    friends
+    lives_in
+    interested_in
+    visited
+    stayed_at
+    visited_attraction
+}
+
+type City {
+    city_id
+    city_name
+    country
+}
+
+type Destination {
+    destination_id
+    destination_name
+    country
+    categories
+    served_by
+}
+
+type Category {
+    category_id
+    category_name
+}
+
+type Airline {
+    airline_id
+    airline_name
+    active
+}
+
+type Route {
+    route_id
+    duration_minutes
+    active
+    from_city
+    to_city
+    operated_by
+}
+
+type Hotel {
+    hotel_id
+    hotel_name
+    stars
+    hotel_city
+}
+
+type Attraction {
+    attraction_id
+    attraction_name
+    attraction_category
+    attraction_destination
+}
