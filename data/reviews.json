@@ -1,0 +1,4882 @@
+[
+  {
+    "review_id": "RV0001",
+    "booking_id": "B0001",
+    "user_email": "manuel.lomeli98@gmail.com",
+    "hotel_id": "H051",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-10-02T10:45:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Mirador. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0002",
+    "booking_id": "B0002",
+    "user_email": "manuel.lomeli98@gmail.com",
+    "hotel_id": "H066",
+    "hotel_name": "Hotel Boutique Medina",
+    "review_date": "2025-10-12T13:00:00",
+    "rating": 2,
+    "review_text": "Hotel Boutique Medina no cumplió con lo que esperaba. El aire acondicionado no funcionaba. El personal fue poco atento."
+  },
+  {
+    "review_id": "RV0003",
+    "booking_id": "B0003",
+    "user_email": "manuel.lomeli98@gmail.com",
+    "hotel_id": "H060",
+    "hotel_name": "Posada Moreno",
+    "review_date": "2025-10-06T12:35:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Posada Moreno. Las instalaciones están muy bien cuidadas. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0004",
+    "booking_id": "B0013",
+    "user_email": "gustavo.gallegos24@hotmail.com",
+    "hotel_id": "H113",
+    "hotel_name": "Hotel Boutique Monroy",
+    "review_date": "2025-08-16T19:20:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Monroy. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0005",
+    "booking_id": "B0016",
+    "user_email": "gustavo.gallegos24@hotmail.com",
+    "hotel_id": "H110",
+    "hotel_name": "Resort Candelaria",
+    "review_date": "2025-08-20T21:25:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Resort Candelaria. La habitación era pequeña. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0006",
+    "booking_id": "B0017",
+    "user_email": "gustavo.gallegos24@hotmail.com",
+    "hotel_id": "H120",
+    "hotel_name": "Hotel Boutique Martínez",
+    "review_date": "2025-12-28T13:30:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Martínez. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0007",
+    "booking_id": "B0019",
+    "user_email": "gustavo.gallegos24@hotmail.com",
+    "hotel_id": "H112",
+    "hotel_name": "Gran Hotel Lima",
+    "review_date": "2026-01-01T19:00:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Gran Hotel Lima. El wifi fallaba a ratos. El precio es un poco alto para lo que ofrece. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0008",
+    "booking_id": "B0020",
+    "user_email": "gustavo.gallegos24@hotmail.com",
+    "hotel_id": "H110",
+    "hotel_name": "Resort Candelaria",
+    "review_date": "2026-01-04T10:45:00",
+    "rating": 1,
+    "review_text": "No recomiendo Resort Candelaria. El aire acondicionado no funcionaba."
+  },
+  {
+    "review_id": "RV0009",
+    "booking_id": "B0023",
+    "user_email": "conchita.barraza55@gmail.com",
+    "hotel_id": "H111",
+    "hotel_name": "Posada Lovato",
+    "review_date": "2025-09-16T21:05:00",
+    "rating": 3,
+    "review_text": "Posada Lovato está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0010",
+    "booking_id": "B0024",
+    "user_email": "conchita.barraza55@gmail.com",
+    "hotel_id": "H108",
+    "hotel_name": "Hotel Heredia Inn",
+    "review_date": "2025-09-24T18:40:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Heredia Inn. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0011",
+    "booking_id": "B0025",
+    "user_email": "conchita.barraza55@gmail.com",
+    "hotel_id": "H117",
+    "hotel_name": "Gran Hotel Cusco",
+    "review_date": "2025-09-26T12:45:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Gran Hotel Cusco. La habitación era pequeña. El ruido de la calle se escuchaba de noche. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0012",
+    "booking_id": "B0026",
+    "user_email": "conchita.barraza55@gmail.com",
+    "hotel_id": "H109",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-08-01T17:40:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Mirador. La habitación estaba impecable. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0013",
+    "booking_id": "B0027",
+    "user_email": "conchita.barraza55@gmail.com",
+    "hotel_id": "H024",
+    "hotel_name": "Gran Hotel Los Cabos",
+    "review_date": "2025-07-05T07:20:00",
+    "rating": 4,
+    "review_text": "Gran Hotel Los Cabos cumplió con lo esperado. La habitación estaba impecable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0014",
+    "booking_id": "B0028",
+    "user_email": "conchita.barraza55@gmail.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-06-25T07:10:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Mirador. La ubicación es inmejorable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0015",
+    "booking_id": "B0029",
+    "user_email": "conchita.barraza55@gmail.com",
+    "hotel_id": "H045",
+    "hotel_name": "Posada Alcala",
+    "review_date": "2025-07-06T10:20:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Alcala. La habitación era pequeña. El ruido de la calle se escuchaba de noche. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0016",
+    "booking_id": "B0031",
+    "user_email": "bianca.centeno73@hotmail.com",
+    "hotel_id": "H092",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2026-04-26T16:05:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Plaza Central. La habitación estaba impecable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0017",
+    "booking_id": "B0032",
+    "user_email": "bianca.centeno73@hotmail.com",
+    "hotel_id": "H071",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2026-05-05T13:15:00",
+    "rating": 4,
+    "review_text": "Hotel Plaza Central cumplió con lo esperado. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0018",
+    "booking_id": "B0034",
+    "user_email": "bianca.centeno73@hotmail.com",
+    "hotel_id": "H015",
+    "hotel_name": "Gran Hotel Monterrey",
+    "review_date": "2026-05-22T17:55:00",
+    "rating": 4,
+    "review_text": "Gran Hotel Monterrey cumplió con lo esperado. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0019",
+    "booking_id": "B0035",
+    "user_email": "bianca.centeno73@hotmail.com",
+    "hotel_id": "H019",
+    "hotel_name": "Posada Melgar",
+    "review_date": "2026-05-19T09:25:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Posada Melgar. La habitación era pequeña. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0020",
+    "booking_id": "B0036",
+    "user_email": "gabino.cedillo43@gmail.com",
+    "hotel_id": "H012",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-02-02T10:20:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Gran Hotel Continental. El check-in fue rápido. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0021",
+    "booking_id": "B0041",
+    "user_email": "jos.galvez96@hotmail.com",
+    "hotel_id": "H105",
+    "hotel_name": "Posada Medina",
+    "review_date": "2025-12-19T21:40:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Medina. El wifi fallaba a ratos. El ruido de la calle se escuchaba de noche. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0022",
+    "booking_id": "B0042",
+    "user_email": "jos.galvez96@hotmail.com",
+    "hotel_id": "H101",
+    "hotel_name": "Hotel Boutique Ayala",
+    "review_date": "2025-12-21T09:20:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Ayala. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0023",
+    "booking_id": "B0050",
+    "user_email": "jos.galvez96@hotmail.com",
+    "hotel_id": "H059",
+    "hotel_name": "Rico Suites",
+    "review_date": "2026-02-12T16:05:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Rico Suites. La habitación era pequeña. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0024",
+    "booking_id": "B0053",
+    "user_email": "liliana.ocasio47@gmail.com",
+    "hotel_id": "H008",
+    "hotel_name": "Hotel Boutique Murillo",
+    "review_date": "2026-11-23T07:40:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Hotel Boutique Murillo. El wifi fallaba a ratos. El ruido de la calle se escuchaba de noche. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0025",
+    "booking_id": "B0055",
+    "user_email": "liliana.ocasio47@gmail.com",
+    "hotel_id": "H011",
+    "hotel_name": "Gran Hotel Cancún",
+    "review_date": "2025-09-09T08:05:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Gran Hotel Cancún. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0026",
+    "booking_id": "B0059",
+    "user_email": "irene.tejada46@yahoo.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-02-18T12:45:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Mirador. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0027",
+    "booking_id": "B0060",
+    "user_email": "irene.tejada46@yahoo.com",
+    "hotel_id": "H002",
+    "hotel_name": "Hotel Blanco Inn",
+    "review_date": "2026-02-26T22:05:00",
+    "rating": 4,
+    "review_text": "Hotel Blanco Inn cumplió con lo esperado. Las instalaciones están muy bien cuidadas. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0028",
+    "booking_id": "B0062",
+    "user_email": "irene.tejada46@yahoo.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2026-07-14T20:20:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Trejo Suites. El personal fue muy amable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0029",
+    "booking_id": "B0063",
+    "user_email": "irene.tejada46@yahoo.com",
+    "hotel_id": "H016",
+    "hotel_name": "Barrios Suites",
+    "review_date": "2026-01-13T21:55:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Barrios Suites. El personal fue muy amable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0030",
+    "booking_id": "B0064",
+    "user_email": "indira.ortiz13@gmail.com",
+    "hotel_id": "H109",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-12-19T12:00:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Mirador. El ruido de la calle se escuchaba de noche. El precio es un poco alto para lo que ofrece. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0031",
+    "booking_id": "B0065",
+    "user_email": "indira.ortiz13@gmail.com",
+    "hotel_id": "H108",
+    "hotel_name": "Hotel Heredia Inn",
+    "review_date": "2025-12-19T20:55:00",
+    "rating": 4,
+    "review_text": "Hotel Heredia Inn cumplió con lo esperado. El personal fue muy amable. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0032",
+    "booking_id": "B0070",
+    "user_email": "santiago.alcala99@yahoo.com",
+    "hotel_id": "H009",
+    "hotel_name": "Gran Hotel Ciudad de México",
+    "review_date": "2025-07-14T16:05:00",
+    "rating": 4,
+    "review_text": "Gran Hotel Ciudad de México cumplió con lo esperado. La ubicación es inmejorable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0033",
+    "booking_id": "B0071",
+    "user_email": "santiago.alcala99@yahoo.com",
+    "hotel_id": "H032",
+    "hotel_name": "Hotel Boutique Rojo",
+    "review_date": "2025-07-25T10:30:00",
+    "rating": 4,
+    "review_text": "Hotel Boutique Rojo cumplió con lo esperado. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0034",
+    "booking_id": "B0072",
+    "user_email": "santiago.alcala99@yahoo.com",
+    "hotel_id": "H002",
+    "hotel_name": "Hotel Blanco Inn",
+    "review_date": "2025-07-30T15:10:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Blanco Inn. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0035",
+    "booking_id": "B0073",
+    "user_email": "santiago.alcala99@yahoo.com",
+    "hotel_id": "H009",
+    "hotel_name": "Gran Hotel Ciudad de México",
+    "review_date": "2025-06-22T08:00:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Gran Hotel Ciudad de México. El wifi fallaba a ratos. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0036",
+    "booking_id": "B0074",
+    "user_email": "santiago.alcala99@yahoo.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-06-23T11:50:00",
+    "rating": 4,
+    "review_text": "Hotel Mirador cumplió con lo esperado. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0037",
+    "booking_id": "B0081",
+    "user_email": "vicente.delatorre49@yahoo.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-06-19T14:05:00",
+    "rating": 3,
+    "review_text": "Hotel Mirador está bien, aunque puede mejorar. La habitación era pequeña. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0038",
+    "booking_id": "B0085",
+    "user_email": "carolina.solis18@hotmail.com",
+    "hotel_id": "H011",
+    "hotel_name": "Gran Hotel Cancún",
+    "review_date": "2025-09-02T18:15:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Gran Hotel Cancún. Las instalaciones están muy bien cuidadas. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0039",
+    "booking_id": "B0086",
+    "user_email": "carolina.solis18@hotmail.com",
+    "hotel_id": "H084",
+    "hotel_name": "Posada Estévez",
+    "review_date": "2025-12-14T10:00:00",
+    "rating": 2,
+    "review_text": "Posada Estévez no cumplió con lo que esperaba. La habitación estaba sucia. El aire acondicionado no funcionaba."
+  },
+  {
+    "review_id": "RV0040",
+    "booking_id": "B0087",
+    "user_email": "carolina.solis18@hotmail.com",
+    "hotel_id": "H096",
+    "hotel_name": "Jaimes Suites",
+    "review_date": "2025-12-23T12:10:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Jaimes Suites. El ruido de la calle se escuchaba de noche. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0041",
+    "booking_id": "B0090",
+    "user_email": "israel.hidalgo16@gmail.com",
+    "hotel_id": "H132",
+    "hotel_name": "Hotel Boutique Sáenz",
+    "review_date": "2025-07-31T21:50:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Hotel Boutique Sáenz. El ruido de la calle se escuchaba de noche. El precio es un poco alto para lo que ofrece. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0042",
+    "booking_id": "B0093",
+    "user_email": "estefania.posada41@yahoo.com",
+    "hotel_id": "H035",
+    "hotel_name": "Hotel Marín",
+    "review_date": "2025-10-23T16:15:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Marín. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0043",
+    "booking_id": "B0096",
+    "user_email": "david.cortez92@hotmail.com",
+    "hotel_id": "H061",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-03-20T15:50:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Gran Hotel Continental. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0044",
+    "booking_id": "B0097",
+    "user_email": "david.cortez92@hotmail.com",
+    "hotel_id": "H050",
+    "hotel_name": "Hotel Ayala",
+    "review_date": "2026-03-10T07:55:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Ayala. La habitación estaba impecable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0045",
+    "booking_id": "B0102",
+    "user_email": "pedro.rael99@yahoo.com",
+    "hotel_id": "H019",
+    "hotel_name": "Posada Melgar",
+    "review_date": "2026-06-11T11:30:00",
+    "rating": 4,
+    "review_text": "Posada Melgar cumplió con lo esperado. Las instalaciones están muy bien cuidadas. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0046",
+    "booking_id": "B0103",
+    "user_email": "concepcion.arenas63@yahoo.com",
+    "hotel_id": "H056",
+    "hotel_name": "Hotel Boutique Anaya",
+    "review_date": "2026-02-21T13:20:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Anaya. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0047",
+    "booking_id": "B0104",
+    "user_email": "concepcion.arenas63@yahoo.com",
+    "hotel_id": "H062",
+    "hotel_name": "Resort Muñoz",
+    "review_date": "2026-02-27T11:35:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Resort Muñoz. El wifi fallaba a ratos. La habitación era pequeña. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0048",
+    "booking_id": "B0114",
+    "user_email": "georgina.bueno53@gmail.com",
+    "hotel_id": "H015",
+    "hotel_name": "Gran Hotel Monterrey",
+    "review_date": "2026-08-14T15:15:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Gran Hotel Monterrey. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0049",
+    "booking_id": "B0116",
+    "user_email": "georgina.bueno53@gmail.com",
+    "hotel_id": "H040",
+    "hotel_name": "Gran Hotel Tuxtla Gutiérrez",
+    "review_date": "2026-08-17T13:10:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Gran Hotel Tuxtla Gutiérrez. Las instalaciones están muy bien cuidadas. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0050",
+    "booking_id": "B0118",
+    "user_email": "perla.gil15@yahoo.com",
+    "hotel_id": "H059",
+    "hotel_name": "Rico Suites",
+    "review_date": "2026-11-22T22:55:00",
+    "rating": 2,
+    "review_text": "Rico Suites no cumplió con lo que esperaba. El personal fue poco atento."
+  },
+  {
+    "review_id": "RV0051",
+    "booking_id": "B0119",
+    "user_email": "perla.gil15@yahoo.com",
+    "hotel_id": "H052",
+    "hotel_name": "Hotel Boutique Caraballo",
+    "review_date": "2026-11-17T09:20:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Caraballo. El desayuno estuvo delicioso. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0052",
+    "booking_id": "B0120",
+    "user_email": "perla.gil15@yahoo.com",
+    "hotel_id": "H066",
+    "hotel_name": "Hotel Boutique Medina",
+    "review_date": "2026-11-26T21:00:00",
+    "rating": 1,
+    "review_text": "No recomiendo Hotel Boutique Medina. El personal fue poco atento."
+  },
+  {
+    "review_id": "RV0053",
+    "booking_id": "B0124",
+    "user_email": "perla.gil15@yahoo.com",
+    "hotel_id": "H109",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-10-17T07:00:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Mirador. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0054",
+    "booking_id": "B0132",
+    "user_email": "camilo.najera15@yahoo.com",
+    "hotel_id": "H111",
+    "hotel_name": "Posada Lovato",
+    "review_date": "2026-10-28T10:35:00",
+    "rating": 4,
+    "review_text": "Posada Lovato cumplió con lo esperado. El desayuno estuvo delicioso. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0055",
+    "booking_id": "B0139",
+    "user_email": "alfredo.linares82@hotmail.com",
+    "hotel_id": "H113",
+    "hotel_name": "Hotel Boutique Monroy",
+    "review_date": "2026-11-16T07:50:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Boutique Monroy. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0056",
+    "booking_id": "B0140",
+    "user_email": "celia.nava36@yahoo.com",
+    "hotel_id": "H036",
+    "hotel_name": "Posada Aguirre",
+    "review_date": "2026-03-08T09:00:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Posada Aguirre. El personal fue muy amable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0057",
+    "booking_id": "B0142",
+    "user_email": "celia.nava36@yahoo.com",
+    "hotel_id": "H034",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-03-08T16:20:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en Gran Hotel Continental. El personal fue poco atento."
+  },
+  {
+    "review_id": "RV0058",
+    "booking_id": "B0143",
+    "user_email": "celia.nava36@yahoo.com",
+    "hotel_id": "H007",
+    "hotel_name": "Hotel Roque",
+    "review_date": "2026-03-10T12:50:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Roque. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0059",
+    "booking_id": "B0144",
+    "user_email": "celia.nava36@yahoo.com",
+    "hotel_id": "H114",
+    "hotel_name": "Posada Zamora",
+    "review_date": "2026-07-02T20:00:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Posada Zamora. El check-in fue rápido. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0060",
+    "booking_id": "B0145",
+    "user_email": "celia.nava36@yahoo.com",
+    "hotel_id": "H119",
+    "hotel_name": "Hotel Rentería Inn",
+    "review_date": "2026-06-29T12:10:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en Hotel Rentería Inn. Tardaron mucho en atendernos."
+  },
+  {
+    "review_id": "RV0061",
+    "booking_id": "B0146",
+    "user_email": "celia.nava36@yahoo.com",
+    "hotel_id": "H111",
+    "hotel_name": "Posada Lovato",
+    "review_date": "2026-06-27T12:15:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Posada Lovato. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0062",
+    "booking_id": "B0148",
+    "user_email": "agustin.vasquez76@yahoo.com",
+    "hotel_id": "H114",
+    "hotel_name": "Posada Zamora",
+    "review_date": "2025-10-01T17:55:00",
+    "rating": 4,
+    "review_text": "Posada Zamora cumplió con lo esperado. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0063",
+    "booking_id": "B0149",
+    "user_email": "agustin.vasquez76@yahoo.com",
+    "hotel_id": "H119",
+    "hotel_name": "Hotel Rentería Inn",
+    "review_date": "2025-10-04T19:10:00",
+    "rating": 1,
+    "review_text": "Muy mala experiencia en Hotel Rentería Inn. La habitación estaba sucia. El personal fue poco atento."
+  },
+  {
+    "review_id": "RV0064",
+    "booking_id": "B0150",
+    "user_email": "agustin.vasquez76@yahoo.com",
+    "hotel_id": "H107",
+    "hotel_name": "Hotel Valenzuela Inn",
+    "review_date": "2025-10-16T20:40:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Valenzuela Inn. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0065",
+    "booking_id": "B0151",
+    "user_email": "agustin.vasquez76@yahoo.com",
+    "hotel_id": "H040",
+    "hotel_name": "Gran Hotel Tuxtla Gutiérrez",
+    "review_date": "2026-02-07T22:05:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Gran Hotel Tuxtla Gutiérrez. El check-in fue rápido. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0066",
+    "booking_id": "B0152",
+    "user_email": "agustin.vasquez76@yahoo.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-06-29T07:55:00",
+    "rating": 4,
+    "review_text": "Posada Concepción cumplió con lo esperado. Las instalaciones están muy bien cuidadas. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0067",
+    "booking_id": "B0157",
+    "user_email": "bernardo.miranda1@yahoo.com",
+    "hotel_id": "H109",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-01-18T07:45:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Mirador. La habitación estaba impecable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0068",
+    "booking_id": "B0158",
+    "user_email": "bernardo.miranda1@yahoo.com",
+    "hotel_id": "H113",
+    "hotel_name": "Hotel Boutique Monroy",
+    "review_date": "2026-02-27T18:35:00",
+    "rating": 4,
+    "review_text": "Hotel Boutique Monroy cumplió con lo esperado. Las instalaciones están muy bien cuidadas. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0069",
+    "booking_id": "B0159",
+    "user_email": "bernardo.miranda1@yahoo.com",
+    "hotel_id": "H128",
+    "hotel_name": "Hotel Boutique Orellana",
+    "review_date": "2026-04-06T22:45:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Boutique Orellana. La ubicación es inmejorable. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0070",
+    "booking_id": "B0161",
+    "user_email": "bernardo.miranda1@yahoo.com",
+    "hotel_id": "H110",
+    "hotel_name": "Resort Candelaria",
+    "review_date": "2026-04-15T09:40:00",
+    "rating": 4,
+    "review_text": "Resort Candelaria cumplió con lo esperado. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0071",
+    "booking_id": "B0162",
+    "user_email": "raul.garay70@gmail.com",
+    "hotel_id": "H084",
+    "hotel_name": "Posada Estévez",
+    "review_date": "2026-03-03T19:40:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Estévez. La habitación era pequeña. El ruido de la calle se escuchaba de noche. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0072",
+    "booking_id": "B0163",
+    "user_email": "raul.garay70@gmail.com",
+    "hotel_id": "H081",
+    "hotel_name": "Resort Lara",
+    "review_date": "2026-03-01T10:15:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Resort Lara. El check-in fue rápido. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0073",
+    "booking_id": "B0164",
+    "user_email": "raul.garay70@gmail.com",
+    "hotel_id": "H071",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2026-03-02T09:25:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Plaza Central. La habitación estaba impecable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0074",
+    "booking_id": "B0168",
+    "user_email": "raul.garay70@gmail.com",
+    "hotel_id": "H070",
+    "hotel_name": "Gran Hotel San Francisco",
+    "review_date": "2025-11-26T14:25:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Gran Hotel San Francisco. El desayuno estuvo delicioso. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0075",
+    "booking_id": "B0171",
+    "user_email": "raul.garay70@gmail.com",
+    "hotel_id": "H057",
+    "hotel_name": "Hotel Boutique Aguilar",
+    "review_date": "2025-11-28T19:55:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Hotel Boutique Aguilar. El ruido de la calle se escuchaba de noche. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0076",
+    "booking_id": "B0177",
+    "user_email": "lucas.saucedo4@yahoo.com",
+    "hotel_id": "H031",
+    "hotel_name": "Gran Hotel Mérida",
+    "review_date": "2025-06-29T20:35:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Gran Hotel Mérida. El personal fue muy amable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0077",
+    "booking_id": "B0178",
+    "user_email": "lucas.saucedo4@yahoo.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-06-24T16:30:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Mirador. Las instalaciones están muy bien cuidadas. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0078",
+    "booking_id": "B0179",
+    "user_email": "lucas.saucedo4@yahoo.com",
+    "hotel_id": "H043",
+    "hotel_name": "Hotel Pacheco",
+    "review_date": "2025-06-23T17:25:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Pacheco. La ubicación es inmejorable. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0079",
+    "booking_id": "B0180",
+    "user_email": "lucas.saucedo4@yahoo.com",
+    "hotel_id": "H033",
+    "hotel_name": "de León Suites",
+    "review_date": "2025-10-17T10:05:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en de León Suites. El ruido de la calle se escuchaba de noche. El wifi fallaba a ratos. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0080",
+    "booking_id": "B0181",
+    "user_email": "lucas.saucedo4@yahoo.com",
+    "hotel_id": "H012",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-10-28T09:50:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Gran Hotel Continental. El precio es un poco alto para lo que ofrece. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0081",
+    "booking_id": "B0183",
+    "user_email": "yolanda.zarate87@gmail.com",
+    "hotel_id": "H077",
+    "hotel_name": "Resort Sepúlveda",
+    "review_date": "2025-07-24T07:00:00",
+    "rating": 3,
+    "review_text": "Resort Sepúlveda está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0082",
+    "booking_id": "B0184",
+    "user_email": "yolanda.zarate87@gmail.com",
+    "hotel_id": "H098",
+    "hotel_name": "Posada Alcaraz",
+    "review_date": "2025-07-29T14:30:00",
+    "rating": 4,
+    "review_text": "Posada Alcaraz cumplió con lo esperado. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0083",
+    "booking_id": "B0185",
+    "user_email": "yolanda.zarate87@gmail.com",
+    "hotel_id": "H087",
+    "hotel_name": "Gran Hotel París",
+    "review_date": "2025-08-02T09:40:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Gran Hotel París. El desayuno estuvo delicioso. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0084",
+    "booking_id": "B0187",
+    "user_email": "yolanda.zarate87@gmail.com",
+    "hotel_id": "H084",
+    "hotel_name": "Posada Estévez",
+    "review_date": "2026-08-08T14:05:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Posada Estévez. El wifi fallaba a ratos. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0085",
+    "booking_id": "B0188",
+    "user_email": "yolanda.zarate87@gmail.com",
+    "hotel_id": "H096",
+    "hotel_name": "Jaimes Suites",
+    "review_date": "2026-08-09T21:00:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Jaimes Suites. Las instalaciones están muy bien cuidadas. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0086",
+    "booking_id": "B0194",
+    "user_email": "yolanda.zarate87@gmail.com",
+    "hotel_id": "H074",
+    "hotel_name": "Posada Burgos",
+    "review_date": "2026-06-03T16:10:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Posada Burgos. El wifi fallaba a ratos. El ruido de la calle se escuchaba de noche. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0087",
+    "booking_id": "B0203",
+    "user_email": "frida.cardona83@gmail.com",
+    "hotel_id": "H067",
+    "hotel_name": "Carrera Suites",
+    "review_date": "2025-08-18T12:45:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Carrera Suites. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0088",
+    "booking_id": "B0204",
+    "user_email": "frida.cardona83@gmail.com",
+    "hotel_id": "H050",
+    "hotel_name": "Hotel Ayala",
+    "review_date": "2025-08-20T14:40:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Ayala. El wifi fallaba a ratos. El precio es un poco alto para lo que ofrece. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0089",
+    "booking_id": "B0205",
+    "user_email": "frida.cardona83@gmail.com",
+    "hotel_id": "H057",
+    "hotel_name": "Hotel Boutique Aguilar",
+    "review_date": "2025-08-21T08:05:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Aguilar. La habitación estaba impecable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0090",
+    "booking_id": "B0209",
+    "user_email": "rosa.zapata5@yahoo.com",
+    "hotel_id": "H067",
+    "hotel_name": "Carrera Suites",
+    "review_date": "2026-05-25T13:10:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Carrera Suites. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0091",
+    "booking_id": "B0210",
+    "user_email": "rosa.zapata5@yahoo.com",
+    "hotel_id": "H050",
+    "hotel_name": "Hotel Ayala",
+    "review_date": "2026-05-30T17:10:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Ayala. La habitación era pequeña. El ruido de la calle se escuchaba de noche. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0092",
+    "booking_id": "B0211",
+    "user_email": "ruben.hernandez75@yahoo.com",
+    "hotel_id": "H009",
+    "hotel_name": "Gran Hotel Ciudad de México",
+    "review_date": "2025-07-09T16:45:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en Gran Hotel Ciudad de México. La habitación estaba sucia."
+  },
+  {
+    "review_id": "RV0093",
+    "booking_id": "B0212",
+    "user_email": "ruben.hernandez75@yahoo.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-06-17T10:30:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Posada Concepción. La ubicación es inmejorable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0094",
+    "booking_id": "B0213",
+    "user_email": "ruben.hernandez75@yahoo.com",
+    "hotel_id": "H009",
+    "hotel_name": "Gran Hotel Ciudad de México",
+    "review_date": "2026-05-28T13:55:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Gran Hotel Ciudad de México. El personal fue muy amable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0095",
+    "booking_id": "B0214",
+    "user_email": "ruben.hernandez75@yahoo.com",
+    "hotel_id": "H033",
+    "hotel_name": "de León Suites",
+    "review_date": "2026-05-27T19:55:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en de León Suites. El wifi fallaba a ratos. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0096",
+    "booking_id": "B0216",
+    "user_email": "ruben.hernandez75@yahoo.com",
+    "hotel_id": "H007",
+    "hotel_name": "Hotel Roque",
+    "review_date": "2026-08-13T14:35:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Roque. El personal fue muy amable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0097",
+    "booking_id": "B0217",
+    "user_email": "ruben.hernandez75@yahoo.com",
+    "hotel_id": "H016",
+    "hotel_name": "Barrios Suites",
+    "review_date": "2026-08-07T12:40:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Barrios Suites. La habitación estaba impecable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0098",
+    "booking_id": "B0221",
+    "user_email": "claudia.zamora43@yahoo.com",
+    "hotel_id": "H111",
+    "hotel_name": "Posada Lovato",
+    "review_date": "2025-10-30T13:25:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Posada Lovato. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0099",
+    "booking_id": "B0223",
+    "user_email": "claudia.zamora43@yahoo.com",
+    "hotel_id": "H048",
+    "hotel_name": "Hotel Rodríguez",
+    "review_date": "2025-07-22T10:25:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Rodríguez. La habitación estaba impecable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0100",
+    "booking_id": "B0224",
+    "user_email": "claudia.zamora43@yahoo.com",
+    "hotel_id": "H048",
+    "hotel_name": "Hotel Rodríguez",
+    "review_date": "2026-05-16T13:40:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Rodríguez. El desayuno estuvo delicioso. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0101",
+    "booking_id": "B0229",
+    "user_email": "benjamin.guerrero13@yahoo.com",
+    "hotel_id": "H050",
+    "hotel_name": "Hotel Ayala",
+    "review_date": "2026-09-30T20:45:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Ayala. El check-in fue rápido. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0102",
+    "booking_id": "B0231",
+    "user_email": "benjamin.guerrero13@yahoo.com",
+    "hotel_id": "H056",
+    "hotel_name": "Hotel Boutique Anaya",
+    "review_date": "2026-10-08T07:05:00",
+    "rating": 2,
+    "review_text": "Hotel Boutique Anaya no cumplió con lo que esperaba. El personal fue poco atento. La habitación estaba sucia."
+  },
+  {
+    "review_id": "RV0103",
+    "booking_id": "B0236",
+    "user_email": "benjamin.guerrero13@yahoo.com",
+    "hotel_id": "H055",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-09-08T20:50:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Gran Hotel Continental. El personal fue muy amable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0104",
+    "booking_id": "B0237",
+    "user_email": "benjamin.guerrero13@yahoo.com",
+    "hotel_id": "H068",
+    "hotel_name": "Hotel Boutique Guajardo",
+    "review_date": "2025-09-02T10:30:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Boutique Guajardo. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0105",
+    "booking_id": "B0239",
+    "user_email": "josecarlos.amador97@yahoo.com",
+    "hotel_id": "H118",
+    "hotel_name": "Esquivel Suites",
+    "review_date": "2025-12-05T22:15:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Esquivel Suites. El check-in fue rápido. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0106",
+    "booking_id": "B0241",
+    "user_email": "josecarlos.amador97@yahoo.com",
+    "hotel_id": "H015",
+    "hotel_name": "Gran Hotel Monterrey",
+    "review_date": "2025-08-08T09:55:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Gran Hotel Monterrey. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0107",
+    "booking_id": "B0244",
+    "user_email": "gonzalo.peres58@yahoo.com",
+    "hotel_id": "H014",
+    "hotel_name": "Hotel Morales",
+    "review_date": "2025-07-06T17:35:00",
+    "rating": 3,
+    "review_text": "Hotel Morales está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. La habitación era pequeña. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0108",
+    "booking_id": "B0245",
+    "user_email": "abraham.romero39@yahoo.com",
+    "hotel_id": "H127",
+    "hotel_name": "Posada Anaya",
+    "review_date": "2025-10-02T07:40:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Posada Anaya. Las instalaciones están muy bien cuidadas. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0109",
+    "booking_id": "B0247",
+    "user_email": "abraham.romero39@yahoo.com",
+    "hotel_id": "H108",
+    "hotel_name": "Hotel Heredia Inn",
+    "review_date": "2025-09-30T13:00:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Heredia Inn. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0110",
+    "booking_id": "B0248",
+    "user_email": "catalina.santacruz73@hotmail.com",
+    "hotel_id": "H053",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-11-06T10:55:00",
+    "rating": 4,
+    "review_text": "Hotel Mirador cumplió con lo esperado. Las instalaciones están muy bien cuidadas. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0111",
+    "booking_id": "B0262",
+    "user_email": "cynthia.madrid83@hotmail.com",
+    "hotel_id": "H080",
+    "hotel_name": "Resort Corona",
+    "review_date": "2026-09-21T16:35:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Resort Corona. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0112",
+    "booking_id": "B0266",
+    "user_email": "linda.delrio51@gmail.com",
+    "hotel_id": "H051",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-11-14T16:45:00",
+    "rating": 4,
+    "review_text": "Hotel Mirador cumplió con lo esperado. Las instalaciones están muy bien cuidadas. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0113",
+    "booking_id": "B0267",
+    "user_email": "linda.delrio51@gmail.com",
+    "hotel_id": "H111",
+    "hotel_name": "Posada Lovato",
+    "review_date": "2026-04-10T07:10:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Posada Lovato. La habitación era pequeña. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0114",
+    "booking_id": "B0269",
+    "user_email": "linda.delrio51@gmail.com",
+    "hotel_id": "H052",
+    "hotel_name": "Hotel Boutique Caraballo",
+    "review_date": "2025-10-15T16:05:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Hotel Boutique Caraballo. El wifi fallaba a ratos. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0115",
+    "booking_id": "B0271",
+    "user_email": "linda.delrio51@gmail.com",
+    "hotel_id": "H052",
+    "hotel_name": "Hotel Boutique Caraballo",
+    "review_date": "2026-09-12T10:35:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Boutique Caraballo. El wifi fallaba a ratos. El ruido de la calle se escuchaba de noche. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0116",
+    "booking_id": "B0272",
+    "user_email": "linda.delrio51@gmail.com",
+    "hotel_id": "H059",
+    "hotel_name": "Rico Suites",
+    "review_date": "2026-09-16T11:35:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Rico Suites. La habitación era pequeña. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0117",
+    "booking_id": "B0274",
+    "user_email": "veronica.guzman35@hotmail.com",
+    "hotel_id": "H008",
+    "hotel_name": "Hotel Boutique Murillo",
+    "review_date": "2026-08-04T14:15:00",
+    "rating": 3,
+    "review_text": "Hotel Boutique Murillo está bien, aunque puede mejorar. La habitación era pequeña. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0118",
+    "booking_id": "B0275",
+    "user_email": "veronica.guzman35@hotmail.com",
+    "hotel_id": "H045",
+    "hotel_name": "Posada Alcala",
+    "review_date": "2026-08-01T13:35:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Posada Alcala. El ruido de la calle se escuchaba de noche. La habitación era pequeña. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0119",
+    "booking_id": "B0277",
+    "user_email": "veronica.guzman35@hotmail.com",
+    "hotel_id": "H083",
+    "hotel_name": "Posada Cazares",
+    "review_date": "2026-08-14T20:30:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Cazares. El precio es un poco alto para lo que ofrece. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0120",
+    "booking_id": "B0278",
+    "user_email": "veronica.guzman35@hotmail.com",
+    "hotel_id": "H096",
+    "hotel_name": "Jaimes Suites",
+    "review_date": "2026-08-12T21:55:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Jaimes Suites. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0121",
+    "booking_id": "B0279",
+    "user_email": "veronica.guzman35@hotmail.com",
+    "hotel_id": "H102",
+    "hotel_name": "Posada Arce",
+    "review_date": "2025-09-13T21:15:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Posada Arce. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0122",
+    "booking_id": "B0283",
+    "user_email": "armando.vera15@hotmail.com",
+    "hotel_id": "H080",
+    "hotel_name": "Resort Corona",
+    "review_date": "2026-10-19T22:30:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Resort Corona. El check-in fue rápido. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0123",
+    "booking_id": "B0287",
+    "user_email": "armando.vera15@hotmail.com",
+    "hotel_id": "H070",
+    "hotel_name": "Gran Hotel San Francisco",
+    "review_date": "2026-01-24T09:15:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Gran Hotel San Francisco. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0124",
+    "booking_id": "B0290",
+    "user_email": "luisa.quintanilla42@yahoo.com",
+    "hotel_id": "H096",
+    "hotel_name": "Jaimes Suites",
+    "review_date": "2025-10-17T18:20:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Jaimes Suites. El personal fue muy amable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0125",
+    "booking_id": "B0291",
+    "user_email": "luisa.quintanilla42@yahoo.com",
+    "hotel_id": "H088",
+    "hotel_name": "Gran Hotel Roma",
+    "review_date": "2025-10-14T09:25:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Gran Hotel Roma. El personal fue muy amable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0126",
+    "booking_id": "B0292",
+    "user_email": "luisa.quintanilla42@yahoo.com",
+    "hotel_id": "H105",
+    "hotel_name": "Posada Medina",
+    "review_date": "2025-10-15T12:50:00",
+    "rating": 4,
+    "review_text": "Posada Medina cumplió con lo esperado. Las instalaciones están muy bien cuidadas. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0127",
+    "booking_id": "B0293",
+    "user_email": "minerva.mercado97@gmail.com",
+    "hotel_id": "H084",
+    "hotel_name": "Posada Estévez",
+    "review_date": "2025-06-14T20:05:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Posada Estévez. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0128",
+    "booking_id": "B0294",
+    "user_email": "minerva.mercado97@gmail.com",
+    "hotel_id": "H074",
+    "hotel_name": "Posada Burgos",
+    "review_date": "2025-06-28T19:40:00",
+    "rating": 3,
+    "review_text": "Posada Burgos está bien, aunque puede mejorar. El ruido de la calle se escuchaba de noche. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0129",
+    "booking_id": "B0297",
+    "user_email": "raquel.salinas48@gmail.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2025-08-29T13:15:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Trejo Suites. El desayuno estuvo delicioso. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0130",
+    "booking_id": "B0298",
+    "user_email": "raquel.salinas48@gmail.com",
+    "hotel_id": "H022",
+    "hotel_name": "Posada Moya",
+    "review_date": "2025-09-13T11:15:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Posada Moya. El personal fue muy amable. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0131",
+    "booking_id": "B0299",
+    "user_email": "franciscojavier.aguayo58@gmail.com",
+    "hotel_id": "H001",
+    "hotel_name": "Casanova Suites",
+    "review_date": "2026-10-18T12:05:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Casanova Suites. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0132",
+    "booking_id": "B0300",
+    "user_email": "franciscojavier.aguayo58@gmail.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2026-10-25T07:05:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Trejo Suites. El desayuno estuvo delicioso. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0133",
+    "booking_id": "B0301",
+    "user_email": "franciscojavier.aguayo58@gmail.com",
+    "hotel_id": "H035",
+    "hotel_name": "Hotel Marín",
+    "review_date": "2026-10-31T16:45:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Marín. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0134",
+    "booking_id": "B0304",
+    "user_email": "franciscojavier.aguayo58@gmail.com",
+    "hotel_id": "H086",
+    "hotel_name": "Hotel Boutique Garay",
+    "review_date": "2025-08-10T11:30:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Boutique Garay. La habitación era pequeña. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0135",
+    "booking_id": "B0306",
+    "user_email": "mercedes.sisneros57@hotmail.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2025-08-12T22:00:00",
+    "rating": 3,
+    "review_text": "Trejo Suites está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. El ruido de la calle se escuchaba de noche. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0136",
+    "booking_id": "B0309",
+    "user_email": "ivonne.pantoja16@hotmail.com",
+    "hotel_id": "H049",
+    "hotel_name": "Hotel Rosales",
+    "review_date": "2026-02-10T11:30:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Rosales. El check-in fue rápido. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0137",
+    "booking_id": "B0312",
+    "user_email": "alonso.anguiano52@gmail.com",
+    "hotel_id": "H083",
+    "hotel_name": "Posada Cazares",
+    "review_date": "2025-07-11T14:05:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Posada Cazares. Las instalaciones están muy bien cuidadas. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0138",
+    "booking_id": "B0313",
+    "user_email": "alonso.anguiano52@gmail.com",
+    "hotel_id": "H105",
+    "hotel_name": "Posada Medina",
+    "review_date": "2025-07-19T11:35:00",
+    "rating": 3,
+    "review_text": "Posada Medina está bien, aunque puede mejorar. La habitación era pequeña. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0139",
+    "booking_id": "B0315",
+    "user_email": "alonso.anguiano52@gmail.com",
+    "hotel_id": "H060",
+    "hotel_name": "Posada Moreno",
+    "review_date": "2025-11-29T22:05:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Posada Moreno. El personal fue muy amable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0140",
+    "booking_id": "B0317",
+    "user_email": "alonso.anguiano52@gmail.com",
+    "hotel_id": "H064",
+    "hotel_name": "Hotel Boutique Cardona",
+    "review_date": "2025-11-23T15:40:00",
+    "rating": 3,
+    "review_text": "Hotel Boutique Cardona está bien, aunque puede mejorar. El wifi fallaba a ratos. El precio es un poco alto para lo que ofrece. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0141",
+    "booking_id": "B0318",
+    "user_email": "alonso.anguiano52@gmail.com",
+    "hotel_id": "H068",
+    "hotel_name": "Hotel Boutique Guajardo",
+    "review_date": "2026-08-14T16:05:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Boutique Guajardo. El check-in fue rápido. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0142",
+    "booking_id": "B0319",
+    "user_email": "alonso.anguiano52@gmail.com",
+    "hotel_id": "H050",
+    "hotel_name": "Hotel Ayala",
+    "review_date": "2026-08-05T15:45:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Hotel Ayala. El precio es un poco alto para lo que ofrece. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0143",
+    "booking_id": "B0324",
+    "user_email": "julia.cavazos94@gmail.com",
+    "hotel_id": "H066",
+    "hotel_name": "Hotel Boutique Medina",
+    "review_date": "2026-02-11T08:45:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Boutique Medina. El wifi fallaba a ratos. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0144",
+    "booking_id": "B0325",
+    "user_email": "julia.cavazos94@gmail.com",
+    "hotel_id": "H070",
+    "hotel_name": "Gran Hotel San Francisco",
+    "review_date": "2025-10-09T17:10:00",
+    "rating": 4,
+    "review_text": "Gran Hotel San Francisco cumplió con lo esperado. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0145",
+    "booking_id": "B0326",
+    "user_email": "julia.cavazos94@gmail.com",
+    "hotel_id": "H054",
+    "hotel_name": "Hotel Zepeda",
+    "review_date": "2025-10-11T08:45:00",
+    "rating": 4,
+    "review_text": "Hotel Zepeda cumplió con lo esperado. La habitación estaba impecable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0146",
+    "booking_id": "B0328",
+    "user_email": "alberto.salcido13@gmail.com",
+    "hotel_id": "H033",
+    "hotel_name": "de León Suites",
+    "review_date": "2026-10-14T16:15:00",
+    "rating": 4,
+    "review_text": "de León Suites cumplió con lo esperado. El personal fue muy amable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0147",
+    "booking_id": "B0329",
+    "user_email": "alberto.salcido13@gmail.com",
+    "hotel_id": "H015",
+    "hotel_name": "Gran Hotel Monterrey",
+    "review_date": "2026-10-19T12:25:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Gran Hotel Monterrey. El wifi fallaba a ratos. El precio es un poco alto para lo que ofrece. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0148",
+    "booking_id": "B0330",
+    "user_email": "alberto.salcido13@gmail.com",
+    "hotel_id": "H012",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-01-03T09:35:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Gran Hotel Continental. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0149",
+    "booking_id": "B0331",
+    "user_email": "alberto.salcido13@gmail.com",
+    "hotel_id": "H033",
+    "hotel_name": "de León Suites",
+    "review_date": "2026-01-08T20:25:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en de León Suites. El ruido de la calle se escuchaba de noche. El wifi fallaba a ratos. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0150",
+    "booking_id": "B0332",
+    "user_email": "alberto.salcido13@gmail.com",
+    "hotel_id": "H011",
+    "hotel_name": "Gran Hotel Cancún",
+    "review_date": "2025-11-19T20:30:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Gran Hotel Cancún. El precio es un poco alto para lo que ofrece. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0151",
+    "booking_id": "B0333",
+    "user_email": "alberto.salcido13@gmail.com",
+    "hotel_id": "H041",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2025-11-15T07:10:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Plaza Central. La ubicación es inmejorable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0152",
+    "booking_id": "B0334",
+    "user_email": "alberto.salcido13@gmail.com",
+    "hotel_id": "H012",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-07-21T17:45:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Gran Hotel Continental. Las instalaciones están muy bien cuidadas. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0153",
+    "booking_id": "B0335",
+    "user_email": "alberto.salcido13@gmail.com",
+    "hotel_id": "H049",
+    "hotel_name": "Hotel Rosales",
+    "review_date": "2026-07-14T11:40:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en Hotel Rosales. Tardaron mucho en atendernos. La habitación estaba sucia."
+  },
+  {
+    "review_id": "RV0154",
+    "booking_id": "B0336",
+    "user_email": "alberto.salcido13@gmail.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-07-18T09:50:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Mirador. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0155",
+    "booking_id": "B0337",
+    "user_email": "eric.pineda56@hotmail.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-09-24T14:00:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Posada Concepción. La habitación estaba impecable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0156",
+    "booking_id": "B0338",
+    "user_email": "eric.pineda56@hotmail.com",
+    "hotel_id": "H063",
+    "hotel_name": "Sotelo Suites",
+    "review_date": "2026-11-06T14:00:00",
+    "rating": 3,
+    "review_text": "Sotelo Suites está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0157",
+    "booking_id": "B0340",
+    "user_email": "eric.pineda56@hotmail.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-01-01T20:30:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Posada Concepción. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0158",
+    "booking_id": "B0341",
+    "user_email": "eric.pineda56@hotmail.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-01-07T21:50:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Mirador. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0159",
+    "booking_id": "B0342",
+    "user_email": "eric.pineda56@hotmail.com",
+    "hotel_id": "H033",
+    "hotel_name": "de León Suites",
+    "review_date": "2025-12-28T12:00:00",
+    "rating": 1,
+    "review_text": "Muy mala experiencia en de León Suites. El personal fue poco atento."
+  },
+  {
+    "review_id": "RV0160",
+    "booking_id": "B0343",
+    "user_email": "humberto.soliz49@yahoo.com",
+    "hotel_id": "H103",
+    "hotel_name": "Posada Marrero",
+    "review_date": "2026-06-13T12:25:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Posada Marrero. Las instalaciones están muy bien cuidadas. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0161",
+    "booking_id": "B0344",
+    "user_email": "humberto.soliz49@yahoo.com",
+    "hotel_id": "H096",
+    "hotel_name": "Jaimes Suites",
+    "review_date": "2025-09-03T10:25:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Jaimes Suites. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0162",
+    "booking_id": "B0346",
+    "user_email": "humberto.soliz49@yahoo.com",
+    "hotel_id": "H129",
+    "hotel_name": "Gran Hotel Río de Janeiro",
+    "review_date": "2026-09-23T11:05:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Gran Hotel Río de Janeiro. El precio es un poco alto para lo que ofrece. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0163",
+    "booking_id": "B0348",
+    "user_email": "zacarias.escamilla86@yahoo.com",
+    "hotel_id": "H008",
+    "hotel_name": "Hotel Boutique Murillo",
+    "review_date": "2026-11-13T14:05:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Boutique Murillo. El wifi fallaba a ratos. El ruido de la calle se escuchaba de noche. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0164",
+    "booking_id": "B0349",
+    "user_email": "zacarias.escamilla86@yahoo.com",
+    "hotel_id": "H052",
+    "hotel_name": "Hotel Boutique Caraballo",
+    "review_date": "2025-12-09T19:50:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Boutique Caraballo. El desayuno estuvo delicioso. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0165",
+    "booking_id": "B0351",
+    "user_email": "zacarias.escamilla86@yahoo.com",
+    "hotel_id": "H062",
+    "hotel_name": "Resort Muñoz",
+    "review_date": "2025-12-07T22:40:00",
+    "rating": 3,
+    "review_text": "Resort Muñoz está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. La habitación era pequeña. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0166",
+    "booking_id": "B0361",
+    "user_email": "leonor.collazo7@gmail.com",
+    "hotel_id": "H051",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-09-23T12:00:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Mirador. El personal fue muy amable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0167",
+    "booking_id": "B0363",
+    "user_email": "leonor.collazo7@gmail.com",
+    "hotel_id": "H066",
+    "hotel_name": "Hotel Boutique Medina",
+    "review_date": "2026-06-22T09:35:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en Hotel Boutique Medina. El aire acondicionado no funcionaba."
+  },
+  {
+    "review_id": "RV0168",
+    "booking_id": "B0364",
+    "user_email": "caridad.corral1@yahoo.com",
+    "hotel_id": "H047",
+    "hotel_name": "Posada Bravo",
+    "review_date": "2026-09-17T15:50:00",
+    "rating": 4,
+    "review_text": "Posada Bravo cumplió con lo esperado. El desayuno estuvo delicioso. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0169",
+    "booking_id": "B0365",
+    "user_email": "caridad.corral1@yahoo.com",
+    "hotel_id": "H025",
+    "hotel_name": "Resort Casares",
+    "review_date": "2026-09-13T22:30:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Resort Casares. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0170",
+    "booking_id": "B0366",
+    "user_email": "renato.gamboa96@gmail.com",
+    "hotel_id": "H011",
+    "hotel_name": "Gran Hotel Cancún",
+    "review_date": "2025-10-23T19:25:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Gran Hotel Cancún. La ubicación es inmejorable. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0171",
+    "booking_id": "B0368",
+    "user_email": "renato.gamboa96@gmail.com",
+    "hotel_id": "H027",
+    "hotel_name": "Gran Hotel Oaxaca",
+    "review_date": "2025-10-24T14:45:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Gran Hotel Oaxaca. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0172",
+    "booking_id": "B0369",
+    "user_email": "georgina.quinones55@yahoo.com",
+    "hotel_id": "H041",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2025-07-16T13:25:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Plaza Central. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0173",
+    "booking_id": "B0373",
+    "user_email": "luismanuel.carreon99@yahoo.com",
+    "hotel_id": "H105",
+    "hotel_name": "Posada Medina",
+    "review_date": "2026-05-21T17:40:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Posada Medina. El ruido de la calle se escuchaba de noche. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0174",
+    "booking_id": "B0374",
+    "user_email": "luismanuel.carreon99@yahoo.com",
+    "hotel_id": "H094",
+    "hotel_name": "Hotel Boutique Partida",
+    "review_date": "2026-06-06T22:25:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Boutique Partida. El check-in fue rápido. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0175",
+    "booking_id": "B0375",
+    "user_email": "luismanuel.carreon99@yahoo.com",
+    "hotel_id": "H005",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-11-16T13:20:00",
+    "rating": 3,
+    "review_text": "Hotel Mirador está bien, aunque puede mejorar. La habitación era pequeña. El ruido de la calle se escuchaba de noche. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0176",
+    "booking_id": "B0377",
+    "user_email": "guadalupe.quinonez21@yahoo.com",
+    "hotel_id": "H015",
+    "hotel_name": "Gran Hotel Monterrey",
+    "review_date": "2025-09-17T10:40:00",
+    "rating": 3,
+    "review_text": "Gran Hotel Monterrey está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. La habitación era pequeña. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0177",
+    "booking_id": "B0378",
+    "user_email": "guadalupe.quinonez21@yahoo.com",
+    "hotel_id": "H043",
+    "hotel_name": "Hotel Pacheco",
+    "review_date": "2025-09-14T13:10:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Pacheco. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0178",
+    "booking_id": "B0379",
+    "user_email": "guadalupe.quinonez21@yahoo.com",
+    "hotel_id": "H012",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-09-17T07:25:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en Gran Hotel Continental. El aire acondicionado no funcionaba. Tardaron mucho en atendernos."
+  },
+  {
+    "review_id": "RV0179",
+    "booking_id": "B0380",
+    "user_email": "norma.covarrubias10@gmail.com",
+    "hotel_id": "H036",
+    "hotel_name": "Posada Aguirre",
+    "review_date": "2025-11-16T19:45:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Posada Aguirre. El personal fue muy amable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0180",
+    "booking_id": "B0381",
+    "user_email": "norma.covarrubias10@gmail.com",
+    "hotel_id": "H036",
+    "hotel_name": "Posada Aguirre",
+    "review_date": "2026-06-10T10:50:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Posada Aguirre. El ruido de la calle se escuchaba de noche. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0181",
+    "booking_id": "B0384",
+    "user_email": "norma.covarrubias10@gmail.com",
+    "hotel_id": "H018",
+    "hotel_name": "Hotel Olivera",
+    "review_date": "2026-06-17T18:15:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Hotel Olivera. El precio es un poco alto para lo que ofrece. La habitación era pequeña. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0182",
+    "booking_id": "B0386",
+    "user_email": "norma.covarrubias10@gmail.com",
+    "hotel_id": "H013",
+    "hotel_name": "Resort Patiño",
+    "review_date": "2026-05-26T09:05:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Resort Patiño. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0183",
+    "booking_id": "B0395",
+    "user_email": "berta.galvez68@yahoo.com",
+    "hotel_id": "H033",
+    "hotel_name": "de León Suites",
+    "review_date": "2026-08-11T14:30:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en de León Suites. El wifi fallaba a ratos. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0184",
+    "booking_id": "B0397",
+    "user_email": "berta.galvez68@yahoo.com",
+    "hotel_id": "H112",
+    "hotel_name": "Gran Hotel Lima",
+    "review_date": "2026-03-24T12:45:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Gran Hotel Lima. La ubicación es inmejorable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0185",
+    "booking_id": "B0398",
+    "user_email": "berta.galvez68@yahoo.com",
+    "hotel_id": "H013",
+    "hotel_name": "Resort Patiño",
+    "review_date": "2026-02-12T08:35:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Resort Patiño. La ubicación es inmejorable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0186",
+    "booking_id": "B0399",
+    "user_email": "berta.galvez68@yahoo.com",
+    "hotel_id": "H007",
+    "hotel_name": "Hotel Roque",
+    "review_date": "2026-02-20T13:55:00",
+    "rating": 4,
+    "review_text": "Hotel Roque cumplió con lo esperado. El desayuno estuvo delicioso. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0187",
+    "booking_id": "B0403",
+    "user_email": "pamela.orta49@yahoo.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-07-05T18:25:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Posada Concepción. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0188",
+    "booking_id": "B0404",
+    "user_email": "gustavo.montoya44@gmail.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2025-07-27T08:35:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Trejo Suites. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0189",
+    "booking_id": "B0405",
+    "user_email": "gustavo.montoya44@gmail.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2025-10-10T07:15:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Trejo Suites. El wifi fallaba a ratos. El precio es un poco alto para lo que ofrece. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0190",
+    "booking_id": "B0407",
+    "user_email": "gustavo.montoya44@gmail.com",
+    "hotel_id": "H022",
+    "hotel_name": "Posada Moya",
+    "review_date": "2025-10-24T07:55:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Posada Moya. El desayuno estuvo delicioso. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0191",
+    "booking_id": "B0408",
+    "user_email": "cristian.tapia2@hotmail.com",
+    "hotel_id": "H018",
+    "hotel_name": "Hotel Olivera",
+    "review_date": "2025-07-01T17:15:00",
+    "rating": 3,
+    "review_text": "Hotel Olivera está bien, aunque puede mejorar. El wifi fallaba a ratos. La habitación era pequeña. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0192",
+    "booking_id": "B0409",
+    "user_email": "cristian.tapia2@hotmail.com",
+    "hotel_id": "H006",
+    "hotel_name": "Hotel Collado",
+    "review_date": "2025-07-09T09:15:00",
+    "rating": 4,
+    "review_text": "Hotel Collado cumplió con lo esperado. Las instalaciones están muy bien cuidadas. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0193",
+    "booking_id": "B0410",
+    "user_email": "cristian.tapia2@hotmail.com",
+    "hotel_id": "H039",
+    "hotel_name": "Posada Casárez",
+    "review_date": "2025-06-30T14:00:00",
+    "rating": 2,
+    "review_text": "Posada Casárez no cumplió con lo que esperaba. El personal fue poco atento. La habitación estaba sucia."
+  },
+  {
+    "review_id": "RV0194",
+    "booking_id": "B0411",
+    "user_email": "miriam.aranda53@gmail.com",
+    "hotel_id": "H005",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-08-02T08:15:00",
+    "rating": 4,
+    "review_text": "Hotel Mirador cumplió con lo esperado. El check-in fue rápido. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0195",
+    "booking_id": "B0412",
+    "user_email": "miriam.aranda53@gmail.com",
+    "hotel_id": "H025",
+    "hotel_name": "Resort Casares",
+    "review_date": "2026-08-02T14:20:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Resort Casares. El personal fue muy amable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0196",
+    "booking_id": "B0413",
+    "user_email": "miriam.aranda53@gmail.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-07-30T18:00:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Mirador. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0197",
+    "booking_id": "B0415",
+    "user_email": "miriam.aranda53@gmail.com",
+    "hotel_id": "H032",
+    "hotel_name": "Hotel Boutique Rojo",
+    "review_date": "2026-04-28T14:05:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Boutique Rojo. El desayuno estuvo delicioso. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0198",
+    "booking_id": "B0416",
+    "user_email": "miriam.aranda53@gmail.com",
+    "hotel_id": "H040",
+    "hotel_name": "Gran Hotel Tuxtla Gutiérrez",
+    "review_date": "2025-10-01T22:50:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Gran Hotel Tuxtla Gutiérrez. La habitación estaba impecable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0199",
+    "booking_id": "B0417",
+    "user_email": "miriam.aranda53@gmail.com",
+    "hotel_id": "H042",
+    "hotel_name": "Posada Irizarry",
+    "review_date": "2026-04-14T15:55:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Posada Irizarry. El check-in fue rápido. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0200",
+    "booking_id": "B0421",
+    "user_email": "gonzalo.preciado90@hotmail.com",
+    "hotel_id": "H098",
+    "hotel_name": "Posada Alcaraz",
+    "review_date": "2026-01-05T17:00:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Alcaraz. El wifi fallaba a ratos. La habitación era pequeña. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0201",
+    "booking_id": "B0422",
+    "user_email": "gonzalo.preciado90@hotmail.com",
+    "hotel_id": "H097",
+    "hotel_name": "Hotel Boutique Miramontes",
+    "review_date": "2025-10-27T09:10:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Boutique Miramontes. La habitación era pequeña. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0202",
+    "booking_id": "B0424",
+    "user_email": "citlali.segovia20@yahoo.com",
+    "hotel_id": "H119",
+    "hotel_name": "Hotel Rentería Inn",
+    "review_date": "2025-11-17T13:55:00",
+    "rating": 1,
+    "review_text": "Muy mala experiencia en Hotel Rentería Inn. La habitación estaba sucia."
+  },
+  {
+    "review_id": "RV0203",
+    "booking_id": "B0425",
+    "user_email": "citlali.segovia20@yahoo.com",
+    "hotel_id": "H111",
+    "hotel_name": "Posada Lovato",
+    "review_date": "2025-11-24T13:20:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Posada Lovato. Las instalaciones están muy bien cuidadas. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0204",
+    "booking_id": "B0426",
+    "user_email": "citlali.segovia20@yahoo.com",
+    "hotel_id": "H107",
+    "hotel_name": "Hotel Valenzuela Inn",
+    "review_date": "2025-12-05T21:20:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Valenzuela Inn. El desayuno estuvo delicioso. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0205",
+    "booking_id": "B0427",
+    "user_email": "citlali.segovia20@yahoo.com",
+    "hotel_id": "H127",
+    "hotel_name": "Posada Anaya",
+    "review_date": "2026-09-05T17:10:00",
+    "rating": 3,
+    "review_text": "Posada Anaya está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0206",
+    "booking_id": "B0428",
+    "user_email": "citlali.segovia20@yahoo.com",
+    "hotel_id": "H123",
+    "hotel_name": "Páez Suites",
+    "review_date": "2026-08-31T12:45:00",
+    "rating": 2,
+    "review_text": "Páez Suites no cumplió con lo que esperaba. Tardaron mucho en atendernos."
+  },
+  {
+    "review_id": "RV0207",
+    "booking_id": "B0429",
+    "user_email": "citlali.segovia20@yahoo.com",
+    "hotel_id": "H107",
+    "hotel_name": "Hotel Valenzuela Inn",
+    "review_date": "2026-09-04T21:40:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Valenzuela Inn. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0208",
+    "booking_id": "B0432",
+    "user_email": "nelly.cortez36@gmail.com",
+    "hotel_id": "H028",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-09-18T11:50:00",
+    "rating": 4,
+    "review_text": "Gran Hotel Continental cumplió con lo esperado. El personal fue muy amable. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0209",
+    "booking_id": "B0433",
+    "user_email": "gabriela.burgos17@gmail.com",
+    "hotel_id": "H039",
+    "hotel_name": "Posada Casárez",
+    "review_date": "2026-10-08T13:20:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Posada Casárez. El ruido de la calle se escuchaba de noche. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0210",
+    "booking_id": "B0437",
+    "user_email": "gabriela.burgos17@gmail.com",
+    "hotel_id": "H034",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-10-10T14:40:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en Gran Hotel Continental. La habitación estaba sucia."
+  },
+  {
+    "review_id": "RV0211",
+    "booking_id": "B0443",
+    "user_email": "lorena.esparza68@gmail.com",
+    "hotel_id": "H031",
+    "hotel_name": "Gran Hotel Mérida",
+    "review_date": "2026-03-31T20:45:00",
+    "rating": 3,
+    "review_text": "Gran Hotel Mérida está bien, aunque puede mejorar. La habitación era pequeña. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0212",
+    "booking_id": "B0444",
+    "user_email": "lorena.esparza68@gmail.com",
+    "hotel_id": "H027",
+    "hotel_name": "Gran Hotel Oaxaca",
+    "review_date": "2026-03-29T19:35:00",
+    "rating": 3,
+    "review_text": "Gran Hotel Oaxaca está bien, aunque puede mejorar. La habitación era pequeña. El precio es un poco alto para lo que ofrece. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0213",
+    "booking_id": "B0447",
+    "user_email": "lorena.esparza68@gmail.com",
+    "hotel_id": "H011",
+    "hotel_name": "Gran Hotel Cancún",
+    "review_date": "2025-08-02T18:35:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Gran Hotel Cancún. La habitación estaba impecable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0214",
+    "booking_id": "B0448",
+    "user_email": "lorena.esparza68@gmail.com",
+    "hotel_id": "H001",
+    "hotel_name": "Casanova Suites",
+    "review_date": "2025-08-04T13:25:00",
+    "rating": 4,
+    "review_text": "Casanova Suites cumplió con lo esperado. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0215",
+    "booking_id": "B0451",
+    "user_email": "jorgeluis.vallejo59@yahoo.com",
+    "hotel_id": "H106",
+    "hotel_name": "Hotel Boutique Alarcón",
+    "review_date": "2025-08-20T21:00:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Boutique Alarcón. El desayuno estuvo delicioso. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0216",
+    "booking_id": "B0452",
+    "user_email": "jorgeluis.vallejo59@yahoo.com",
+    "hotel_id": "H114",
+    "hotel_name": "Posada Zamora",
+    "review_date": "2025-09-01T13:40:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Zamora. La habitación era pequeña. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0217",
+    "booking_id": "B0454",
+    "user_email": "irene.bustamante31@yahoo.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-08-22T07:05:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Mirador. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0218",
+    "booking_id": "B0455",
+    "user_email": "irene.bustamante31@yahoo.com",
+    "hotel_id": "H045",
+    "hotel_name": "Posada Alcala",
+    "review_date": "2026-08-30T10:30:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Posada Alcala. El personal fue muy amable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0219",
+    "booking_id": "B0456",
+    "user_email": "irene.bustamante31@yahoo.com",
+    "hotel_id": "H026",
+    "hotel_name": "Casillas Suites",
+    "review_date": "2026-08-28T15:15:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Casillas Suites. El precio es un poco alto para lo que ofrece. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0220",
+    "booking_id": "B0457",
+    "user_email": "irene.bustamante31@yahoo.com",
+    "hotel_id": "H016",
+    "hotel_name": "Barrios Suites",
+    "review_date": "2025-07-22T16:10:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Barrios Suites. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0221",
+    "booking_id": "B0458",
+    "user_email": "irene.bustamante31@yahoo.com",
+    "hotel_id": "H047",
+    "hotel_name": "Posada Bravo",
+    "review_date": "2025-07-19T19:15:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Posada Bravo. Las instalaciones están muy bien cuidadas. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0222",
+    "booking_id": "B0460",
+    "user_email": "violeta.amaya30@hotmail.com",
+    "hotel_id": "H039",
+    "hotel_name": "Posada Casárez",
+    "review_date": "2026-08-22T15:35:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Casárez. La habitación era pequeña. El wifi fallaba a ratos. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0223",
+    "booking_id": "B0462",
+    "user_email": "violeta.amaya30@hotmail.com",
+    "hotel_id": "H008",
+    "hotel_name": "Hotel Boutique Murillo",
+    "review_date": "2025-10-10T09:35:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Boutique Murillo. El desayuno estuvo delicioso. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0224",
+    "booking_id": "B0463",
+    "user_email": "violeta.amaya30@hotmail.com",
+    "hotel_id": "H048",
+    "hotel_name": "Hotel Rodríguez",
+    "review_date": "2025-10-02T19:50:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Rodríguez. El check-in fue rápido. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0225",
+    "booking_id": "B0464",
+    "user_email": "violeta.amaya30@hotmail.com",
+    "hotel_id": "H007",
+    "hotel_name": "Hotel Roque",
+    "review_date": "2026-10-03T07:00:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Roque. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0226",
+    "booking_id": "B0466",
+    "user_email": "violeta.amaya30@hotmail.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-08-18T07:10:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Mirador. El desayuno estuvo delicioso. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0227",
+    "booking_id": "B0467",
+    "user_email": "gonzalo.nino60@gmail.com",
+    "hotel_id": "H013",
+    "hotel_name": "Resort Patiño",
+    "review_date": "2026-07-19T14:50:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Resort Patiño. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0228",
+    "booking_id": "B0469",
+    "user_email": "gonzalo.nino60@gmail.com",
+    "hotel_id": "H018",
+    "hotel_name": "Hotel Olivera",
+    "review_date": "2026-07-21T20:30:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Olivera. El precio es un poco alto para lo que ofrece. El ruido de la calle se escuchaba de noche. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0229",
+    "booking_id": "B0470",
+    "user_email": "raquel.duran19@gmail.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2025-08-09T12:45:00",
+    "rating": 3,
+    "review_text": "Posada Concepción está bien, aunque puede mejorar. La habitación era pequeña. El ruido de la calle se escuchaba de noche. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0230",
+    "booking_id": "B0471",
+    "user_email": "raquel.duran19@gmail.com",
+    "hotel_id": "H035",
+    "hotel_name": "Hotel Marín",
+    "review_date": "2025-08-21T09:40:00",
+    "rating": 3,
+    "review_text": "Hotel Marín está bien, aunque puede mejorar. El ruido de la calle se escuchaba de noche. La habitación era pequeña. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0231",
+    "booking_id": "B0473",
+    "user_email": "raquel.duran19@gmail.com",
+    "hotel_id": "H008",
+    "hotel_name": "Hotel Boutique Murillo",
+    "review_date": "2026-07-23T17:10:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Murillo. La habitación estaba impecable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0232",
+    "booking_id": "B0474",
+    "user_email": "raquel.duran19@gmail.com",
+    "hotel_id": "H021",
+    "hotel_name": "Posada León",
+    "review_date": "2026-08-01T13:55:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Posada León. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0233",
+    "booking_id": "B0475",
+    "user_email": "raquel.duran19@gmail.com",
+    "hotel_id": "H048",
+    "hotel_name": "Hotel Rodríguez",
+    "review_date": "2026-07-26T07:55:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Rodríguez. El desayuno estuvo delicioso. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0234",
+    "booking_id": "B0478",
+    "user_email": "irma.lozano4@gmail.com",
+    "hotel_id": "H056",
+    "hotel_name": "Hotel Boutique Anaya",
+    "review_date": "2026-03-31T07:10:00",
+    "rating": 3,
+    "review_text": "Hotel Boutique Anaya está bien, aunque puede mejorar. El wifi fallaba a ratos. El ruido de la calle se escuchaba de noche. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0235",
+    "booking_id": "B0480",
+    "user_email": "irma.lozano4@gmail.com",
+    "hotel_id": "H067",
+    "hotel_name": "Carrera Suites",
+    "review_date": "2026-03-21T14:00:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Carrera Suites. El personal fue muy amable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0236",
+    "booking_id": "B0481",
+    "user_email": "irma.lozano4@gmail.com",
+    "hotel_id": "H052",
+    "hotel_name": "Hotel Boutique Caraballo",
+    "review_date": "2026-04-02T19:10:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Hotel Boutique Caraballo. El ruido de la calle se escuchaba de noche. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0237",
+    "booking_id": "B0488",
+    "user_email": "isabela.varela4@hotmail.com",
+    "hotel_id": "H031",
+    "hotel_name": "Gran Hotel Mérida",
+    "review_date": "2026-09-29T16:25:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Gran Hotel Mérida. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0238",
+    "booking_id": "B0491",
+    "user_email": "josemaria.rodarte77@gmail.com",
+    "hotel_id": "H012",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-02-27T16:40:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Gran Hotel Continental. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0239",
+    "booking_id": "B0492",
+    "user_email": "josemaria.rodarte77@gmail.com",
+    "hotel_id": "H013",
+    "hotel_name": "Resort Patiño",
+    "review_date": "2026-01-01T16:50:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Resort Patiño. La ubicación es inmejorable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0240",
+    "booking_id": "B0494",
+    "user_email": "josemaria.rodarte77@gmail.com",
+    "hotel_id": "H042",
+    "hotel_name": "Posada Irizarry",
+    "review_date": "2026-01-10T17:55:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Posada Irizarry. Las instalaciones están muy bien cuidadas. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0241",
+    "booking_id": "B0496",
+    "user_email": "josemaria.rodarte77@gmail.com",
+    "hotel_id": "H011",
+    "hotel_name": "Gran Hotel Cancún",
+    "review_date": "2025-06-12T11:50:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Gran Hotel Cancún. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0242",
+    "booking_id": "B0500",
+    "user_email": "ines.paez72@gmail.com",
+    "hotel_id": "H019",
+    "hotel_name": "Posada Melgar",
+    "review_date": "2026-03-16T13:45:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Posada Melgar. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0243",
+    "booking_id": "B0504",
+    "user_email": "silvano.mena97@gmail.com",
+    "hotel_id": "H002",
+    "hotel_name": "Hotel Blanco Inn",
+    "review_date": "2026-01-17T09:25:00",
+    "rating": 4,
+    "review_text": "Hotel Blanco Inn cumplió con lo esperado. La ubicación es inmejorable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0244",
+    "booking_id": "B0507",
+    "user_email": "elena.holguin67@yahoo.com",
+    "hotel_id": "H094",
+    "hotel_name": "Hotel Boutique Partida",
+    "review_date": "2026-07-01T09:50:00",
+    "rating": 4,
+    "review_text": "Hotel Boutique Partida cumplió con lo esperado. Las instalaciones están muy bien cuidadas. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0245",
+    "booking_id": "B0512",
+    "user_email": "abelardo.batista35@gmail.com",
+    "hotel_id": "H105",
+    "hotel_name": "Posada Medina",
+    "review_date": "2025-09-20T13:20:00",
+    "rating": 2,
+    "review_text": "Posada Medina no cumplió con lo que esperaba. Tardaron mucho en atendernos. El personal fue poco atento."
+  },
+  {
+    "review_id": "RV0246",
+    "booking_id": "B0519",
+    "user_email": "serafin.noriega39@hotmail.com",
+    "hotel_id": "H056",
+    "hotel_name": "Hotel Boutique Anaya",
+    "review_date": "2026-02-24T22:20:00",
+    "rating": 3,
+    "review_text": "Hotel Boutique Anaya está bien, aunque puede mejorar. El ruido de la calle se escuchaba de noche. El precio es un poco alto para lo que ofrece. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0247",
+    "booking_id": "B0520",
+    "user_email": "serafin.noriega39@hotmail.com",
+    "hotel_id": "H067",
+    "hotel_name": "Carrera Suites",
+    "review_date": "2026-03-01T13:40:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Carrera Suites. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0248",
+    "booking_id": "B0521",
+    "user_email": "serafin.noriega39@hotmail.com",
+    "hotel_id": "H051",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-06-16T19:40:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Mirador. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0249",
+    "booking_id": "B0533",
+    "user_email": "salvador.partida61@gmail.com",
+    "hotel_id": "H105",
+    "hotel_name": "Posada Medina",
+    "review_date": "2026-06-02T19:50:00",
+    "rating": 4,
+    "review_text": "Posada Medina cumplió con lo esperado. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0250",
+    "booking_id": "B0535",
+    "user_email": "salvador.partida61@gmail.com",
+    "hotel_id": "H098",
+    "hotel_name": "Posada Alcaraz",
+    "review_date": "2026-06-09T15:00:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Posada Alcaraz. El desayuno estuvo delicioso. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0251",
+    "booking_id": "B0539",
+    "user_email": "minerva.posada43@yahoo.com",
+    "hotel_id": "H019",
+    "hotel_name": "Posada Melgar",
+    "review_date": "2025-07-27T16:20:00",
+    "rating": 2,
+    "review_text": "Posada Melgar no cumplió con lo que esperaba. El personal fue poco atento. El aire acondicionado no funcionaba."
+  },
+  {
+    "review_id": "RV0252",
+    "booking_id": "B0542",
+    "user_email": "minerva.posada43@yahoo.com",
+    "hotel_id": "H035",
+    "hotel_name": "Hotel Marín",
+    "review_date": "2025-07-27T10:40:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Marín. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0253",
+    "booking_id": "B0548",
+    "user_email": "sandra.tejada88@yahoo.com",
+    "hotel_id": "H019",
+    "hotel_name": "Posada Melgar",
+    "review_date": "2026-01-12T22:05:00",
+    "rating": 4,
+    "review_text": "Posada Melgar cumplió con lo esperado. El check-in fue rápido. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0254",
+    "booking_id": "B0549",
+    "user_email": "sandra.tejada88@yahoo.com",
+    "hotel_id": "H008",
+    "hotel_name": "Hotel Boutique Murillo",
+    "review_date": "2026-01-28T22:25:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Boutique Murillo. Las instalaciones están muy bien cuidadas. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0255",
+    "booking_id": "B0562",
+    "user_email": "fabiola.jasso69@hotmail.com",
+    "hotel_id": "H011",
+    "hotel_name": "Gran Hotel Cancún",
+    "review_date": "2026-05-14T22:40:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Gran Hotel Cancún. El personal fue muy amable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0256",
+    "booking_id": "B0564",
+    "user_email": "fabiola.jasso69@hotmail.com",
+    "hotel_id": "H022",
+    "hotel_name": "Posada Moya",
+    "review_date": "2026-05-24T13:05:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Posada Moya. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0257",
+    "booking_id": "B0565",
+    "user_email": "fabiola.jasso69@hotmail.com",
+    "hotel_id": "H002",
+    "hotel_name": "Hotel Blanco Inn",
+    "review_date": "2026-05-26T07:30:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Blanco Inn. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0258",
+    "booking_id": "B0567",
+    "user_email": "fabiola.jasso69@hotmail.com",
+    "hotel_id": "H013",
+    "hotel_name": "Resort Patiño",
+    "review_date": "2025-06-26T09:55:00",
+    "rating": 4,
+    "review_text": "Resort Patiño cumplió con lo esperado. El desayuno estuvo delicioso. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0259",
+    "booking_id": "B0568",
+    "user_email": "fabiola.jasso69@hotmail.com",
+    "hotel_id": "H032",
+    "hotel_name": "Hotel Boutique Rojo",
+    "review_date": "2025-07-03T10:25:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Boutique Rojo. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0260",
+    "booking_id": "B0569",
+    "user_email": "lilia.mejia23@gmail.com",
+    "hotel_id": "H075",
+    "hotel_name": "Hotel de la Garza",
+    "review_date": "2025-10-20T14:20:00",
+    "rating": 4,
+    "review_text": "Hotel de la Garza cumplió con lo esperado. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0261",
+    "booking_id": "B0571",
+    "user_email": "lilia.mejia23@gmail.com",
+    "hotel_id": "H093",
+    "hotel_name": "de la Garza Suites",
+    "review_date": "2025-10-22T16:55:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en de la Garza Suites. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0262",
+    "booking_id": "B0573",
+    "user_email": "rufino.torrez12@gmail.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-06-14T07:20:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Posada Concepción. La habitación estaba impecable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0263",
+    "booking_id": "B0574",
+    "user_email": "rufino.torrez12@gmail.com",
+    "hotel_id": "H016",
+    "hotel_name": "Barrios Suites",
+    "review_date": "2026-06-21T21:40:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Barrios Suites. El ruido de la calle se escuchaba de noche. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0264",
+    "booking_id": "B0580",
+    "user_email": "nicolas.barela77@yahoo.com",
+    "hotel_id": "H063",
+    "hotel_name": "Sotelo Suites",
+    "review_date": "2026-08-22T16:30:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Sotelo Suites. El wifi fallaba a ratos. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0265",
+    "booking_id": "B0581",
+    "user_email": "nicolas.barela77@yahoo.com",
+    "hotel_id": "H111",
+    "hotel_name": "Posada Lovato",
+    "review_date": "2026-03-26T10:25:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Posada Lovato. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0266",
+    "booking_id": "B0582",
+    "user_email": "nicolas.barela77@yahoo.com",
+    "hotel_id": "H106",
+    "hotel_name": "Hotel Boutique Alarcón",
+    "review_date": "2026-03-26T07:50:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Boutique Alarcón. Las instalaciones están muy bien cuidadas. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0267",
+    "booking_id": "B0583",
+    "user_email": "elisa.arias36@yahoo.com",
+    "hotel_id": "H090",
+    "hotel_name": "Espino Suites",
+    "review_date": "2026-08-27T16:00:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Espino Suites. El precio es un poco alto para lo que ofrece. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0268",
+    "booking_id": "B0584",
+    "user_email": "elisa.arias36@yahoo.com",
+    "hotel_id": "H079",
+    "hotel_name": "Romo Suites",
+    "review_date": "2026-08-29T12:20:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Romo Suites. Las instalaciones están muy bien cuidadas. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0269",
+    "booking_id": "B0587",
+    "user_email": "elisa.arias36@yahoo.com",
+    "hotel_id": "H004",
+    "hotel_name": "Hotel Boutique Narváez",
+    "review_date": "2025-09-30T14:25:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Boutique Narváez. El desayuno estuvo delicioso. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0270",
+    "booking_id": "B0594",
+    "user_email": "leonardo.rivera26@hotmail.com",
+    "hotel_id": "H036",
+    "hotel_name": "Posada Aguirre",
+    "review_date": "2025-12-15T16:55:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Posada Aguirre. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0271",
+    "booking_id": "B0595",
+    "user_email": "leonardo.rivera26@hotmail.com",
+    "hotel_id": "H002",
+    "hotel_name": "Hotel Blanco Inn",
+    "review_date": "2025-12-16T11:45:00",
+    "rating": 3,
+    "review_text": "Hotel Blanco Inn está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0272",
+    "booking_id": "B0596",
+    "user_email": "leonardo.rivera26@hotmail.com",
+    "hotel_id": "H027",
+    "hotel_name": "Gran Hotel Oaxaca",
+    "review_date": "2025-12-15T09:35:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Gran Hotel Oaxaca. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0273",
+    "booking_id": "B0597",
+    "user_email": "david.meraz79@hotmail.com",
+    "hotel_id": "H009",
+    "hotel_name": "Gran Hotel Ciudad de México",
+    "review_date": "2025-11-24T15:45:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Gran Hotel Ciudad de México. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0274",
+    "booking_id": "B0599",
+    "user_email": "david.meraz79@hotmail.com",
+    "hotel_id": "H047",
+    "hotel_name": "Posada Bravo",
+    "review_date": "2025-11-30T11:55:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Posada Bravo. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0275",
+    "booking_id": "B0600",
+    "user_email": "david.meraz79@hotmail.com",
+    "hotel_id": "H007",
+    "hotel_name": "Hotel Roque",
+    "review_date": "2026-05-15T18:55:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Roque. El desayuno estuvo delicioso. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0276",
+    "booking_id": "B0602",
+    "user_email": "david.meraz79@hotmail.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-05-20T19:40:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Posada Concepción. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0277",
+    "booking_id": "B0603",
+    "user_email": "david.meraz79@hotmail.com",
+    "hotel_id": "H045",
+    "hotel_name": "Posada Alcala",
+    "review_date": "2026-05-17T14:10:00",
+    "rating": 4,
+    "review_text": "Posada Alcala cumplió con lo esperado. El desayuno estuvo delicioso. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0278",
+    "booking_id": "B0605",
+    "user_email": "david.meraz79@hotmail.com",
+    "hotel_id": "H031",
+    "hotel_name": "Gran Hotel Mérida",
+    "review_date": "2026-05-21T10:30:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Gran Hotel Mérida. El personal fue muy amable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0279",
+    "booking_id": "B0606",
+    "user_email": "david.meraz79@hotmail.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2025-08-29T13:40:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Posada Concepción. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0280",
+    "booking_id": "B0608",
+    "user_email": "rocio.perez84@gmail.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2026-03-27T19:20:00",
+    "rating": 3,
+    "review_text": "Trejo Suites está bien, aunque puede mejorar. El wifi fallaba a ratos. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0281",
+    "booking_id": "B0610",
+    "user_email": "rocio.perez84@gmail.com",
+    "hotel_id": "H033",
+    "hotel_name": "de León Suites",
+    "review_date": "2026-04-07T10:20:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a de León Suites. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0282",
+    "booking_id": "B0620",
+    "user_email": "gabino.velasquez98@hotmail.com",
+    "hotel_id": "H014",
+    "hotel_name": "Hotel Morales",
+    "review_date": "2025-11-07T11:25:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Morales. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0283",
+    "booking_id": "B0622",
+    "user_email": "gabino.velasquez98@hotmail.com",
+    "hotel_id": "H026",
+    "hotel_name": "Casillas Suites",
+    "review_date": "2025-11-09T13:10:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Casillas Suites. El ruido de la calle se escuchaba de noche. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0284",
+    "booking_id": "B0626",
+    "user_email": "gabino.velasquez98@hotmail.com",
+    "hotel_id": "H096",
+    "hotel_name": "Jaimes Suites",
+    "review_date": "2025-08-17T16:00:00",
+    "rating": 4,
+    "review_text": "Jaimes Suites cumplió con lo esperado. La ubicación es inmejorable. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0285",
+    "booking_id": "B0627",
+    "user_email": "gabino.velasquez98@hotmail.com",
+    "hotel_id": "H100",
+    "hotel_name": "Baeza Suites",
+    "review_date": "2025-08-16T19:00:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Baeza Suites. El wifi fallaba a ratos. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0286",
+    "booking_id": "B0628",
+    "user_email": "gabino.velasquez98@hotmail.com",
+    "hotel_id": "H081",
+    "hotel_name": "Resort Lara",
+    "review_date": "2025-08-11T18:45:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Resort Lara. El wifi fallaba a ratos. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0287",
+    "booking_id": "B0629",
+    "user_email": "amanda.lira60@yahoo.com",
+    "hotel_id": "H033",
+    "hotel_name": "de León Suites",
+    "review_date": "2026-04-21T16:20:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en de León Suites. El aire acondicionado no funcionaba."
+  },
+  {
+    "review_id": "RV0288",
+    "booking_id": "B0637",
+    "user_email": "aurora.canales79@yahoo.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-09-13T07:05:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Posada Concepción. El personal fue muy amable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0289",
+    "booking_id": "B0638",
+    "user_email": "aurora.canales79@yahoo.com",
+    "hotel_id": "H037",
+    "hotel_name": "Hotel Carrión Inn",
+    "review_date": "2026-09-04T17:55:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Carrión Inn. El check-in fue rápido. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0290",
+    "booking_id": "B0639",
+    "user_email": "aurora.canales79@yahoo.com",
+    "hotel_id": "H102",
+    "hotel_name": "Posada Arce",
+    "review_date": "2025-12-29T22:50:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Arce. La habitación era pequeña. El precio es un poco alto para lo que ofrece. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0291",
+    "booking_id": "B0640",
+    "user_email": "aurora.canales79@yahoo.com",
+    "hotel_id": "H079",
+    "hotel_name": "Romo Suites",
+    "review_date": "2025-12-31T17:30:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Romo Suites. La habitación estaba impecable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0292",
+    "booking_id": "B0643",
+    "user_email": "ines.montero19@hotmail.com",
+    "hotel_id": "H110",
+    "hotel_name": "Resort Candelaria",
+    "review_date": "2025-11-07T14:45:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Resort Candelaria. El precio es un poco alto para lo que ofrece. El ruido de la calle se escuchaba de noche. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0293",
+    "booking_id": "B0646",
+    "user_email": "wendolin.gutierrez79@hotmail.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-03-22T10:15:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Mirador. La ubicación es inmejorable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0294",
+    "booking_id": "B0648",
+    "user_email": "salma.cervantes34@gmail.com",
+    "hotel_id": "H132",
+    "hotel_name": "Hotel Boutique Sáenz",
+    "review_date": "2026-02-06T20:45:00",
+    "rating": 4,
+    "review_text": "Hotel Boutique Sáenz cumplió con lo esperado. La ubicación es inmejorable. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0295",
+    "booking_id": "B0649",
+    "user_email": "bruno.delatorre36@yahoo.com",
+    "hotel_id": "H110",
+    "hotel_name": "Resort Candelaria",
+    "review_date": "2025-08-13T13:30:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Resort Candelaria. El ruido de la calle se escuchaba de noche. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0296",
+    "booking_id": "B0652",
+    "user_email": "bruno.delatorre36@yahoo.com",
+    "hotel_id": "H111",
+    "hotel_name": "Posada Lovato",
+    "review_date": "2026-04-16T11:40:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Lovato. La habitación era pequeña. El wifi fallaba a ratos. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0297",
+    "booking_id": "B0653",
+    "user_email": "bruno.delatorre36@yahoo.com",
+    "hotel_id": "H107",
+    "hotel_name": "Hotel Valenzuela Inn",
+    "review_date": "2026-04-18T08:00:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Valenzuela Inn. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0298",
+    "booking_id": "B0654",
+    "user_email": "bruno.delatorre36@yahoo.com",
+    "hotel_id": "H113",
+    "hotel_name": "Hotel Boutique Monroy",
+    "review_date": "2026-04-16T19:50:00",
+    "rating": 3,
+    "review_text": "Hotel Boutique Monroy está bien, aunque puede mejorar. El wifi fallaba a ratos. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0299",
+    "booking_id": "B0659",
+    "user_email": "santiago.vazquez64@hotmail.com",
+    "hotel_id": "H048",
+    "hotel_name": "Hotel Rodríguez",
+    "review_date": "2026-08-03T20:30:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Rodríguez. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0300",
+    "booking_id": "B0664",
+    "user_email": "cristobal.urbina6@hotmail.com",
+    "hotel_id": "H069",
+    "hotel_name": "Hotel Negrete",
+    "review_date": "2026-05-08T09:55:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Negrete. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0301",
+    "booking_id": "B0666",
+    "user_email": "cristobal.urbina6@hotmail.com",
+    "hotel_id": "H058",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2026-05-16T09:00:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Plaza Central. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0302",
+    "booking_id": "B0667",
+    "user_email": "cristobal.urbina6@hotmail.com",
+    "hotel_id": "H031",
+    "hotel_name": "Gran Hotel Mérida",
+    "review_date": "2026-02-27T07:55:00",
+    "rating": 3,
+    "review_text": "Gran Hotel Mérida está bien, aunque puede mejorar. El wifi fallaba a ratos. El precio es un poco alto para lo que ofrece. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0303",
+    "booking_id": "B0669",
+    "user_email": "cristobal.urbina6@hotmail.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2026-03-01T21:05:00",
+    "rating": 3,
+    "review_text": "Trejo Suites está bien, aunque puede mejorar. El wifi fallaba a ratos. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0304",
+    "booking_id": "B0675",
+    "user_email": "natalia.zayas16@yahoo.com",
+    "hotel_id": "H067",
+    "hotel_name": "Carrera Suites",
+    "review_date": "2026-04-15T22:35:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Carrera Suites. El check-in fue rápido. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0305",
+    "booking_id": "B0676",
+    "user_email": "natalia.zayas16@yahoo.com",
+    "hotel_id": "H054",
+    "hotel_name": "Hotel Zepeda",
+    "review_date": "2026-04-17T18:20:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Zepeda. El personal fue muy amable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0306",
+    "booking_id": "B0677",
+    "user_email": "natalia.zayas16@yahoo.com",
+    "hotel_id": "H066",
+    "hotel_name": "Hotel Boutique Medina",
+    "review_date": "2026-04-28T10:00:00",
+    "rating": 2,
+    "review_text": "Hotel Boutique Medina no cumplió con lo que esperaba. El aire acondicionado no funcionaba. El personal fue poco atento."
+  },
+  {
+    "review_id": "RV0307",
+    "booking_id": "B0678",
+    "user_email": "pablo.benitez87@yahoo.com",
+    "hotel_id": "H011",
+    "hotel_name": "Gran Hotel Cancún",
+    "review_date": "2026-07-08T16:55:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Gran Hotel Cancún. El ruido de la calle se escuchaba de noche. La habitación era pequeña. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0308",
+    "booking_id": "B0683",
+    "user_email": "pablo.benitez87@yahoo.com",
+    "hotel_id": "H016",
+    "hotel_name": "Barrios Suites",
+    "review_date": "2025-10-28T17:00:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en Barrios Suites. El personal fue poco atento. Tardaron mucho en atendernos."
+  },
+  {
+    "review_id": "RV0309",
+    "booking_id": "B0684",
+    "user_email": "pablo.benitez87@yahoo.com",
+    "hotel_id": "H032",
+    "hotel_name": "Hotel Boutique Rojo",
+    "review_date": "2025-11-08T21:40:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Boutique Rojo. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0310",
+    "booking_id": "B0687",
+    "user_email": "josecarlos.garcia42@yahoo.com",
+    "hotel_id": "H055",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-12-19T22:30:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Gran Hotel Continental. El wifi fallaba a ratos. La habitación era pequeña. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0311",
+    "booking_id": "B0688",
+    "user_email": "josecarlos.garcia42@yahoo.com",
+    "hotel_id": "H068",
+    "hotel_name": "Hotel Boutique Guajardo",
+    "review_date": "2025-12-17T08:00:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Boutique Guajardo. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0312",
+    "booking_id": "B0689",
+    "user_email": "josecarlos.garcia42@yahoo.com",
+    "hotel_id": "H050",
+    "hotel_name": "Hotel Ayala",
+    "review_date": "2025-12-24T14:55:00",
+    "rating": 2,
+    "review_text": "Hotel Ayala no cumplió con lo que esperaba. Tardaron mucho en atendernos."
+  },
+  {
+    "review_id": "RV0313",
+    "booking_id": "B0690",
+    "user_email": "josecarlos.garcia42@yahoo.com",
+    "hotel_id": "H052",
+    "hotel_name": "Hotel Boutique Caraballo",
+    "review_date": "2026-07-08T10:00:00",
+    "rating": 3,
+    "review_text": "Hotel Boutique Caraballo está bien, aunque puede mejorar. El wifi fallaba a ratos. El ruido de la calle se escuchaba de noche. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0314",
+    "booking_id": "B0692",
+    "user_email": "josecarlos.garcia42@yahoo.com",
+    "hotel_id": "H069",
+    "hotel_name": "Hotel Negrete",
+    "review_date": "2026-07-18T08:35:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Negrete. La habitación estaba impecable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0315",
+    "booking_id": "B0693",
+    "user_email": "josecarlos.garcia42@yahoo.com",
+    "hotel_id": "H025",
+    "hotel_name": "Resort Casares",
+    "review_date": "2026-07-18T20:50:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Resort Casares. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0316",
+    "booking_id": "B0695",
+    "user_email": "josecarlos.garcia42@yahoo.com",
+    "hotel_id": "H049",
+    "hotel_name": "Hotel Rosales",
+    "review_date": "2026-07-24T20:40:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Rosales. El check-in fue rápido. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0317",
+    "booking_id": "B0696",
+    "user_email": "josecarlos.garcia42@yahoo.com",
+    "hotel_id": "H003",
+    "hotel_name": "Posada Munguía",
+    "review_date": "2026-07-16T19:10:00",
+    "rating": 4,
+    "review_text": "Posada Munguía cumplió con lo esperado. El desayuno estuvo delicioso. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0318",
+    "booking_id": "B0697",
+    "user_email": "rosalia.godinez54@gmail.com",
+    "hotel_id": "H011",
+    "hotel_name": "Gran Hotel Cancún",
+    "review_date": "2026-07-16T18:25:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Gran Hotel Cancún. La habitación era pequeña. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0319",
+    "booking_id": "B0698",
+    "user_email": "rosalia.godinez54@gmail.com",
+    "hotel_id": "H005",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-07-24T14:35:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Mirador. La habitación era pequeña. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0320",
+    "booking_id": "B0700",
+    "user_email": "rosalia.godinez54@gmail.com",
+    "hotel_id": "H024",
+    "hotel_name": "Gran Hotel Los Cabos",
+    "review_date": "2026-07-27T11:55:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Gran Hotel Los Cabos. El wifi fallaba a ratos. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0321",
+    "booking_id": "B0703",
+    "user_email": "sofia.olivas58@hotmail.com",
+    "hotel_id": "H012",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-08-13T08:05:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Gran Hotel Continental. El personal fue muy amable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0322",
+    "booking_id": "B0704",
+    "user_email": "sofia.olivas58@hotmail.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-06-15T10:20:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Posada Concepción. El desayuno estuvo delicioso. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0323",
+    "booking_id": "B0705",
+    "user_email": "sofia.olivas58@hotmail.com",
+    "hotel_id": "H012",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-09-09T11:05:00",
+    "rating": 3,
+    "review_text": "Gran Hotel Continental está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0324",
+    "booking_id": "B0706",
+    "user_email": "sofia.olivas58@hotmail.com",
+    "hotel_id": "H034",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-09-14T14:55:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Gran Hotel Continental. El check-in fue rápido. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0325",
+    "booking_id": "B0709",
+    "user_email": "martha.rael12@hotmail.com",
+    "hotel_id": "H043",
+    "hotel_name": "Hotel Pacheco",
+    "review_date": "2025-10-07T19:00:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Pacheco. El desayuno estuvo delicioso. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0326",
+    "booking_id": "B0712",
+    "user_email": "martha.rael12@hotmail.com",
+    "hotel_id": "H046",
+    "hotel_name": "Gran Hotel Huatulco",
+    "review_date": "2025-10-21T07:35:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Gran Hotel Huatulco. El check-in fue rápido. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0327",
+    "booking_id": "B0714",
+    "user_email": "martha.rael12@hotmail.com",
+    "hotel_id": "H041",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2025-10-24T17:35:00",
+    "rating": 4,
+    "review_text": "Hotel Plaza Central cumplió con lo esperado. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0328",
+    "booking_id": "B0715",
+    "user_email": "martha.rael12@hotmail.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2025-10-15T22:15:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Trejo Suites. El check-in fue rápido. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0329",
+    "booking_id": "B0716",
+    "user_email": "martha.rael12@hotmail.com",
+    "hotel_id": "H007",
+    "hotel_name": "Hotel Roque",
+    "review_date": "2025-10-10T08:45:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Roque. El check-in fue rápido. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0330",
+    "booking_id": "B0717",
+    "user_email": "martha.rael12@hotmail.com",
+    "hotel_id": "H023",
+    "hotel_name": "Hotel Hidalgo",
+    "review_date": "2025-10-26T22:20:00",
+    "rating": 2,
+    "review_text": "Hotel Hidalgo no cumplió con lo que esperaba. Tardaron mucho en atendernos. El personal fue poco atento."
+  },
+  {
+    "review_id": "RV0331",
+    "booking_id": "B0718",
+    "user_email": "martha.rael12@hotmail.com",
+    "hotel_id": "H109",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-10-10T18:35:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Mirador. Las instalaciones están muy bien cuidadas. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0332",
+    "booking_id": "B0719",
+    "user_email": "martha.rael12@hotmail.com",
+    "hotel_id": "H107",
+    "hotel_name": "Hotel Valenzuela Inn",
+    "review_date": "2025-10-10T16:15:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Valenzuela Inn. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0333",
+    "booking_id": "B0720",
+    "user_email": "martha.rael12@hotmail.com",
+    "hotel_id": "H113",
+    "hotel_name": "Hotel Boutique Monroy",
+    "review_date": "2025-10-07T13:45:00",
+    "rating": 4,
+    "review_text": "Hotel Boutique Monroy cumplió con lo esperado. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0334",
+    "booking_id": "B0723",
+    "user_email": "adela.caldera22@yahoo.com",
+    "hotel_id": "H041",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2026-06-10T17:05:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Plaza Central. El personal fue muy amable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0335",
+    "booking_id": "B0731",
+    "user_email": "horacio.jimenez50@yahoo.com",
+    "hotel_id": "H016",
+    "hotel_name": "Barrios Suites",
+    "review_date": "2026-01-21T15:40:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en Barrios Suites. Tardaron mucho en atendernos."
+  },
+  {
+    "review_id": "RV0336",
+    "booking_id": "B0732",
+    "user_email": "uriel.jaimes34@hotmail.com",
+    "hotel_id": "H015",
+    "hotel_name": "Gran Hotel Monterrey",
+    "review_date": "2025-08-06T20:25:00",
+    "rating": 2,
+    "review_text": "Gran Hotel Monterrey no cumplió con lo que esperaba. El aire acondicionado no funcionaba. Tardaron mucho en atendernos."
+  },
+  {
+    "review_id": "RV0337",
+    "booking_id": "B0737",
+    "user_email": "nancy.jaramillo35@hotmail.com",
+    "hotel_id": "H050",
+    "hotel_name": "Hotel Ayala",
+    "review_date": "2026-08-10T18:30:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Ayala. El check-in fue rápido. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0338",
+    "booking_id": "B0740",
+    "user_email": "nancy.jaramillo35@hotmail.com",
+    "hotel_id": "H058",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2026-08-09T09:35:00",
+    "rating": 3,
+    "review_text": "Hotel Plaza Central está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0339",
+    "booking_id": "B0741",
+    "user_email": "nancy.jaramillo35@hotmail.com",
+    "hotel_id": "H050",
+    "hotel_name": "Hotel Ayala",
+    "review_date": "2026-11-16T07:45:00",
+    "rating": 2,
+    "review_text": "Hotel Ayala no cumplió con lo que esperaba. La habitación estaba sucia."
+  },
+  {
+    "review_id": "RV0340",
+    "booking_id": "B0743",
+    "user_email": "nancy.jaramillo35@hotmail.com",
+    "hotel_id": "H066",
+    "hotel_name": "Hotel Boutique Medina",
+    "review_date": "2026-11-18T19:45:00",
+    "rating": 3,
+    "review_text": "Hotel Boutique Medina está bien, aunque puede mejorar. El wifi fallaba a ratos. El ruido de la calle se escuchaba de noche. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0341",
+    "booking_id": "B0744",
+    "user_email": "nancy.jaramillo35@hotmail.com",
+    "hotel_id": "H061",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-11-16T21:05:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Gran Hotel Continental. Las instalaciones están muy bien cuidadas. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0342",
+    "booking_id": "B0746",
+    "user_email": "nancy.jaramillo35@hotmail.com",
+    "hotel_id": "H106",
+    "hotel_name": "Hotel Boutique Alarcón",
+    "review_date": "2025-07-27T21:45:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Boutique Alarcón. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0343",
+    "booking_id": "B0747",
+    "user_email": "nancy.jaramillo35@hotmail.com",
+    "hotel_id": "H109",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-08-06T22:50:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Mirador. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0344",
+    "booking_id": "B0749",
+    "user_email": "nancy.jaramillo35@hotmail.com",
+    "hotel_id": "H113",
+    "hotel_name": "Hotel Boutique Monroy",
+    "review_date": "2026-08-30T18:05:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Monroy. La ubicación es inmejorable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0345",
+    "booking_id": "B0751",
+    "user_email": "nancy.jaramillo35@hotmail.com",
+    "hotel_id": "H121",
+    "hotel_name": "Posada Matías",
+    "review_date": "2026-09-02T18:35:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Matías. La habitación era pequeña. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0346",
+    "booking_id": "B0753",
+    "user_email": "jaqueline.armenta95@hotmail.com",
+    "hotel_id": "H055",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-04-26T08:20:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Gran Hotel Continental. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0347",
+    "booking_id": "B0755",
+    "user_email": "camila.negron98@yahoo.com",
+    "hotel_id": "H115",
+    "hotel_name": "Hotel Garza",
+    "review_date": "2025-06-23T19:40:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Garza. Las instalaciones están muy bien cuidadas. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0348",
+    "booking_id": "B0756",
+    "user_email": "camila.negron98@yahoo.com",
+    "hotel_id": "H125",
+    "hotel_name": "Niño Suites",
+    "review_date": "2025-06-25T09:40:00",
+    "rating": 4,
+    "review_text": "Niño Suites cumplió con lo esperado. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0349",
+    "booking_id": "B0759",
+    "user_email": "liliana.moreno39@yahoo.com",
+    "hotel_id": "H048",
+    "hotel_name": "Hotel Rodríguez",
+    "review_date": "2026-10-27T21:40:00",
+    "rating": 4,
+    "review_text": "Hotel Rodríguez cumplió con lo esperado. La ubicación es inmejorable. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0350",
+    "booking_id": "B0760",
+    "user_email": "hernan.menchaca35@gmail.com",
+    "hotel_id": "H018",
+    "hotel_name": "Hotel Olivera",
+    "review_date": "2026-03-04T13:20:00",
+    "rating": 1,
+    "review_text": "No recomiendo Hotel Olivera. Tardaron mucho en atendernos."
+  },
+  {
+    "review_id": "RV0351",
+    "booking_id": "B0770",
+    "user_email": "elvia.benitez91@hotmail.com",
+    "hotel_id": "H028",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-12-03T09:40:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Gran Hotel Continental. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0352",
+    "booking_id": "B0772",
+    "user_email": "elvia.benitez91@hotmail.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-11-25T09:50:00",
+    "rating": 2,
+    "review_text": "Hotel Mirador no cumplió con lo que esperaba. Tardaron mucho en atendernos."
+  },
+  {
+    "review_id": "RV0353",
+    "booking_id": "B0773",
+    "user_email": "elvia.benitez91@hotmail.com",
+    "hotel_id": "H084",
+    "hotel_name": "Posada Estévez",
+    "review_date": "2026-07-26T13:15:00",
+    "rating": 2,
+    "review_text": "Posada Estévez no cumplió con lo que esperaba. La habitación estaba sucia."
+  },
+  {
+    "review_id": "RV0354",
+    "booking_id": "B0774",
+    "user_email": "elvia.benitez91@hotmail.com",
+    "hotel_id": "H080",
+    "hotel_name": "Resort Corona",
+    "review_date": "2026-08-01T15:50:00",
+    "rating": 4,
+    "review_text": "Resort Corona cumplió con lo esperado. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0355",
+    "booking_id": "B0776",
+    "user_email": "elvia.benitez91@hotmail.com",
+    "hotel_id": "H029",
+    "hotel_name": "Hotel Cordero Inn",
+    "review_date": "2025-12-14T19:25:00",
+    "rating": 4,
+    "review_text": "Hotel Cordero Inn cumplió con lo esperado. El check-in fue rápido. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0356",
+    "booking_id": "B0777",
+    "user_email": "elvia.benitez91@hotmail.com",
+    "hotel_id": "H015",
+    "hotel_name": "Gran Hotel Monterrey",
+    "review_date": "2025-12-06T07:50:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Gran Hotel Monterrey. El precio es un poco alto para lo que ofrece. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0357",
+    "booking_id": "B0778",
+    "user_email": "elvia.benitez91@hotmail.com",
+    "hotel_id": "H054",
+    "hotel_name": "Hotel Zepeda",
+    "review_date": "2026-08-20T12:20:00",
+    "rating": 4,
+    "review_text": "Hotel Zepeda cumplió con lo esperado. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0358",
+    "booking_id": "B0779",
+    "user_email": "elvia.benitez91@hotmail.com",
+    "hotel_id": "H069",
+    "hotel_name": "Hotel Negrete",
+    "review_date": "2026-08-15T20:20:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Hotel Negrete. El ruido de la calle se escuchaba de noche. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0359",
+    "booking_id": "B0781",
+    "user_email": "dolores.gallegos95@yahoo.com",
+    "hotel_id": "H014",
+    "hotel_name": "Hotel Morales",
+    "review_date": "2026-03-05T19:50:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Hotel Morales. El ruido de la calle se escuchaba de noche. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0360",
+    "booking_id": "B0782",
+    "user_email": "dolores.gallegos95@yahoo.com",
+    "hotel_id": "H019",
+    "hotel_name": "Posada Melgar",
+    "review_date": "2026-03-13T08:45:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Melgar. El wifi fallaba a ratos. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0361",
+    "booking_id": "B0783",
+    "user_email": "dolores.gallegos95@yahoo.com",
+    "hotel_id": "H032",
+    "hotel_name": "Hotel Boutique Rojo",
+    "review_date": "2026-03-25T07:55:00",
+    "rating": 4,
+    "review_text": "Hotel Boutique Rojo cumplió con lo esperado. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0362",
+    "booking_id": "B0788",
+    "user_email": "andres.montanez65@yahoo.com",
+    "hotel_id": "H052",
+    "hotel_name": "Hotel Boutique Caraballo",
+    "review_date": "2026-05-13T10:40:00",
+    "rating": 4,
+    "review_text": "Hotel Boutique Caraballo cumplió con lo esperado. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0363",
+    "booking_id": "B0789",
+    "user_email": "andres.montanez65@yahoo.com",
+    "hotel_id": "H067",
+    "hotel_name": "Carrera Suites",
+    "review_date": "2026-05-18T18:05:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Carrera Suites. El personal fue muy amable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0364",
+    "booking_id": "B0791",
+    "user_email": "andres.montanez65@yahoo.com",
+    "hotel_id": "H052",
+    "hotel_name": "Hotel Boutique Caraballo",
+    "review_date": "2025-09-06T16:45:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Caraballo. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0365",
+    "booking_id": "B0793",
+    "user_email": "andres.montanez65@yahoo.com",
+    "hotel_id": "H070",
+    "hotel_name": "Gran Hotel San Francisco",
+    "review_date": "2025-09-09T15:00:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Gran Hotel San Francisco. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0366",
+    "booking_id": "B0795",
+    "user_email": "emiliano.galvez65@yahoo.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-11-09T11:00:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Mirador. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0367",
+    "booking_id": "B0799",
+    "user_email": "dalia.vigil98@hotmail.com",
+    "hotel_id": "H019",
+    "hotel_name": "Posada Melgar",
+    "review_date": "2026-10-06T07:35:00",
+    "rating": 1,
+    "review_text": "Muy mala experiencia en Posada Melgar. Tardaron mucho en atendernos. El aire acondicionado no funcionaba."
+  },
+  {
+    "review_id": "RV0368",
+    "booking_id": "B0800",
+    "user_email": "dalia.vigil98@hotmail.com",
+    "hotel_id": "H005",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-10-10T16:40:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Mirador. El desayuno estuvo delicioso. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0369",
+    "booking_id": "B0801",
+    "user_email": "dalia.vigil98@hotmail.com",
+    "hotel_id": "H038",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-10-15T17:10:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Gran Hotel Continental. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0370",
+    "booking_id": "B0807",
+    "user_email": "salvador.cotto97@yahoo.com",
+    "hotel_id": "H043",
+    "hotel_name": "Hotel Pacheco",
+    "review_date": "2026-08-21T12:05:00",
+    "rating": 3,
+    "review_text": "Hotel Pacheco está bien, aunque puede mejorar. El ruido de la calle se escuchaba de noche. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0371",
+    "booking_id": "B0809",
+    "user_email": "salvador.cotto97@yahoo.com",
+    "hotel_id": "H016",
+    "hotel_name": "Barrios Suites",
+    "review_date": "2026-09-21T15:05:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Barrios Suites. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0372",
+    "booking_id": "B0819",
+    "user_email": "rocio.toledo33@hotmail.com",
+    "hotel_id": "H011",
+    "hotel_name": "Gran Hotel Cancún",
+    "review_date": "2025-12-28T13:30:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Gran Hotel Cancún. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0373",
+    "booking_id": "B0821",
+    "user_email": "rocio.toledo33@hotmail.com",
+    "hotel_id": "H013",
+    "hotel_name": "Resort Patiño",
+    "review_date": "2026-01-20T10:05:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Resort Patiño. El precio es un poco alto para lo que ofrece. El ruido de la calle se escuchaba de noche. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0374",
+    "booking_id": "B0824",
+    "user_email": "rocio.toledo33@hotmail.com",
+    "hotel_id": "H029",
+    "hotel_name": "Hotel Cordero Inn",
+    "review_date": "2026-01-20T08:50:00",
+    "rating": 3,
+    "review_text": "Hotel Cordero Inn está bien, aunque puede mejorar. La habitación era pequeña. El ruido de la calle se escuchaba de noche. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0375",
+    "booking_id": "B0826",
+    "user_email": "gerardo.maldonado13@hotmail.com",
+    "hotel_id": "H048",
+    "hotel_name": "Hotel Rodríguez",
+    "review_date": "2025-09-13T17:35:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Rodríguez. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0376",
+    "booking_id": "B0828",
+    "user_email": "gerardo.maldonado13@hotmail.com",
+    "hotel_id": "H124",
+    "hotel_name": "Hotel Boutique Ávalos",
+    "review_date": "2025-12-08T16:30:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Boutique Ávalos. La habitación era pequeña. El ruido de la calle se escuchaba de noche. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0377",
+    "booking_id": "B0829",
+    "user_email": "gerardo.maldonado13@hotmail.com",
+    "hotel_id": "H113",
+    "hotel_name": "Hotel Boutique Monroy",
+    "review_date": "2025-11-26T08:05:00",
+    "rating": 4,
+    "review_text": "Hotel Boutique Monroy cumplió con lo esperado. El personal fue muy amable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0378",
+    "booking_id": "B0830",
+    "user_email": "gerardo.maldonado13@hotmail.com",
+    "hotel_id": "H109",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-04-15T16:55:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Mirador. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0379",
+    "booking_id": "B0834",
+    "user_email": "luismiguel.gurule23@gmail.com",
+    "hotel_id": "H042",
+    "hotel_name": "Posada Irizarry",
+    "review_date": "2026-06-02T14:35:00",
+    "rating": 4,
+    "review_text": "Posada Irizarry cumplió con lo esperado. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0380",
+    "booking_id": "B0835",
+    "user_email": "luismiguel.gurule23@gmail.com",
+    "hotel_id": "H110",
+    "hotel_name": "Resort Candelaria",
+    "review_date": "2025-10-26T22:40:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Resort Candelaria. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0381",
+    "booking_id": "B0839",
+    "user_email": "martin.amaya35@yahoo.com",
+    "hotel_id": "H032",
+    "hotel_name": "Hotel Boutique Rojo",
+    "review_date": "2026-03-04T11:25:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Boutique Rojo. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0382",
+    "booking_id": "B0840",
+    "user_email": "martin.amaya35@yahoo.com",
+    "hotel_id": "H038",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-03-15T17:40:00",
+    "rating": 3,
+    "review_text": "Gran Hotel Continental está bien, aunque puede mejorar. El wifi fallaba a ratos. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0383",
+    "booking_id": "B0842",
+    "user_email": "martin.amaya35@yahoo.com",
+    "hotel_id": "H111",
+    "hotel_name": "Posada Lovato",
+    "review_date": "2025-09-05T14:25:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Posada Lovato. El check-in fue rápido. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0384",
+    "booking_id": "B0845",
+    "user_email": "roberto.rincon36@yahoo.com",
+    "hotel_id": "H034",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-03-12T20:55:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Gran Hotel Continental. La ubicación es inmejorable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0385",
+    "booking_id": "B0864",
+    "user_email": "sofia.paez22@hotmail.com",
+    "hotel_id": "H013",
+    "hotel_name": "Resort Patiño",
+    "review_date": "2025-10-12T07:25:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Resort Patiño. El ruido de la calle se escuchaba de noche. El precio es un poco alto para lo que ofrece. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0386",
+    "booking_id": "B0865",
+    "user_email": "sofia.paez22@hotmail.com",
+    "hotel_id": "H031",
+    "hotel_name": "Gran Hotel Mérida",
+    "review_date": "2025-10-18T16:35:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Gran Hotel Mérida. El ruido de la calle se escuchaba de noche. La habitación era pequeña. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0387",
+    "booking_id": "B0873",
+    "user_email": "mayte.beltran14@hotmail.com",
+    "hotel_id": "H003",
+    "hotel_name": "Posada Munguía",
+    "review_date": "2026-01-01T11:50:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Posada Munguía. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0388",
+    "booking_id": "B0874",
+    "user_email": "mayte.beltran14@hotmail.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2026-01-04T08:45:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en Trejo Suites. La habitación estaba sucia. El personal fue poco atento."
+  },
+  {
+    "review_id": "RV0389",
+    "booking_id": "B0879",
+    "user_email": "agustin.manzanares93@hotmail.com",
+    "hotel_id": "H032",
+    "hotel_name": "Hotel Boutique Rojo",
+    "review_date": "2026-10-05T11:15:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Boutique Rojo. La ubicación es inmejorable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0390",
+    "booking_id": "B0881",
+    "user_email": "agustin.manzanares93@hotmail.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-10-17T21:05:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Posada Concepción. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0391",
+    "booking_id": "B0884",
+    "user_email": "ricardo.benavidez58@hotmail.com",
+    "hotel_id": "H113",
+    "hotel_name": "Hotel Boutique Monroy",
+    "review_date": "2025-08-09T19:15:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Monroy. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0392",
+    "booking_id": "B0887",
+    "user_email": "ricardo.benavidez58@hotmail.com",
+    "hotel_id": "H029",
+    "hotel_name": "Hotel Cordero Inn",
+    "review_date": "2026-04-29T20:35:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Cordero Inn. El check-in fue rápido. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0393",
+    "booking_id": "B0888",
+    "user_email": "ricardo.benavidez58@hotmail.com",
+    "hotel_id": "H049",
+    "hotel_name": "Hotel Rosales",
+    "review_date": "2026-04-25T14:15:00",
+    "rating": 4,
+    "review_text": "Hotel Rosales cumplió con lo esperado. La ubicación es inmejorable. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0394",
+    "booking_id": "B0889",
+    "user_email": "ricardo.benavidez58@hotmail.com",
+    "hotel_id": "H066",
+    "hotel_name": "Hotel Boutique Medina",
+    "review_date": "2026-10-31T16:50:00",
+    "rating": 2,
+    "review_text": "Hotel Boutique Medina no cumplió con lo que esperaba. Tardaron mucho en atendernos. El aire acondicionado no funcionaba."
+  },
+  {
+    "review_id": "RV0395",
+    "booking_id": "B0891",
+    "user_email": "ricardo.benavidez58@hotmail.com",
+    "hotel_id": "H068",
+    "hotel_name": "Hotel Boutique Guajardo",
+    "review_date": "2026-11-07T21:20:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Boutique Guajardo. La ubicación es inmejorable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0396",
+    "booking_id": "B0892",
+    "user_email": "eloisa.barreto51@gmail.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-08-04T16:20:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Posada Concepción. El personal fue muy amable. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0397",
+    "booking_id": "B0893",
+    "user_email": "eloisa.barreto51@gmail.com",
+    "hotel_id": "H036",
+    "hotel_name": "Posada Aguirre",
+    "review_date": "2026-08-14T15:35:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Posada Aguirre. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0398",
+    "booking_id": "B0894",
+    "user_email": "eloisa.barreto51@gmail.com",
+    "hotel_id": "H008",
+    "hotel_name": "Hotel Boutique Murillo",
+    "review_date": "2026-11-04T10:40:00",
+    "rating": 4,
+    "review_text": "Hotel Boutique Murillo cumplió con lo esperado. El personal fue muy amable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0399",
+    "booking_id": "B0895",
+    "user_email": "eloisa.barreto51@gmail.com",
+    "hotel_id": "H006",
+    "hotel_name": "Hotel Collado",
+    "review_date": "2026-11-02T18:35:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Collado. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0400",
+    "booking_id": "B0900",
+    "user_email": "tania.hernadez38@gmail.com",
+    "hotel_id": "H070",
+    "hotel_name": "Gran Hotel San Francisco",
+    "review_date": "2026-04-30T07:35:00",
+    "rating": 4,
+    "review_text": "Gran Hotel San Francisco cumplió con lo esperado. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0401",
+    "booking_id": "B0901",
+    "user_email": "tania.hernadez38@gmail.com",
+    "hotel_id": "H054",
+    "hotel_name": "Hotel Zepeda",
+    "review_date": "2026-05-04T11:50:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Zepeda. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0402",
+    "booking_id": "B0907",
+    "user_email": "mauro.cantu73@yahoo.com",
+    "hotel_id": "H066",
+    "hotel_name": "Hotel Boutique Medina",
+    "review_date": "2025-07-24T15:15:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Hotel Boutique Medina. El precio es un poco alto para lo que ofrece. El ruido de la calle se escuchaba de noche. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0403",
+    "booking_id": "B0908",
+    "user_email": "mauro.cantu73@yahoo.com",
+    "hotel_id": "H050",
+    "hotel_name": "Hotel Ayala",
+    "review_date": "2025-07-27T09:20:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Ayala. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0404",
+    "booking_id": "B0909",
+    "user_email": "mauro.cantu73@yahoo.com",
+    "hotel_id": "H051",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-08-03T16:40:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Mirador. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0405",
+    "booking_id": "B0911",
+    "user_email": "mauro.cantu73@yahoo.com",
+    "hotel_id": "H064",
+    "hotel_name": "Hotel Boutique Cardona",
+    "review_date": "2026-11-26T13:55:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Boutique Cardona. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0406",
+    "booking_id": "B0913",
+    "user_email": "josemaria.vergara17@hotmail.com",
+    "hotel_id": "H013",
+    "hotel_name": "Resort Patiño",
+    "review_date": "2026-05-26T14:00:00",
+    "rating": 4,
+    "review_text": "Resort Patiño cumplió con lo esperado. Las instalaciones están muy bien cuidadas. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0407",
+    "booking_id": "B0914",
+    "user_email": "josemaria.vergara17@hotmail.com",
+    "hotel_id": "H026",
+    "hotel_name": "Casillas Suites",
+    "review_date": "2026-05-24T14:05:00",
+    "rating": 4,
+    "review_text": "Casillas Suites cumplió con lo esperado. El personal fue muy amable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0408",
+    "booking_id": "B0915",
+    "user_email": "josemaria.vergara17@hotmail.com",
+    "hotel_id": "H012",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-08-18T12:25:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Gran Hotel Continental. El ruido de la calle se escuchaba de noche. El precio es un poco alto para lo que ofrece. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0409",
+    "booking_id": "B0917",
+    "user_email": "arcelia.leal10@hotmail.com",
+    "hotel_id": "H052",
+    "hotel_name": "Hotel Boutique Caraballo",
+    "review_date": "2025-12-22T14:10:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Caraballo. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0410",
+    "booking_id": "B0918",
+    "user_email": "arcelia.leal10@hotmail.com",
+    "hotel_id": "H054",
+    "hotel_name": "Hotel Zepeda",
+    "review_date": "2025-12-30T16:40:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Zepeda. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0411",
+    "booking_id": "B0919",
+    "user_email": "arcelia.leal10@hotmail.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-07-22T13:45:00",
+    "rating": 4,
+    "review_text": "Posada Concepción cumplió con lo esperado. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0412",
+    "booking_id": "B0920",
+    "user_email": "arcelia.leal10@hotmail.com",
+    "hotel_id": "H016",
+    "hotel_name": "Barrios Suites",
+    "review_date": "2026-08-05T08:30:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en Barrios Suites. El personal fue poco atento. La habitación estaba sucia."
+  },
+  {
+    "review_id": "RV0413",
+    "booking_id": "B0923",
+    "user_email": "conchita.carranza25@hotmail.com",
+    "hotel_id": "H008",
+    "hotel_name": "Hotel Boutique Murillo",
+    "review_date": "2026-10-28T15:45:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Boutique Murillo. La habitación estaba impecable. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0414",
+    "booking_id": "B0924",
+    "user_email": "conchita.carranza25@hotmail.com",
+    "hotel_id": "H004",
+    "hotel_name": "Hotel Boutique Narváez",
+    "review_date": "2026-11-06T13:00:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Narváez. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0415",
+    "booking_id": "B0929",
+    "user_email": "clemente.ramon61@yahoo.com",
+    "hotel_id": "H058",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2026-06-04T13:35:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Plaza Central. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0416",
+    "booking_id": "B0932",
+    "user_email": "clemente.ramon61@yahoo.com",
+    "hotel_id": "H005",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-08-22T21:55:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Mirador. El precio es un poco alto para lo que ofrece. La habitación era pequeña. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0417",
+    "booking_id": "B0934",
+    "user_email": "clemente.ramon61@yahoo.com",
+    "hotel_id": "H018",
+    "hotel_name": "Hotel Olivera",
+    "review_date": "2025-08-26T21:35:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Olivera. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0418",
+    "booking_id": "B0938",
+    "user_email": "franciscojavier.saldivar42@gmail.com",
+    "hotel_id": "H046",
+    "hotel_name": "Gran Hotel Huatulco",
+    "review_date": "2026-04-17T21:00:00",
+    "rating": 4,
+    "review_text": "Gran Hotel Huatulco cumplió con lo esperado. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0419",
+    "booking_id": "B0941",
+    "user_email": "franciscojavier.saldivar42@gmail.com",
+    "hotel_id": "H111",
+    "hotel_name": "Posada Lovato",
+    "review_date": "2025-07-05T15:00:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Posada Lovato. El wifi fallaba a ratos. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0420",
+    "booking_id": "B0943",
+    "user_email": "rolando.oquendo83@yahoo.com",
+    "hotel_id": "H119",
+    "hotel_name": "Hotel Rentería Inn",
+    "review_date": "2025-10-28T22:35:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Hotel Rentería Inn. El precio es un poco alto para lo que ofrece. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0421",
+    "booking_id": "B0952",
+    "user_email": "ignacio.alcantar93@gmail.com",
+    "hotel_id": "H008",
+    "hotel_name": "Hotel Boutique Murillo",
+    "review_date": "2026-10-31T13:35:00",
+    "rating": 4,
+    "review_text": "Hotel Boutique Murillo cumplió con lo esperado. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0422",
+    "booking_id": "B0954",
+    "user_email": "ignacio.alcantar93@gmail.com",
+    "hotel_id": "H013",
+    "hotel_name": "Resort Patiño",
+    "review_date": "2026-10-26T14:35:00",
+    "rating": 4,
+    "review_text": "Resort Patiño cumplió con lo esperado. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0423",
+    "booking_id": "B0963",
+    "user_email": "amanda.cazares38@hotmail.com",
+    "hotel_id": "H068",
+    "hotel_name": "Hotel Boutique Guajardo",
+    "review_date": "2025-11-09T22:10:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Boutique Guajardo. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0424",
+    "booking_id": "B0964",
+    "user_email": "amanda.cazares38@hotmail.com",
+    "hotel_id": "H060",
+    "hotel_name": "Posada Moreno",
+    "review_date": "2025-11-25T20:10:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Posada Moreno. La habitación estaba impecable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0425",
+    "booking_id": "B0965",
+    "user_email": "altagracia.uribe34@gmail.com",
+    "hotel_id": "H032",
+    "hotel_name": "Hotel Boutique Rojo",
+    "review_date": "2026-05-29T16:40:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Boutique Rojo. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0426",
+    "booking_id": "B0967",
+    "user_email": "altagracia.uribe34@gmail.com",
+    "hotel_id": "H009",
+    "hotel_name": "Gran Hotel Ciudad de México",
+    "review_date": "2026-06-09T07:05:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Gran Hotel Ciudad de México. El precio es un poco alto para lo que ofrece. El ruido de la calle se escuchaba de noche. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0427",
+    "booking_id": "B0969",
+    "user_email": "altagracia.uribe34@gmail.com",
+    "hotel_id": "H117",
+    "hotel_name": "Gran Hotel Cusco",
+    "review_date": "2026-05-25T15:20:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Gran Hotel Cusco. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0428",
+    "booking_id": "B0970",
+    "user_email": "jacobo.nazario46@hotmail.com",
+    "hotel_id": "H127",
+    "hotel_name": "Posada Anaya",
+    "review_date": "2026-02-01T14:40:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Posada Anaya. El personal fue muy amable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0429",
+    "booking_id": "B0978",
+    "user_email": "gabriela.quiroz4@hotmail.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2026-01-04T08:45:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Trejo Suites. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0430",
+    "booking_id": "B0979",
+    "user_email": "gabriela.quiroz4@hotmail.com",
+    "hotel_id": "H028",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-12-27T13:10:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Gran Hotel Continental. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0431",
+    "booking_id": "B0980",
+    "user_email": "gabriela.quiroz4@hotmail.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2025-12-27T08:15:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Posada Concepción. El precio es un poco alto para lo que ofrece. La habitación era pequeña. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0432",
+    "booking_id": "B0981",
+    "user_email": "cristian.ruelas1@yahoo.com",
+    "hotel_id": "H083",
+    "hotel_name": "Posada Cazares",
+    "review_date": "2026-01-24T14:30:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Posada Cazares. La habitación estaba impecable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0433",
+    "booking_id": "B0982",
+    "user_email": "cristian.ruelas1@yahoo.com",
+    "hotel_id": "H103",
+    "hotel_name": "Posada Marrero",
+    "review_date": "2026-01-27T12:55:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Posada Marrero. La habitación estaba impecable. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0434",
+    "booking_id": "B0984",
+    "user_email": "cristian.ruelas1@yahoo.com",
+    "hotel_id": "H011",
+    "hotel_name": "Gran Hotel Cancún",
+    "review_date": "2025-12-09T15:15:00",
+    "rating": 3,
+    "review_text": "Gran Hotel Cancún está bien, aunque puede mejorar. El ruido de la calle se escuchaba de noche. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0435",
+    "booking_id": "B0985",
+    "user_email": "cristian.ruelas1@yahoo.com",
+    "hotel_id": "H034",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-12-05T15:30:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Gran Hotel Continental. La habitación estaba impecable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0436",
+    "booking_id": "B0986",
+    "user_email": "cristian.ruelas1@yahoo.com",
+    "hotel_id": "H009",
+    "hotel_name": "Gran Hotel Ciudad de México",
+    "review_date": "2025-12-06T12:00:00",
+    "rating": 4,
+    "review_text": "Gran Hotel Ciudad de México cumplió con lo esperado. La habitación estaba impecable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0437",
+    "booking_id": "B0987",
+    "user_email": "leonor.serna98@yahoo.com",
+    "hotel_id": "H012",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-08-15T10:25:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Gran Hotel Continental. El wifi fallaba a ratos. El ruido de la calle se escuchaba de noche. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0438",
+    "booking_id": "B0989",
+    "user_email": "leonor.serna98@yahoo.com",
+    "hotel_id": "H018",
+    "hotel_name": "Hotel Olivera",
+    "review_date": "2025-08-19T15:30:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Olivera. El wifi fallaba a ratos. El precio es un poco alto para lo que ofrece. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0439",
+    "booking_id": "B0990",
+    "user_email": "leonor.serna98@yahoo.com",
+    "hotel_id": "H007",
+    "hotel_name": "Hotel Roque",
+    "review_date": "2025-08-31T21:15:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Roque. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0440",
+    "booking_id": "B0994",
+    "user_email": "karina.hernandes78@hotmail.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2025-07-06T20:05:00",
+    "rating": 4,
+    "review_text": "Trejo Suites cumplió con lo esperado. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0441",
+    "booking_id": "B1000",
+    "user_email": "miriam.villagomez95@yahoo.com",
+    "hotel_id": "H045",
+    "hotel_name": "Posada Alcala",
+    "review_date": "2026-03-19T14:40:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Alcala. El ruido de la calle se escuchaba de noche. El precio es un poco alto para lo que ofrece. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0442",
+    "booking_id": "B1003",
+    "user_email": "miriam.villagomez95@yahoo.com",
+    "hotel_id": "H037",
+    "hotel_name": "Hotel Carrión Inn",
+    "review_date": "2025-08-14T10:00:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Carrión Inn. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0443",
+    "booking_id": "B1004",
+    "user_email": "miriam.villagomez95@yahoo.com",
+    "hotel_id": "H026",
+    "hotel_name": "Casillas Suites",
+    "review_date": "2025-08-13T11:40:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Casillas Suites. La habitación era pequeña. El ruido de la calle se escuchaba de noche. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0444",
+    "booking_id": "B1008",
+    "user_email": "miriam.villagomez95@yahoo.com",
+    "hotel_id": "H036",
+    "hotel_name": "Posada Aguirre",
+    "review_date": "2026-06-14T07:35:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Posada Aguirre. La ubicación es inmejorable. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0445",
+    "booking_id": "B1010",
+    "user_email": "miriam.villagomez95@yahoo.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-06-11T09:15:00",
+    "rating": 4,
+    "review_text": "Nos gustó mucho Hotel Mirador. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0446",
+    "booking_id": "B1012",
+    "user_email": "miriam.villagomez95@yahoo.com",
+    "hotel_id": "H038",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-01-20T10:45:00",
+    "rating": 1,
+    "review_text": "Muy mala experiencia en Gran Hotel Continental. Tardaron mucho en atendernos. El aire acondicionado no funcionaba."
+  },
+  {
+    "review_id": "RV0447",
+    "booking_id": "B1014",
+    "user_email": "miriam.villagomez95@yahoo.com",
+    "hotel_id": "H001",
+    "hotel_name": "Casanova Suites",
+    "review_date": "2026-01-28T16:55:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Casanova Suites. La habitación era pequeña. El wifi fallaba a ratos. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0448",
+    "booking_id": "B1016",
+    "user_email": "virginia.casares67@yahoo.com",
+    "hotel_id": "H088",
+    "hotel_name": "Gran Hotel Roma",
+    "review_date": "2025-07-09T13:20:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Gran Hotel Roma. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0449",
+    "booking_id": "B1017",
+    "user_email": "virginia.casares67@yahoo.com",
+    "hotel_id": "H077",
+    "hotel_name": "Resort Sepúlveda",
+    "review_date": "2025-07-07T20:10:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Resort Sepúlveda. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0450",
+    "booking_id": "B1018",
+    "user_email": "noemi.reynoso61@hotmail.com",
+    "hotel_id": "H013",
+    "hotel_name": "Resort Patiño",
+    "review_date": "2026-10-04T21:20:00",
+    "rating": 4,
+    "review_text": "Resort Patiño cumplió con lo esperado. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0451",
+    "booking_id": "B1019",
+    "user_email": "noemi.reynoso61@hotmail.com",
+    "hotel_id": "H133",
+    "hotel_name": "Posada Mendoza",
+    "review_date": "2025-11-22T21:50:00",
+    "rating": 3,
+    "review_text": "Experiencia regular en Posada Mendoza. La habitación era pequeña. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0452",
+    "booking_id": "B1021",
+    "user_email": "noemi.reynoso61@hotmail.com",
+    "hotel_id": "H073",
+    "hotel_name": "Hotel Vergara Inn",
+    "review_date": "2026-04-13T18:35:00",
+    "rating": 3,
+    "review_text": "Hotel Vergara Inn está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. El ruido de la calle se escuchaba de noche. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0453",
+    "booking_id": "B1025",
+    "user_email": "sonia.montano64@yahoo.com",
+    "hotel_id": "H013",
+    "hotel_name": "Resort Patiño",
+    "review_date": "2025-09-15T14:15:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Resort Patiño. Las instalaciones están muy bien cuidadas. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0454",
+    "booking_id": "B1027",
+    "user_email": "sonia.montano64@yahoo.com",
+    "hotel_id": "H083",
+    "hotel_name": "Posada Cazares",
+    "review_date": "2026-06-12T21:30:00",
+    "rating": 2,
+    "review_text": "Experiencia por debajo de lo prometido en Posada Cazares. El aire acondicionado no funcionaba."
+  },
+  {
+    "review_id": "RV0455",
+    "booking_id": "B1028",
+    "user_email": "sonia.montano64@yahoo.com",
+    "hotel_id": "H091",
+    "hotel_name": "Hotel Boutique Camacho",
+    "review_date": "2026-06-04T20:50:00",
+    "rating": 3,
+    "review_text": "Hotel Boutique Camacho está bien, aunque puede mejorar. El ruido de la calle se escuchaba de noche. El precio es un poco alto para lo que ofrece. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0456",
+    "booking_id": "B1029",
+    "user_email": "sonia.montano64@yahoo.com",
+    "hotel_id": "H009",
+    "hotel_name": "Gran Hotel Ciudad de México",
+    "review_date": "2025-10-15T18:55:00",
+    "rating": 3,
+    "review_text": "Gran Hotel Ciudad de México está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0457",
+    "booking_id": "B1030",
+    "user_email": "sonia.montano64@yahoo.com",
+    "hotel_id": "H034",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2025-10-16T15:55:00",
+    "rating": 4,
+    "review_text": "Gran Hotel Continental cumplió con lo esperado. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0458",
+    "booking_id": "B1032",
+    "user_email": "irma.mojica15@yahoo.com",
+    "hotel_id": "H106",
+    "hotel_name": "Hotel Boutique Alarcón",
+    "review_date": "2025-07-20T09:55:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Boutique Alarcón. La habitación estaba impecable. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0459",
+    "booking_id": "B1033",
+    "user_email": "irma.mojica15@yahoo.com",
+    "hotel_id": "H117",
+    "hotel_name": "Gran Hotel Cusco",
+    "review_date": "2025-07-27T13:55:00",
+    "rating": 4,
+    "review_text": "Gran Hotel Cusco cumplió con lo esperado. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0460",
+    "booking_id": "B1034",
+    "user_email": "irma.mojica15@yahoo.com",
+    "hotel_id": "H058",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2025-08-05T20:25:00",
+    "rating": 3,
+    "review_text": "Hotel Plaza Central está bien, aunque puede mejorar. El ruido de la calle se escuchaba de noche. La habitación era pequeña. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0461",
+    "booking_id": "B1035",
+    "user_email": "irma.mojica15@yahoo.com",
+    "hotel_id": "H050",
+    "hotel_name": "Hotel Ayala",
+    "review_date": "2025-08-07T18:50:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Ayala. La habitación era pequeña. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0462",
+    "booking_id": "B1045",
+    "user_email": "elisa.alba70@hotmail.com",
+    "hotel_id": "H055",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-05-18T20:15:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Gran Hotel Continental. El precio es un poco alto para lo que ofrece. El ruido de la calle se escuchaba de noche. El personal fue muy amable."
+  },
+  {
+    "review_id": "RV0463",
+    "booking_id": "B1046",
+    "user_email": "elisa.alba70@hotmail.com",
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "review_date": "2026-11-20T16:05:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Posada Concepción. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0464",
+    "booking_id": "B1053",
+    "user_email": "socorro.tafoya33@gmail.com",
+    "hotel_id": "H071",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2026-06-11T11:40:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Hotel Plaza Central. El precio es un poco alto para lo que ofrece. La habitación era pequeña. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0465",
+    "booking_id": "B1055",
+    "user_email": "socorro.tafoya33@gmail.com",
+    "hotel_id": "H086",
+    "hotel_name": "Hotel Boutique Garay",
+    "review_date": "2026-06-09T18:00:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Boutique Garay. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0466",
+    "booking_id": "B1058",
+    "user_email": "violeta.partida15@yahoo.com",
+    "hotel_id": "H032",
+    "hotel_name": "Hotel Boutique Rojo",
+    "review_date": "2025-09-10T19:50:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Boutique Rojo. Las instalaciones están muy bien cuidadas. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0467",
+    "booking_id": "B1059",
+    "user_email": "violeta.partida15@yahoo.com",
+    "hotel_id": "H027",
+    "hotel_name": "Gran Hotel Oaxaca",
+    "review_date": "2025-09-16T17:55:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Gran Hotel Oaxaca. La ubicación es inmejorable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0468",
+    "booking_id": "B1061",
+    "user_email": "clemente.toledo23@hotmail.com",
+    "hotel_id": "H088",
+    "hotel_name": "Gran Hotel Roma",
+    "review_date": "2026-03-08T20:50:00",
+    "rating": 4,
+    "review_text": "Gran Hotel Roma cumplió con lo esperado. El personal fue muy amable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0469",
+    "booking_id": "B1062",
+    "user_email": "clemente.toledo23@hotmail.com",
+    "hotel_id": "H104",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-03-05T15:25:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Gran Hotel Continental. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0470",
+    "booking_id": "B1063",
+    "user_email": "clemente.toledo23@hotmail.com",
+    "hotel_id": "H068",
+    "hotel_name": "Hotel Boutique Guajardo",
+    "review_date": "2026-02-17T07:00:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Boutique Guajardo. El personal fue muy amable. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0471",
+    "booking_id": "B1064",
+    "user_email": "clemente.toledo23@hotmail.com",
+    "hotel_id": "H068",
+    "hotel_name": "Hotel Boutique Guajardo",
+    "review_date": "2026-09-21T12:00:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Boutique Guajardo. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0472",
+    "booking_id": "B1065",
+    "user_email": "clemente.toledo23@hotmail.com",
+    "hotel_id": "H053",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-10-04T19:30:00",
+    "rating": 4,
+    "review_text": "Hotel Mirador cumplió con lo esperado. Las instalaciones están muy bien cuidadas. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0473",
+    "booking_id": "B1066",
+    "user_email": "clemente.toledo23@hotmail.com",
+    "hotel_id": "H064",
+    "hotel_name": "Hotel Boutique Cardona",
+    "review_date": "2026-09-22T16:50:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Boutique Cardona. El check-in fue rápido. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0474",
+    "booking_id": "B1067",
+    "user_email": "isabel.sandoval72@yahoo.com",
+    "hotel_id": "H026",
+    "hotel_name": "Casillas Suites",
+    "review_date": "2026-09-26T13:05:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Casillas Suites. La habitación estaba impecable. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0475",
+    "booking_id": "B1069",
+    "user_email": "josemaria.barrios33@yahoo.com",
+    "hotel_id": "H005",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2025-09-01T14:00:00",
+    "rating": 5,
+    "review_text": "Sin duda volvería a Hotel Mirador. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0476",
+    "booking_id": "B1071",
+    "user_email": "josemaria.barrios33@yahoo.com",
+    "hotel_id": "H048",
+    "hotel_name": "Hotel Rodríguez",
+    "review_date": "2026-10-07T22:35:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Hotel Rodríguez. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0477",
+    "booking_id": "B1074",
+    "user_email": "josemaria.barrios33@yahoo.com",
+    "hotel_id": "H016",
+    "hotel_name": "Barrios Suites",
+    "review_date": "2026-10-11T22:00:00",
+    "rating": 3,
+    "review_text": "Estancia aceptable en Barrios Suites. La habitación era pequeña. El precio es un poco alto para lo que ofrece. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0478",
+    "booking_id": "B1078",
+    "user_email": "josemanuel.ibarra67@yahoo.com",
+    "hotel_id": "H001",
+    "hotel_name": "Casanova Suites",
+    "review_date": "2026-02-20T16:30:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Casanova Suites. El desayuno estuvo delicioso."
+  },
+  {
+    "review_id": "RV0479",
+    "booking_id": "B1079",
+    "user_email": "josemanuel.ibarra67@yahoo.com",
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "review_date": "2026-03-03T08:05:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Hotel Mirador. Las instalaciones están muy bien cuidadas. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0480",
+    "booking_id": "B1080",
+    "user_email": "leticia.resendez1@gmail.com",
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "review_date": "2026-06-04T07:20:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Trejo Suites. El check-in fue rápido."
+  },
+  {
+    "review_id": "RV0481",
+    "booking_id": "B1084",
+    "user_email": "leticia.resendez1@gmail.com",
+    "hotel_id": "H040",
+    "hotel_name": "Gran Hotel Tuxtla Gutiérrez",
+    "review_date": "2025-07-03T09:10:00",
+    "rating": 2,
+    "review_text": "Gran Hotel Tuxtla Gutiérrez no cumplió con lo que esperaba. El aire acondicionado no funcionaba."
+  },
+  {
+    "review_id": "RV0482",
+    "booking_id": "B1087",
+    "user_email": "irene.regalado12@yahoo.com",
+    "hotel_id": "H041",
+    "hotel_name": "Hotel Plaza Central",
+    "review_date": "2025-09-10T08:05:00",
+    "rating": 3,
+    "review_text": "Hotel Plaza Central está bien, aunque puede mejorar. El precio es un poco alto para lo que ofrece. La habitación estaba impecable."
+  },
+  {
+    "review_id": "RV0483",
+    "booking_id": "B1088",
+    "user_email": "irene.regalado12@yahoo.com",
+    "hotel_id": "H026",
+    "hotel_name": "Casillas Suites",
+    "review_date": "2025-09-14T15:00:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Casillas Suites. Las instalaciones están muy bien cuidadas. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0484",
+    "booking_id": "B1092",
+    "user_email": "sandra.leiva24@gmail.com",
+    "hotel_id": "H038",
+    "hotel_name": "Gran Hotel Continental",
+    "review_date": "2026-03-24T11:30:00",
+    "rating": 5,
+    "review_text": "Excelente estancia en Gran Hotel Continental. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0485",
+    "booking_id": "B1095",
+    "user_email": "sandra.leiva24@gmail.com",
+    "hotel_id": "H029",
+    "hotel_name": "Hotel Cordero Inn",
+    "review_date": "2026-04-05T07:35:00",
+    "rating": 5,
+    "review_text": "Todo fue perfecto en Hotel Cordero Inn. La habitación estaba impecable. La ubicación es inmejorable."
+  },
+  {
+    "review_id": "RV0486",
+    "booking_id": "B1099",
+    "user_email": "sandra.leiva24@gmail.com",
+    "hotel_id": "H018",
+    "hotel_name": "Hotel Olivera",
+    "review_date": "2026-01-12T09:50:00",
+    "rating": 3,
+    "review_text": "Hotel Olivera está bien, aunque puede mejorar. El wifi fallaba a ratos. El ruido de la calle se escuchaba de noche. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0487",
+    "booking_id": "B1101",
+    "user_email": "sandra.leiva24@gmail.com",
+    "hotel_id": "H016",
+    "hotel_name": "Barrios Suites",
+    "review_date": "2026-01-13T07:25:00",
+    "rating": 4,
+    "review_text": "Muy buena experiencia en Barrios Suites. Las instalaciones están muy bien cuidadas."
+  },
+  {
+    "review_id": "RV0488",
+    "booking_id": "B1105",
+    "user_email": "leonel.chavez41@gmail.com",
+    "hotel_id": "H075",
+    "hotel_name": "Hotel de la Garza",
+    "review_date": "2026-09-14T15:45:00",
+    "rating": 1,
+    "review_text": "Muy mala experiencia en Hotel de la Garza. El personal fue poco atento."
+  }
+]

@@ -1,0 +1,1274 @@
+[
+  {
+    "route_id": "R001",
+    "from_city": "C01",
+    "to_city": "C05",
+    "airline_id": "AL02",
+    "duration_minutes": 60,
+    "active": true
+  },
+  {
+    "route_id": "R002",
+    "from_city": "C01",
+    "to_city": "C09",
+    "airline_id": "AL10",
+    "duration_minutes": 185,
+    "active": false
+  },
+  {
+    "route_id": "R003",
+    "from_city": "C01",
+    "to_city": "C25",
+    "airline_id": "AL08",
+    "duration_minutes": 285,
+    "active": true
+  },
+  {
+    "route_id": "R004",
+    "from_city": "C02",
+    "to_city": "C03",
+    "airline_id": "AL03",
+    "duration_minutes": 120,
+    "active": true
+  },
+  {
+    "route_id": "R005",
+    "from_city": "C02",
+    "to_city": "C04",
+    "airline_id": "AL03",
+    "duration_minutes": 90,
+    "active": true
+  },
+  {
+    "route_id": "R006",
+    "from_city": "C02",
+    "to_city": "C07",
+    "airline_id": "AL11",
+    "duration_minutes": 60,
+    "active": false
+  },
+  {
+    "route_id": "R007",
+    "from_city": "C02",
+    "to_city": "C09",
+    "airline_id": "AL01",
+    "duration_minutes": 205,
+    "active": true
+  },
+  {
+    "route_id": "R008",
+    "from_city": "C02",
+    "to_city": "C11",
+    "airline_id": "AL10",
+    "duration_minutes": 65,
+    "active": false
+  },
+  {
+    "route_id": "R009",
+    "from_city": "C02",
+    "to_city": "C12",
+    "airline_id": "AL10",
+    "duration_minutes": 290,
+    "active": false
+  },
+  {
+    "route_id": "R010",
+    "from_city": "C03",
+    "to_city": "C07",
+    "airline_id": "AL11",
+    "duration_minutes": 125,
+    "active": false
+  },
+  {
+    "route_id": "R011",
+    "from_city": "C03",
+    "to_city": "C07",
+    "airline_id": "AL10",
+    "duration_minutes": 115,
+    "active": false
+  },
+  {
+    "route_id": "R012",
+    "from_city": "C03",
+    "to_city": "C08",
+    "airline_id": "AL11",
+    "duration_minutes": 60,
+    "active": false
+  },
+  {
+    "route_id": "R013",
+    "from_city": "C03",
+    "to_city": "C16",
+    "airline_id": "AL05",
+    "duration_minutes": 310,
+    "active": true
+  },
+  {
+    "route_id": "R014",
+    "from_city": "C04",
+    "to_city": "C08",
+    "airline_id": "AL01",
+    "duration_minutes": 125,
+    "active": true
+  },
+  {
+    "route_id": "R015",
+    "from_city": "C04",
+    "to_city": "C11",
+    "airline_id": "AL02",
+    "duration_minutes": 120,
+    "active": true
+  },
+  {
+    "route_id": "R016",
+    "from_city": "C04",
+    "to_city": "C12",
+    "airline_id": "AL01",
+    "duration_minutes": 260,
+    "active": true
+  },
+  {
+    "route_id": "R017",
+    "from_city": "C04",
+    "to_city": "C13",
+    "airline_id": "AL04",
+    "duration_minutes": 185,
+    "active": true
+  },
+  {
+    "route_id": "R018",
+    "from_city": "C04",
+    "to_city": "C26",
+    "airline_id": "AL08",
+    "duration_minutes": 405,
+    "active": true
+  },
+  {
+    "route_id": "R019",
+    "from_city": "C04",
+    "to_city": "C28",
+    "airline_id": "AL08",
+    "duration_minutes": 645,
+    "active": true
+  },
+  {
+    "route_id": "R020",
+    "from_city": "C05",
+    "to_city": "C01",
+    "airline_id": "AL11",
+    "duration_minutes": 60,
+    "active": false
+  },
+  {
+    "route_id": "R021",
+    "from_city": "C05",
+    "to_city": "C02",
+    "airline_id": "AL02",
+    "duration_minutes": 75,
+    "active": true
+  },
+  {
+    "route_id": "R022",
+    "from_city": "C05",
+    "to_city": "C06",
+    "airline_id": "AL11",
+    "duration_minutes": 75,
+    "active": false
+  },
+  {
+    "route_id": "R023",
+    "from_city": "C05",
+    "to_city": "C11",
+    "airline_id": "AL10",
+    "duration_minutes": 115,
+    "active": false
+  },
+  {
+    "route_id": "R024",
+    "from_city": "C05",
+    "to_city": "C13",
+    "airline_id": "AL11",
+    "duration_minutes": 170,
+    "active": false
+  },
+  {
+    "route_id": "R025",
+    "from_city": "C05",
+    "to_city": "C16",
+    "airline_id": "AL11",
+    "duration_minutes": 205,
+    "active": false
+  },
+  {
+    "route_id": "R026",
+    "from_city": "C06",
+    "to_city": "C01",
+    "airline_id": "AL01",
+    "duration_minutes": 80,
+    "active": true
+  },
+  {
+    "route_id": "R027",
+    "from_city": "C06",
+    "to_city": "C04",
+    "airline_id": "AL02",
+    "duration_minutes": 105,
+    "active": true
+  },
+  {
+    "route_id": "R028",
+    "from_city": "C06",
+    "to_city": "C07",
+    "airline_id": "AL01",
+    "duration_minutes": 145,
+    "active": true
+  },
+  {
+    "route_id": "R029",
+    "from_city": "C06",
+    "to_city": "C07",
+    "airline_id": "AL10",
+    "duration_minutes": 155,
+    "active": false
+  },
+  {
+    "route_id": "R030",
+    "from_city": "C06",
+    "to_city": "C14",
+    "airline_id": "AL11",
+    "duration_minutes": 245,
+    "active": false
+  },
+  {
+    "route_id": "R031",
+    "from_city": "C06",
+    "to_city": "C14",
+    "airline_id": "AL02",
+    "duration_minutes": 265,
+    "active": true
+  },
+  {
+    "route_id": "R032",
+    "from_city": "C06",
+    "to_city": "C26",
+    "airline_id": "AL08",
+    "duration_minutes": 445,
+    "active": true
+  },
+  {
+    "route_id": "R033",
+    "from_city": "C07",
+    "to_city": "C02",
+    "airline_id": "AL02",
+    "duration_minutes": 60,
+    "active": true
+  },
+  {
+    "route_id": "R034",
+    "from_city": "C07",
+    "to_city": "C04",
+    "airline_id": "AL02",
+    "duration_minutes": 120,
+    "active": true
+  },
+  {
+    "route_id": "R035",
+    "from_city": "C07",
+    "to_city": "C09",
+    "airline_id": "AL11",
+    "duration_minutes": 220,
+    "active": false
+  },
+  {
+    "route_id": "R036",
+    "from_city": "C07",
+    "to_city": "C11",
+    "airline_id": "AL02",
+    "duration_minutes": 60,
+    "active": true
+  },
+  {
+    "route_id": "R037",
+    "from_city": "C07",
+    "to_city": "C25",
+    "airline_id": "AL08",
+    "duration_minutes": 215,
+    "active": true
+  },
+  {
+    "route_id": "R038",
+    "from_city": "C08",
+    "to_city": "C01",
+    "airline_id": "AL03",
+    "duration_minutes": 150,
+    "active": true
+  },
+  {
+    "route_id": "R039",
+    "from_city": "C08",
+    "to_city": "C01",
+    "airline_id": "AL11",
+    "duration_minutes": 150,
+    "active": false
+  },
+  {
+    "route_id": "R040",
+    "from_city": "C08",
+    "to_city": "C02",
+    "airline_id": "AL10",
+    "duration_minutes": 110,
+    "active": false
+  },
+  {
+    "route_id": "R041",
+    "from_city": "C08",
+    "to_city": "C02",
+    "airline_id": "AL03",
+    "duration_minutes": 105,
+    "active": true
+  },
+  {
+    "route_id": "R042",
+    "from_city": "C08",
+    "to_city": "C03",
+    "airline_id": "AL10",
+    "duration_minutes": 60,
+    "active": false
+  },
+  {
+    "route_id": "R043",
+    "from_city": "C08",
+    "to_city": "C07",
+    "airline_id": "AL02",
+    "duration_minutes": 90,
+    "active": true
+  },
+  {
+    "route_id": "R044",
+    "from_city": "C08",
+    "to_city": "C13",
+    "airline_id": "AL04",
+    "duration_minutes": 275,
+    "active": true
+  },
+  {
+    "route_id": "R045",
+    "from_city": "C08",
+    "to_city": "C19",
+    "airline_id": "AL01",
+    "duration_minutes": 690,
+    "active": true
+  },
+  {
+    "route_id": "R046",
+    "from_city": "C09",
+    "to_city": "C01",
+    "airline_id": "AL11",
+    "duration_minutes": 190,
+    "active": false
+  },
+  {
+    "route_id": "R047",
+    "from_city": "C09",
+    "to_city": "C08",
+    "airline_id": "AL02",
+    "duration_minutes": 270,
+    "active": true
+  },
+  {
+    "route_id": "R048",
+    "from_city": "C09",
+    "to_city": "C08",
+    "airline_id": "AL10",
+    "duration_minutes": 275,
+    "active": false
+  },
+  {
+    "route_id": "R049",
+    "from_city": "C09",
+    "to_city": "C10",
+    "airline_id": "AL11",
+    "duration_minutes": 270,
+    "active": false
+  },
+  {
+    "route_id": "R050",
+    "from_city": "C09",
+    "to_city": "C10",
+    "airline_id": "AL02",
+    "duration_minutes": 255,
+    "active": true
+  },
+  {
+    "route_id": "R051",
+    "from_city": "C10",
+    "to_city": "C02",
+    "airline_id": "AL01",
+    "duration_minutes": 80,
+    "active": true
+  },
+  {
+    "route_id": "R052",
+    "from_city": "C10",
+    "to_city": "C05",
+    "airline_id": "AL02",
+    "duration_minutes": 125,
+    "active": true
+  },
+  {
+    "route_id": "R053",
+    "from_city": "C10",
+    "to_city": "C06",
+    "airline_id": "AL10",
+    "duration_minutes": 165,
+    "active": false
+  },
+  {
+    "route_id": "R054",
+    "from_city": "C10",
+    "to_city": "C14",
+    "airline_id": "AL05",
+    "duration_minutes": 155,
+    "active": true
+  },
+  {
+    "route_id": "R055",
+    "from_city": "C11",
+    "to_city": "C02",
+    "airline_id": "AL01",
+    "duration_minutes": 75,
+    "active": true
+  },
+  {
+    "route_id": "R056",
+    "from_city": "C11",
+    "to_city": "C04",
+    "airline_id": "AL03",
+    "duration_minutes": 120,
+    "active": true
+  },
+  {
+    "route_id": "R057",
+    "from_city": "C11",
+    "to_city": "C07",
+    "airline_id": "AL02",
+    "duration_minutes": 60,
+    "active": true
+  },
+  {
+    "route_id": "R058",
+    "from_city": "C12",
+    "to_city": "C08",
+    "airline_id": "AL03",
+    "duration_minutes": 235,
+    "active": true
+  },
+  {
+    "route_id": "R059",
+    "from_city": "C12",
+    "to_city": "C13",
+    "airline_id": "AL04",
+    "duration_minutes": 330,
+    "active": true
+  },
+  {
+    "route_id": "R060",
+    "from_city": "C12",
+    "to_city": "C16",
+    "airline_id": "AL04",
+    "duration_minutes": 315,
+    "active": true
+  },
+  {
+    "route_id": "R061",
+    "from_city": "C12",
+    "to_city": "C19",
+    "airline_id": "AL07",
+    "duration_minutes": 440,
+    "active": true
+  },
+  {
+    "route_id": "R062",
+    "from_city": "C12",
+    "to_city": "C22",
+    "airline_id": "AL06",
+    "duration_minutes": 460,
+    "active": true
+  },
+  {
+    "route_id": "R063",
+    "from_city": "C13",
+    "to_city": "C04",
+    "airline_id": "AL03",
+    "duration_minutes": 170,
+    "active": true
+  },
+  {
+    "route_id": "R064",
+    "from_city": "C13",
+    "to_city": "C04",
+    "airline_id": "AL02",
+    "duration_minutes": 165,
+    "active": true
+  },
+  {
+    "route_id": "R065",
+    "from_city": "C13",
+    "to_city": "C09",
+    "airline_id": "AL11",
+    "duration_minutes": 60,
+    "active": false
+  },
+  {
+    "route_id": "R066",
+    "from_city": "C13",
+    "to_city": "C15",
+    "airline_id": "AL04",
+    "duration_minutes": 225,
+    "active": true
+  },
+  {
+    "route_id": "R067",
+    "from_city": "C13",
+    "to_city": "C16",
+    "airline_id": "AL04",
+    "duration_minutes": 75,
+    "active": true
+  },
+  {
+    "route_id": "R068",
+    "from_city": "C13",
+    "to_city": "C16",
+    "airline_id": "AL05",
+    "duration_minutes": 75,
+    "active": true
+  },
+  {
+    "route_id": "R069",
+    "from_city": "C14",
+    "to_city": "C02",
+    "airline_id": "AL05",
+    "duration_minutes": 175,
+    "active": true
+  },
+  {
+    "route_id": "R070",
+    "from_city": "C14",
+    "to_city": "C09",
+    "airline_id": "AL10",
+    "duration_minutes": 330,
+    "active": false
+  },
+  {
+    "route_id": "R071",
+    "from_city": "C14",
+    "to_city": "C12",
+    "airline_id": "AL05",
+    "duration_minutes": 160,
+    "active": true
+  },
+  {
+    "route_id": "R072",
+    "from_city": "C14",
+    "to_city": "C15",
+    "airline_id": "AL05",
+    "duration_minutes": 160,
+    "active": true
+  },
+  {
+    "route_id": "R073",
+    "from_city": "C14",
+    "to_city": "C16",
+    "airline_id": "AL04",
+    "duration_minutes": 330,
+    "active": true
+  },
+  {
+    "route_id": "R074",
+    "from_city": "C15",
+    "to_city": "C04",
+    "airline_id": "AL01",
+    "duration_minutes": 195,
+    "active": true
+  },
+  {
+    "route_id": "R075",
+    "from_city": "C15",
+    "to_city": "C10",
+    "airline_id": "AL05",
+    "duration_minutes": 225,
+    "active": true
+  },
+  {
+    "route_id": "R076",
+    "from_city": "C15",
+    "to_city": "C16",
+    "airline_id": "AL04",
+    "duration_minutes": 260,
+    "active": true
+  },
+  {
+    "route_id": "R077",
+    "from_city": "C15",
+    "to_city": "C18",
+    "airline_id": "AL05",
+    "duration_minutes": 550,
+    "active": true
+  },
+  {
+    "route_id": "R078",
+    "from_city": "C15",
+    "to_city": "C18",
+    "airline_id": "AL06",
+    "duration_minutes": 580,
+    "active": true
+  },
+  {
+    "route_id": "R079",
+    "from_city": "C15",
+    "to_city": "C27",
+    "airline_id": "AL04",
+    "duration_minutes": 505,
+    "active": true
+  },
+  {
+    "route_id": "R080",
+    "from_city": "C16",
+    "to_city": "C07",
+    "airline_id": "AL05",
+    "duration_minutes": 295,
+    "active": true
+  },
+  {
+    "route_id": "R081",
+    "from_city": "C16",
+    "to_city": "C07",
+    "airline_id": "AL01",
+    "duration_minutes": 310,
+    "active": true
+  },
+  {
+    "route_id": "R082",
+    "from_city": "C16",
+    "to_city": "C08",
+    "airline_id": "AL04",
+    "duration_minutes": 330,
+    "active": true
+  },
+  {
+    "route_id": "R083",
+    "from_city": "C16",
+    "to_city": "C11",
+    "airline_id": "AL02",
+    "duration_minutes": 270,
+    "active": true
+  },
+  {
+    "route_id": "R084",
+    "from_city": "C16",
+    "to_city": "C12",
+    "airline_id": "AL05",
+    "duration_minutes": 335,
+    "active": true
+  },
+  {
+    "route_id": "R085",
+    "from_city": "C17",
+    "to_city": "C04",
+    "airline_id": "AL07",
+    "duration_minutes": 720,
+    "active": true
+  },
+  {
+    "route_id": "R086",
+    "from_city": "C17",
+    "to_city": "C09",
+    "airline_id": "AL07",
+    "duration_minutes": 720,
+    "active": true
+  },
+  {
+    "route_id": "R087",
+    "from_city": "C17",
+    "to_city": "C14",
+    "airline_id": "AL04",
+    "duration_minutes": 580,
+    "active": true
+  },
+  {
+    "route_id": "R088",
+    "from_city": "C17",
+    "to_city": "C18",
+    "airline_id": "AL06",
+    "duration_minutes": 75,
+    "active": true
+  },
+  {
+    "route_id": "R089",
+    "from_city": "C17",
+    "to_city": "C21",
+    "airline_id": "AL06",
+    "duration_minutes": 135,
+    "active": true
+  },
+  {
+    "route_id": "R090",
+    "from_city": "C18",
+    "to_city": "C17",
+    "airline_id": "AL06",
+    "duration_minutes": 70,
+    "active": true
+  },
+  {
+    "route_id": "R091",
+    "from_city": "C18",
+    "to_city": "C19",
+    "airline_id": "AL06",
+    "duration_minutes": 100,
+    "active": true
+  },
+  {
+    "route_id": "R092",
+    "from_city": "C18",
+    "to_city": "C20",
+    "airline_id": "AL07",
+    "duration_minutes": 100,
+    "active": true
+  },
+  {
+    "route_id": "R093",
+    "from_city": "C18",
+    "to_city": "C21",
+    "airline_id": "AL06",
+    "duration_minutes": 110,
+    "active": true
+  },
+  {
+    "route_id": "R094",
+    "from_city": "C18",
+    "to_city": "C22",
+    "airline_id": "AL07",
+    "duration_minutes": 100,
+    "active": true
+  },
+  {
+    "route_id": "R095",
+    "from_city": "C18",
+    "to_city": "C23",
+    "airline_id": "AL06",
+    "duration_minutes": 125,
+    "active": true
+  },
+  {
+    "route_id": "R096",
+    "from_city": "C19",
+    "to_city": "C18",
+    "airline_id": "AL06",
+    "duration_minutes": 100,
+    "active": true
+  },
+  {
+    "route_id": "R097",
+    "from_city": "C19",
+    "to_city": "C20",
+    "airline_id": "AL06",
+    "duration_minutes": 110,
+    "active": true
+  },
+  {
+    "route_id": "R098",
+    "from_city": "C19",
+    "to_city": "C20",
+    "airline_id": "AL07",
+    "duration_minutes": 110,
+    "active": true
+  },
+  {
+    "route_id": "R099",
+    "from_city": "C19",
+    "to_city": "C21",
+    "airline_id": "AL06",
+    "duration_minutes": 60,
+    "active": true
+  },
+  {
+    "route_id": "R100",
+    "from_city": "C19",
+    "to_city": "C21",
+    "airline_id": "AL07",
+    "duration_minutes": 60,
+    "active": true
+  },
+  {
+    "route_id": "R101",
+    "from_city": "C19",
+    "to_city": "C25",
+    "airline_id": "AL06",
+    "duration_minutes": 715,
+    "active": true
+  },
+  {
+    "route_id": "R102",
+    "from_city": "C19",
+    "to_city": "C26",
+    "airline_id": "AL06",
+    "duration_minutes": 720,
+    "active": true
+  },
+  {
+    "route_id": "R103",
+    "from_city": "C20",
+    "to_city": "C03",
+    "airline_id": "AL01",
+    "duration_minutes": 675,
+    "active": true
+  },
+  {
+    "route_id": "R104",
+    "from_city": "C20",
+    "to_city": "C18",
+    "airline_id": "AL06",
+    "duration_minutes": 100,
+    "active": true
+  },
+  {
+    "route_id": "R105",
+    "from_city": "C20",
+    "to_city": "C19",
+    "airline_id": "AL07",
+    "duration_minutes": 115,
+    "active": true
+  },
+  {
+    "route_id": "R106",
+    "from_city": "C20",
+    "to_city": "C19",
+    "airline_id": "AL06",
+    "duration_minutes": 115,
+    "active": true
+  },
+  {
+    "route_id": "R107",
+    "from_city": "C20",
+    "to_city": "C22",
+    "airline_id": "AL06",
+    "duration_minutes": 190,
+    "active": true
+  },
+  {
+    "route_id": "R108",
+    "from_city": "C20",
+    "to_city": "C23",
+    "airline_id": "AL06",
+    "duration_minutes": 125,
+    "active": true
+  },
+  {
+    "route_id": "R109",
+    "from_city": "C20",
+    "to_city": "C25",
+    "airline_id": "AL06",
+    "duration_minutes": 695,
+    "active": true
+  },
+  {
+    "route_id": "R110",
+    "from_city": "C21",
+    "to_city": "C09",
+    "airline_id": "AL01",
+    "duration_minutes": 720,
+    "active": true
+  },
+  {
+    "route_id": "R111",
+    "from_city": "C21",
+    "to_city": "C12",
+    "airline_id": "AL06",
+    "duration_minutes": 475,
+    "active": true
+  },
+  {
+    "route_id": "R112",
+    "from_city": "C21",
+    "to_city": "C19",
+    "airline_id": "AL07",
+    "duration_minutes": 60,
+    "active": true
+  },
+  {
+    "route_id": "R113",
+    "from_city": "C21",
+    "to_city": "C20",
+    "airline_id": "AL07",
+    "duration_minutes": 150,
+    "active": true
+  },
+  {
+    "route_id": "R114",
+    "from_city": "C21",
+    "to_city": "C22",
+    "airline_id": "AL07",
+    "duration_minutes": 150,
+    "active": true
+  },
+  {
+    "route_id": "R115",
+    "from_city": "C21",
+    "to_city": "C23",
+    "airline_id": "AL07",
+    "duration_minutes": 60,
+    "active": true
+  },
+  {
+    "route_id": "R116",
+    "from_city": "C22",
+    "to_city": "C17",
+    "airline_id": "AL06",
+    "duration_minutes": 70,
+    "active": true
+  },
+  {
+    "route_id": "R117",
+    "from_city": "C22",
+    "to_city": "C18",
+    "airline_id": "AL06",
+    "duration_minutes": 105,
+    "active": true
+  },
+  {
+    "route_id": "R118",
+    "from_city": "C22",
+    "to_city": "C19",
+    "airline_id": "AL07",
+    "duration_minutes": 135,
+    "active": true
+  },
+  {
+    "route_id": "R119",
+    "from_city": "C22",
+    "to_city": "C21",
+    "airline_id": "AL07",
+    "duration_minutes": 145,
+    "active": true
+  },
+  {
+    "route_id": "R120",
+    "from_city": "C22",
+    "to_city": "C23",
+    "airline_id": "AL06",
+    "duration_minutes": 165,
+    "active": true
+  },
+  {
+    "route_id": "R121",
+    "from_city": "C23",
+    "to_city": "C10",
+    "airline_id": "AL07",
+    "duration_minutes": 675,
+    "active": true
+  },
+  {
+    "route_id": "R122",
+    "from_city": "C23",
+    "to_city": "C18",
+    "airline_id": "AL07",
+    "duration_minutes": 115,
+    "active": true
+  },
+  {
+    "route_id": "R123",
+    "from_city": "C23",
+    "to_city": "C19",
+    "airline_id": "AL06",
+    "duration_minutes": 60,
+    "active": true
+  },
+  {
+    "route_id": "R124",
+    "from_city": "C23",
+    "to_city": "C20",
+    "airline_id": "AL07",
+    "duration_minutes": 120,
+    "active": true
+  },
+  {
+    "route_id": "R125",
+    "from_city": "C23",
+    "to_city": "C21",
+    "airline_id": "AL07",
+    "duration_minutes": 60,
+    "active": true
+  },
+  {
+    "route_id": "R126",
+    "from_city": "C23",
+    "to_city": "C22",
+    "airline_id": "AL07",
+    "duration_minutes": 165,
+    "active": true
+  },
+  {
+    "route_id": "R127",
+    "from_city": "C24",
+    "to_city": "C25",
+    "airline_id": "AL08",
+    "duration_minutes": 85,
+    "active": true
+  },
+  {
+    "route_id": "R128",
+    "from_city": "C24",
+    "to_city": "C26",
+    "airline_id": "AL09",
+    "duration_minutes": 160,
+    "active": true
+  },
+  {
+    "route_id": "R129",
+    "from_city": "C24",
+    "to_city": "C29",
+    "airline_id": "AL08",
+    "duration_minutes": 410,
+    "active": true
+  },
+  {
+    "route_id": "R130",
+    "from_city": "C25",
+    "to_city": "C08",
+    "airline_id": "AL08",
+    "duration_minutes": 160,
+    "active": true
+  },
+  {
+    "route_id": "R131",
+    "from_city": "C25",
+    "to_city": "C12",
+    "airline_id": "AL09",
+    "duration_minutes": 295,
+    "active": true
+  },
+  {
+    "route_id": "R132",
+    "from_city": "C25",
+    "to_city": "C18",
+    "airline_id": "AL06",
+    "duration_minutes": 590,
+    "active": true
+  },
+  {
+    "route_id": "R133",
+    "from_city": "C25",
+    "to_city": "C24",
+    "airline_id": "AL08",
+    "duration_minutes": 75,
+    "active": true
+  },
+  {
+    "route_id": "R134",
+    "from_city": "C26",
+    "to_city": "C17",
+    "airline_id": "AL09",
+    "duration_minutes": 715,
+    "active": true
+  },
+  {
+    "route_id": "R135",
+    "from_city": "C26",
+    "to_city": "C27",
+    "airline_id": "AL09",
+    "duration_minutes": 65,
+    "active": true
+  },
+  {
+    "route_id": "R136",
+    "from_city": "C26",
+    "to_city": "C28",
+    "airline_id": "AL08",
+    "duration_minutes": 265,
+    "active": true
+  },
+  {
+    "route_id": "R137",
+    "from_city": "C26",
+    "to_city": "C29",
+    "airline_id": "AL09",
+    "duration_minutes": 295,
+    "active": true
+  },
+  {
+    "route_id": "R138",
+    "from_city": "C27",
+    "to_city": "C15",
+    "airline_id": "AL09",
+    "duration_minutes": 535,
+    "active": true
+  },
+  {
+    "route_id": "R139",
+    "from_city": "C27",
+    "to_city": "C24",
+    "airline_id": "AL09",
+    "duration_minutes": 200,
+    "active": true
+  },
+  {
+    "route_id": "R140",
+    "from_city": "C27",
+    "to_city": "C25",
+    "airline_id": "AL09",
+    "duration_minutes": 235,
+    "active": true
+  },
+  {
+    "route_id": "R141",
+    "from_city": "C27",
+    "to_city": "C26",
+    "airline_id": "AL09",
+    "duration_minutes": 70,
+    "active": true
+  },
+  {
+    "route_id": "R142",
+    "from_city": "C27",
+    "to_city": "C28",
+    "airline_id": "AL08",
+    "duration_minutes": 250,
+    "active": true
+  },
+  {
+    "route_id": "R143",
+    "from_city": "C28",
+    "to_city": "C02",
+    "airline_id": "AL08",
+    "duration_minutes": 620,
+    "active": true
+  },
+  {
+    "route_id": "R144",
+    "from_city": "C28",
+    "to_city": "C07",
+    "airline_id": "AL01",
+    "duration_minutes": 570,
+    "active": true
+  },
+  {
+    "route_id": "R145",
+    "from_city": "C28",
+    "to_city": "C13",
+    "airline_id": "AL08",
+    "duration_minutes": 720,
+    "active": true
+  },
+  {
+    "route_id": "R146",
+    "from_city": "C28",
+    "to_city": "C24",
+    "airline_id": "AL08",
+    "duration_minutes": 355,
+    "active": true
+  },
+  {
+    "route_id": "R147",
+    "from_city": "C28",
+    "to_city": "C26",
+    "airline_id": "AL08",
+    "duration_minutes": 280,
+    "active": true
+  },
+  {
+    "route_id": "R148",
+    "from_city": "C28",
+    "to_city": "C29",
+    "airline_id": "AL08",
+    "duration_minutes": 170,
+    "active": true
+  },
+  {
+    "route_id": "R149",
+    "from_city": "C28",
+    "to_city": "C29",
+    "airline_id": "AL09",
+    "duration_minutes": 170,
+    "active": true
+  },
+  {
+    "route_id": "R150",
+    "from_city": "C29",
+    "to_city": "C07",
+    "airline_id": "AL01",
+    "duration_minutes": 615,
+    "active": true
+  },
+  {
+    "route_id": "R151",
+    "from_city": "C29",
+    "to_city": "C08",
+    "airline_id": "AL08",
+    "duration_minutes": 575,
+    "active": true
+  },
+  {
+    "route_id": "R152",
+    "from_city": "C29",
+    "to_city": "C26",
+    "airline_id": "AL08",
+    "duration_minutes": 305,
+    "active": true
+  },
+  {
+    "route_id": "R153",
+    "from_city": "C29",
+    "to_city": "C28",
+    "airline_id": "AL08",
+    "duration_minutes": 180,
+    "active": true
+  },
+  {
+    "route_id": "R154",
+    "from_city": "C30",
+    "to_city": "C01",
+    "airline_id": "AL01",
+    "duration_minutes": 720,
+    "active": true
+  },
+  {
+    "route_id": "R155",
+    "from_city": "C30",
+    "to_city": "C02",
+    "airline_id": "AL01",
+    "duration_minutes": 720,
+    "active": true
+  },
+  {
+    "route_id": "R156",
+    "from_city": "C30",
+    "to_city": "C03",
+    "airline_id": "AL01",
+    "duration_minutes": 720,
+    "active": true
+  },
+  {
+    "route_id": "R157",
+    "from_city": "C30",
+    "to_city": "C05",
+    "airline_id": "AL01",
+    "duration_minutes": 720,
+    "active": true
+  },
+  {
+    "route_id": "R158",
+    "from_city": "C30",
+    "to_city": "C10",
+    "airline_id": "AL01",
+    "duration_minutes": 720,
+    "active": true
+  },
+  {
+    "route_id": "R159",
+    "from_city": "C30",
+    "to_city": "C20",
+    "airline_id": "AL07",
+    "duration_minutes": 720,
+    "active": true
+  }
+]

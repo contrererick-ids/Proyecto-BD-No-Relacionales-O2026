@@ -1,0 +1,34 @@
+[
+  {
+    "category_id": "CAT01",
+    "category_name": "playa"
+  },
+  {
+    "category_id": "CAT02",
+    "category_name": "cultura"
+  },
+  {
+    "category_id": "CAT03",
+    "category_name": "aventura"
+  },
+  {
+    "category_id": "CAT04",
+    "category_name": "gastronomía"
+  },
+  {
+    "category_id": "CAT05",
+    "category_name": "naturaleza"
+  },
+  {
+    "category_id": "CAT06",
+    "category_name": "vida nocturna"
+  },
+  {
+    "category_id": "CAT07",
+    "category_name": "compras"
+  },
+  {
+    "category_id": "CAT08",
+    "category_name": "historia"
+  }
+]

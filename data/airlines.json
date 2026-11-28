@@ -1,0 +1,57 @@
+[
+  {
+    "airline_id": "AL01",
+    "airline_name": "Aeroméxico",
+    "active": true
+  },
+  {
+    "airline_id": "AL02",
+    "airline_name": "Volaris",
+    "active": true
+  },
+  {
+    "airline_id": "AL03",
+    "airline_name": "Viva Aerobus",
+    "active": true
+  },
+  {
+    "airline_id": "AL04",
+    "airline_name": "American Airlines",
+    "active": true
+  },
+  {
+    "airline_id": "AL05",
+    "airline_name": "United Airlines",
+    "active": true
+  },
+  {
+    "airline_id": "AL06",
+    "airline_name": "Iberia",
+    "active": true
+  },
+  {
+    "airline_id": "AL07",
+    "airline_name": "Air France",
+    "active": true
+  },
+  {
+    "airline_id": "AL08",
+    "airline_name": "Avianca",
+    "active": true
+  },
+  {
+    "airline_id": "AL09",
+    "airline_name": "LATAM",
+    "active": true
+  },
+  {
+    "airline_id": "AL10",
+    "airline_name": "Mexicana de Aviación",
+    "active": false
+  },
+  {
+    "airline_id": "AL11",
+    "airline_name": "Interjet",
+    "active": false
+  }
+]

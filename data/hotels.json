@@ -1,0 +1,4621 @@
+[
+  {
+    "hotel_id": "H001",
+    "hotel_name": "Casanova Suites",
+    "stars": 5,
+    "rating": 4.3,
+    "city_id": "C01",
+    "city": "Guadalajara",
+    "address": "Cerrada Zaragoza 869 Edif. 879 , Depto. 730, Guadalajara",
+    "average_nightly_rate": 7490.0,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 5410.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 7070.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 7910.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 9570.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "pet friendly"
+    ]
+  },
+  {
+    "hotel_id": "H002",
+    "hotel_name": "Hotel Blanco Inn",
+    "stars": 4,
+    "rating": 4.6,
+    "city_id": "C01",
+    "city": "Guadalajara",
+    "address": "Boulevard Tlaxcala 753 645, Guadalajara",
+    "average_nightly_rate": 3437.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1790.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 2390.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 4070.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 5500.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "bar",
+      "spa",
+      "lavandería",
+      "desayuno incluido",
+      "traslado al aeropuerto",
+      "gimnasio",
+      "room service"
+    ]
+  },
+  {
+    "hotel_id": "H003",
+    "hotel_name": "Posada Munguía",
+    "stars": 4,
+    "rating": 4.5,
+    "city_id": "C01",
+    "city": "Guadalajara",
+    "address": "Continuación Burgos 844 Edif. 729 , Depto. 405, Guadalajara",
+    "average_nightly_rate": 3050.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1830.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 3170.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 4150.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "estacionamiento",
+      "room service",
+      "restaurante",
+      "gimnasio",
+      "alberca"
+    ]
+  },
+  {
+    "hotel_id": "H004",
+    "hotel_name": "Hotel Boutique Narváez",
+    "stars": 4,
+    "rating": 4.0,
+    "city_id": "C01",
+    "city": "Guadalajara",
+    "address": "Avenida Norte Vigil 716 Edif. 897 , Depto. 684, Guadalajara",
+    "average_nightly_rate": 3185.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1620.0,
+        "capacity": 1
+      },
+      {
+        "type": "Queen",
+        "price": 2480.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3670.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 4970.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "centro de negocios",
+      "alberca",
+      "restaurante",
+      "lavandería"
+    ]
+  },
+  {
+    "hotel_id": "H005",
+    "hotel_name": "Hotel Mirador",
+    "stars": 5,
+    "rating": 4.2,
+    "city_id": "C01",
+    "city": "Guadalajara",
+    "address": "Prolongación Garrido 081 967, Guadalajara",
+    "average_nightly_rate": 6255.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 4170.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 8340.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "desayuno incluido",
+      "alberca",
+      "club infantil",
+      "lavandería"
+    ]
+  },
+  {
+    "hotel_id": "H006",
+    "hotel_name": "Hotel Collado",
+    "stars": 5,
+    "rating": 4.5,
+    "city_id": "C01",
+    "city": "Guadalajara",
+    "address": "Boulevard Serbia 778 Edif. 486 , Depto. 488, Guadalajara",
+    "average_nightly_rate": 6205.0,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 4480.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 5860.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 6550.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 7930.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "desayuno incluido",
+      "gimnasio",
+      "room service",
+      "pet friendly",
+      "lavandería",
+      "alberca"
+    ]
+  },
+  {
+    "hotel_id": "H007",
+    "hotel_name": "Hotel Roque",
+    "stars": 4,
+    "rating": 4.4,
+    "city_id": "C02",
+    "city": "Ciudad de México",
+    "address": "Calzada Norte Jiménez 029 787, Ciudad de México",
+    "average_nightly_rate": 4350.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1960.0,
+        "capacity": 1
+      },
+      {
+        "type": "Junior Suite",
+        "price": 4450.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 4970.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 6020.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "pet friendly",
+      "gimnasio",
+      "estacionamiento",
+      "restaurante",
+      "spa",
+      "centro de negocios"
+    ]
+  },
+  {
+    "hotel_id": "H008",
+    "hotel_name": "Hotel Boutique Murillo",
+    "stars": 3,
+    "rating": 3.4,
+    "city_id": "C02",
+    "city": "Ciudad de México",
+    "address": "Peatonal Veracruz de Ignacio de la Llave 768 Edif. 045 , Depto. 717, Ciudad de México",
+    "average_nightly_rate": 1896.67,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 980.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 1700.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 3010.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "gimnasio",
+      "restaurante"
+    ]
+  },
+  {
+    "hotel_id": "H009",
+    "hotel_name": "Gran Hotel Ciudad de México",
+    "stars": 2,
+    "rating": 3.6,
+    "city_id": "C02",
+    "city": "Ciudad de México",
+    "address": "Callejón Norte Roque 475 136, Ciudad de México",
+    "average_nightly_rate": 1095.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 660.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 890.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 1150.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 1680.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "traslado al aeropuerto",
+      "restaurante"
+    ]
+  },
+  {
+    "hotel_id": "H010",
+    "hotel_name": "Posada Concepción",
+    "stars": 3,
+    "rating": 4.1,
+    "city_id": "C02",
+    "city": "Ciudad de México",
+    "address": "Avenida Abrego 981 Interior 933, Ciudad de México",
+    "average_nightly_rate": 2600.0,
+    "room_types": [
+      {
+        "type": "Junior Suite",
+        "price": 2250.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 2510.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 3040.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "club infantil"
+    ]
+  },
+  {
+    "hotel_id": "H011",
+    "hotel_name": "Gran Hotel Cancún",
+    "stars": 5,
+    "rating": 4.2,
+    "city_id": "C03",
+    "city": "Cancún",
+    "address": "Viaducto Quintana Roo 059 972, Cancún",
+    "average_nightly_rate": 5455.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 3340.0,
+        "capacity": 1
+      },
+      {
+        "type": "Junior Suite",
+        "price": 7570.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "gimnasio",
+      "restaurante",
+      "bar",
+      "alberca",
+      "club infantil",
+      "centro de negocios",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H012",
+    "hotel_name": "Gran Hotel Continental",
+    "stars": 2,
+    "rating": 3.4,
+    "city_id": "C03",
+    "city": "Cancún",
+    "address": "Prolongación Sur Zamora 841 Edif. 622 , Depto. 948, Cancún",
+    "average_nightly_rate": 2015.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 990.0,
+        "capacity": 1
+      },
+      {
+        "type": "Queen",
+        "price": 1520.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 2510.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 3040.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "desayuno incluido",
+      "spa",
+      "centro de negocios"
+    ]
+  },
+  {
+    "hotel_id": "H013",
+    "hotel_name": "Resort Patiño",
+    "stars": 5,
+    "rating": 4.4,
+    "city_id": "C03",
+    "city": "Cancún",
+    "address": "Periférico El Salvador 016 Interior 105, Cancún",
+    "average_nightly_rate": 4657.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2940.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 3920.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 5100.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 6670.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "centro de negocios",
+      "restaurante",
+      "desayuno incluido",
+      "estacionamiento",
+      "alberca",
+      "gimnasio",
+      "room service",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H014",
+    "hotel_name": "Hotel Morales",
+    "stars": 3,
+    "rating": 3.5,
+    "city_id": "C03",
+    "city": "Cancún",
+    "address": "Periférico Rolón 475 Interior 177, Cancún",
+    "average_nightly_rate": 2680.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1390.0,
+        "capacity": 1
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3140.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 3510.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "traslado al aeropuerto",
+      "centro de negocios",
+      "lavandería",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H015",
+    "hotel_name": "Gran Hotel Monterrey",
+    "stars": 4,
+    "rating": 4.3,
+    "city_id": "C04",
+    "city": "Monterrey",
+    "address": "Prolongación Paraguay 695 793, Monterrey",
+    "average_nightly_rate": 1900.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1630.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 2170.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "bar",
+      "lavandería"
+    ]
+  },
+  {
+    "hotel_id": "H016",
+    "hotel_name": "Barrios Suites",
+    "stars": 3,
+    "rating": 3.3,
+    "city_id": "C04",
+    "city": "Monterrey",
+    "address": "Calzada Delgadillo 807 370, Monterrey",
+    "average_nightly_rate": 1720.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 1270.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2170.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "lavandería",
+      "room service",
+      "bar",
+      "estacionamiento",
+      "gimnasio",
+      "restaurante"
+    ]
+  },
+  {
+    "hotel_id": "H017",
+    "hotel_name": "Hotel Mirador",
+    "stars": 3,
+    "rating": 3.7,
+    "city_id": "C04",
+    "city": "Monterrey",
+    "address": "Callejón Suecia 646 861, Monterrey",
+    "average_nightly_rate": 1972.5,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 1250.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 1630.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2130.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 2880.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "centro de negocios",
+      "room service",
+      "gimnasio"
+    ]
+  },
+  {
+    "hotel_id": "H018",
+    "hotel_name": "Hotel Olivera",
+    "stars": 2,
+    "rating": 3.1,
+    "city_id": "C05",
+    "city": "Puerto Vallarta",
+    "address": "Corredor Cuba 776 Interior 472, Puerto Vallarta",
+    "average_nightly_rate": 2270.0,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 1810.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2360.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 2640.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "traslado al aeropuerto",
+      "room service",
+      "alberca",
+      "club infantil",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H019",
+    "hotel_name": "Posada Melgar",
+    "stars": 2,
+    "rating": 3.0,
+    "city_id": "C05",
+    "city": "Puerto Vallarta",
+    "address": "Boulevard Norte Cabrera 301 756, Puerto Vallarta",
+    "average_nightly_rate": 1777.5,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 1240.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 1420.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2100.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 2350.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "desayuno incluido",
+      "room service"
+    ]
+  },
+  {
+    "hotel_id": "H020",
+    "hotel_name": "Trejo Suites",
+    "stars": 3,
+    "rating": 3.7,
+    "city_id": "C05",
+    "city": "Puerto Vallarta",
+    "address": "Corredor Cortez 898 Interior 319, Puerto Vallarta",
+    "average_nightly_rate": 3940.0,
+    "room_types": [
+      {
+        "type": "Junior Suite",
+        "price": 3350.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 4530.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "lavandería",
+      "gimnasio",
+      "desayuno incluido",
+      "traslado al aeropuerto",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H021",
+    "hotel_name": "Posada León",
+    "stars": 1,
+    "rating": 2.7,
+    "city_id": "C06",
+    "city": "Los Cabos",
+    "address": "Prolongación Nayarit 821 Edif. 416 , Depto. 210, Los Cabos",
+    "average_nightly_rate": 1520.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 690.0,
+        "capacity": 1
+      },
+      {
+        "type": "Familiar",
+        "price": 1750.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 2120.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "alberca",
+      "pet friendly",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H022",
+    "hotel_name": "Posada Moya",
+    "stars": 5,
+    "rating": 5.0,
+    "city_id": "C06",
+    "city": "Los Cabos",
+    "address": "Periférico Martínez 914 Interior 524, Los Cabos",
+    "average_nightly_rate": 8143.33,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 5250.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 8680.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 10500.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "pet friendly",
+      "club infantil",
+      "bar",
+      "restaurante",
+      "estacionamiento"
+    ]
+  },
+  {
+    "hotel_id": "H023",
+    "hotel_name": "Hotel Hidalgo",
+    "stars": 2,
+    "rating": 3.1,
+    "city_id": "C06",
+    "city": "Los Cabos",
+    "address": "Eje vial Hinojosa 001 Interior 304, Los Cabos",
+    "average_nightly_rate": 1442.5,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 1080.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 1240.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 1400.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 2050.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "gimnasio",
+      "alberca",
+      "spa",
+      "bar",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H024",
+    "hotel_name": "Gran Hotel Los Cabos",
+    "stars": 4,
+    "rating": 4.5,
+    "city_id": "C06",
+    "city": "Los Cabos",
+    "address": "Continuación Veracruz de Ignacio de la Llave 906 Edif. 593 , Depto. 976, Los Cabos",
+    "average_nightly_rate": 4807.5,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 3430.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 3870.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 5070.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 6860.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "gimnasio",
+      "traslado al aeropuerto",
+      "estacionamiento",
+      "desayuno incluido"
+    ]
+  },
+  {
+    "hotel_id": "H025",
+    "hotel_name": "Resort Casares",
+    "stars": 3,
+    "rating": 4.0,
+    "city_id": "C06",
+    "city": "Los Cabos",
+    "address": "Diagonal Nuevo León 060 Interior 454, Los Cabos",
+    "average_nightly_rate": 3513.33,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 2490.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 3640.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 4410.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "estacionamiento"
+    ]
+  },
+  {
+    "hotel_id": "H026",
+    "hotel_name": "Casillas Suites",
+    "stars": 4,
+    "rating": 3.7,
+    "city_id": "C07",
+    "city": "Oaxaca",
+    "address": "Continuación Sur Torres 380 Interior 129, Oaxaca",
+    "average_nightly_rate": 4630.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 3020.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 4470.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 4990.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 6040.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "lavandería",
+      "bar",
+      "traslado al aeropuerto",
+      "spa"
+    ]
+  },
+  {
+    "hotel_id": "H027",
+    "hotel_name": "Gran Hotel Oaxaca",
+    "stars": 4,
+    "rating": 3.9,
+    "city_id": "C07",
+    "city": "Oaxaca",
+    "address": "Calle Solorzano 940 Interior 692, Oaxaca",
+    "average_nightly_rate": 4263.33,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 2560.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 4350.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 5880.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "bar",
+      "room service",
+      "desayuno incluido",
+      "alberca",
+      "spa",
+      "traslado al aeropuerto"
+    ]
+  },
+  {
+    "hotel_id": "H028",
+    "hotel_name": "Gran Hotel Continental",
+    "stars": 4,
+    "rating": 4.1,
+    "city_id": "C07",
+    "city": "Oaxaca",
+    "address": "Diagonal Sur Pérez 322 Edif. 808 , Depto. 864, Oaxaca",
+    "average_nightly_rate": 2287.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1490.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 1990.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 2290.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3380.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "spa"
+    ]
+  },
+  {
+    "hotel_id": "H029",
+    "hotel_name": "Hotel Cordero Inn",
+    "stars": 3,
+    "rating": 3.9,
+    "city_id": "C07",
+    "city": "Oaxaca",
+    "address": "Ampliación Lebrón 764 Edif. 529 , Depto. 128, Oaxaca",
+    "average_nightly_rate": 1515.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1080.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 1440.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 1660.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 1880.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "desayuno incluido",
+      "alberca",
+      "pet friendly",
+      "room service"
+    ]
+  },
+  {
+    "hotel_id": "H030",
+    "hotel_name": "Hotel Archuleta",
+    "stars": 3,
+    "rating": 3.6,
+    "city_id": "C07",
+    "city": "Oaxaca",
+    "address": "Viaducto Puebla 037 038, Oaxaca",
+    "average_nightly_rate": 3010.0,
+    "room_types": [
+      {
+        "type": "Junior Suite",
+        "price": 2560.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 3460.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "club infantil",
+      "gimnasio",
+      "alberca",
+      "pet friendly"
+    ]
+  },
+  {
+    "hotel_id": "H031",
+    "hotel_name": "Gran Hotel Mérida",
+    "stars": 3,
+    "rating": 3.7,
+    "city_id": "C08",
+    "city": "Mérida",
+    "address": "Cerrada Nayarit 355 Interior 778, Mérida",
+    "average_nightly_rate": 2130.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1180.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 1580.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 3630.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "centro de negocios",
+      "restaurante"
+    ]
+  },
+  {
+    "hotel_id": "H032",
+    "hotel_name": "Hotel Boutique Rojo",
+    "stars": 5,
+    "rating": 4.6,
+    "city_id": "C08",
+    "city": "Mérida",
+    "address": "Callejón Serbia 270 Interior 586, Mérida",
+    "average_nightly_rate": 3866.67,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2290.0,
+        "capacity": 1
+      },
+      {
+        "type": "Queen",
+        "price": 3510.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 5800.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "bar",
+      "gimnasio"
+    ]
+  },
+  {
+    "hotel_id": "H033",
+    "hotel_name": "de León Suites",
+    "stars": 1,
+    "rating": 3.1,
+    "city_id": "C08",
+    "city": "Mérida",
+    "address": "Corredor Morelos 108 394, Mérida",
+    "average_nightly_rate": 810.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 450.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 600.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 1380.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "estacionamiento",
+      "pet friendly",
+      "bar"
+    ]
+  },
+  {
+    "hotel_id": "H034",
+    "hotel_name": "Gran Hotel Continental",
+    "stars": 4,
+    "rating": 3.9,
+    "city_id": "C08",
+    "city": "Mérida",
+    "address": "Diagonal Sur Sauceda 126 584, Mérida",
+    "average_nightly_rate": 2652.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1450.0,
+        "capacity": 1
+      },
+      {
+        "type": "Queen",
+        "price": 2220.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3280.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 3660.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "bar",
+      "club infantil",
+      "pet friendly",
+      "estacionamiento"
+    ]
+  },
+  {
+    "hotel_id": "H035",
+    "hotel_name": "Hotel Marín",
+    "stars": 4,
+    "rating": 3.9,
+    "city_id": "C09",
+    "city": "Tijuana",
+    "address": "Callejón Guyana 845 Interior 263, Tijuana",
+    "average_nightly_rate": 3180.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 2640.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 2990.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3910.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "pet friendly",
+      "estacionamiento",
+      "spa",
+      "club infantil",
+      "restaurante"
+    ]
+  },
+  {
+    "hotel_id": "H036",
+    "hotel_name": "Posada Aguirre",
+    "stars": 5,
+    "rating": 4.6,
+    "city_id": "C09",
+    "city": "Tijuana",
+    "address": "Corredor Sur Sevilla 258 220, Tijuana",
+    "average_nightly_rate": 4365.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2520.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 3360.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 3860.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 7720.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "pet friendly",
+      "centro de negocios",
+      "alberca",
+      "lavandería",
+      "bar",
+      "traslado al aeropuerto"
+    ]
+  },
+  {
+    "hotel_id": "H037",
+    "hotel_name": "Hotel Carrión Inn",
+    "stars": 3,
+    "rating": 3.6,
+    "city_id": "C09",
+    "city": "Tijuana",
+    "address": "Avenida San Luis Potosí 382 Interior 993, Tijuana",
+    "average_nightly_rate": 2276.67,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 1610.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 2360.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 2860.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "club infantil",
+      "bar",
+      "lavandería",
+      "desayuno incluido",
+      "pet friendly"
+    ]
+  },
+  {
+    "hotel_id": "H038",
+    "hotel_name": "Gran Hotel Continental",
+    "stars": 3,
+    "rating": 3.4,
+    "city_id": "C09",
+    "city": "Tijuana",
+    "address": "Peatonal Chiapas 164 Edif. 941 , Depto. 577, Tijuana",
+    "average_nightly_rate": 2066.67,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1070.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 1850.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 3280.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "desayuno incluido",
+      "pet friendly",
+      "estacionamiento",
+      "traslado al aeropuerto",
+      "club infantil",
+      "lavandería"
+    ]
+  },
+  {
+    "hotel_id": "H039",
+    "hotel_name": "Posada Casárez",
+    "stars": 3,
+    "rating": 3.4,
+    "city_id": "C10",
+    "city": "Tuxtla Gutiérrez",
+    "address": "Pasaje Quintana Roo 117 443, Tuxtla Gutiérrez",
+    "average_nightly_rate": 1882.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1230.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 1640.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 1880.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2780.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "spa"
+    ]
+  },
+  {
+    "hotel_id": "H040",
+    "hotel_name": "Gran Hotel Tuxtla Gutiérrez",
+    "stars": 4,
+    "rating": 3.8,
+    "city_id": "C10",
+    "city": "Tuxtla Gutiérrez",
+    "address": "Periférico Norte Medrano 765 Edif. 237 , Depto. 355, Tuxtla Gutiérrez",
+    "average_nightly_rate": 3695.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1670.0,
+        "capacity": 1
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3780.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 4220.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 5110.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "gimnasio",
+      "alberca",
+      "bar",
+      "spa"
+    ]
+  },
+  {
+    "hotel_id": "H041",
+    "hotel_name": "Hotel Plaza Central",
+    "stars": 5,
+    "rating": 4.9,
+    "city_id": "C10",
+    "city": "Tuxtla Gutiérrez",
+    "address": "Calle México 926 Edif. 451 , Depto. 547, Tuxtla Gutiérrez",
+    "average_nightly_rate": 6167.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2960.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 5130.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 7500.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 9080.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "restaurante",
+      "traslado al aeropuerto",
+      "desayuno incluido"
+    ]
+  },
+  {
+    "hotel_id": "H042",
+    "hotel_name": "Posada Irizarry",
+    "stars": 5,
+    "rating": 4.3,
+    "city_id": "C10",
+    "city": "Tuxtla Gutiérrez",
+    "address": "Cerrada Querétaro 814 497, Tuxtla Gutiérrez",
+    "average_nightly_rate": 3716.67,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2740.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 3660.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 4750.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "gimnasio",
+      "estacionamiento",
+      "centro de negocios",
+      "traslado al aeropuerto"
+    ]
+  },
+  {
+    "hotel_id": "H043",
+    "hotel_name": "Hotel Pacheco",
+    "stars": 3,
+    "rating": 4.0,
+    "city_id": "C10",
+    "city": "Tuxtla Gutiérrez",
+    "address": "Privada Mendoza 651 Edif. 788 , Depto. 365, Tuxtla Gutiérrez",
+    "average_nightly_rate": 2295.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 1410.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 1840.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 2680.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 3250.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "estacionamiento",
+      "alberca"
+    ]
+  },
+  {
+    "hotel_id": "H044",
+    "hotel_name": "Hotel Boutique Menéndez",
+    "stars": 2,
+    "rating": 2.9,
+    "city_id": "C11",
+    "city": "Huatulco",
+    "address": "Callejón Sur Jaramillo 425 Edif. 996 , Depto. 775, Huatulco",
+    "average_nightly_rate": 1300.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 1210.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 1390.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "lavandería",
+      "pet friendly",
+      "estacionamiento",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H045",
+    "hotel_name": "Posada Alcala",
+    "stars": 3,
+    "rating": 3.4,
+    "city_id": "C11",
+    "city": "Huatulco",
+    "address": "Viaducto Cabo Verde 450 Edif. 378 , Depto. 495, Huatulco",
+    "average_nightly_rate": 2740.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1350.0,
+        "capacity": 1
+      },
+      {
+        "type": "Suite",
+        "price": 4130.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "centro de negocios",
+      "alberca",
+      "estacionamiento",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H046",
+    "hotel_name": "Gran Hotel Huatulco",
+    "stars": 3,
+    "rating": 3.6,
+    "city_id": "C11",
+    "city": "Huatulco",
+    "address": "Boulevard Cortés 373 Interior 924, Huatulco",
+    "average_nightly_rate": 2360.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1430.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 1910.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 2480.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 3620.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "gimnasio",
+      "pet friendly",
+      "centro de negocios",
+      "spa",
+      "estacionamiento",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H047",
+    "hotel_name": "Posada Bravo",
+    "stars": 4,
+    "rating": 4.7,
+    "city_id": "C11",
+    "city": "Huatulco",
+    "address": "Boulevard Argelia 602 Interior 883, Huatulco",
+    "average_nightly_rate": 3215.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 3020.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 3410.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "centro de negocios",
+      "club infantil",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H048",
+    "hotel_name": "Hotel Rodríguez",
+    "stars": 5,
+    "rating": 5.0,
+    "city_id": "C11",
+    "city": "Huatulco",
+    "address": "Corredor Puebla 747 Edif. 540 , Depto. 720, Huatulco",
+    "average_nightly_rate": 8073.33,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 5440.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 6260.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 12520.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "centro de negocios",
+      "desayuno incluido",
+      "estacionamiento",
+      "gimnasio",
+      "lavandería",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H049",
+    "hotel_name": "Hotel Rosales",
+    "stars": 5,
+    "rating": 4.2,
+    "city_id": "C11",
+    "city": "Huatulco",
+    "address": "Pasaje Hidalgo 486 Interior 439, Huatulco",
+    "average_nightly_rate": 6405.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 4830.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 7980.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "bar",
+      "alberca",
+      "restaurante",
+      "room service",
+      "estacionamiento",
+      "traslado al aeropuerto",
+      "pet friendly",
+      "club infantil"
+    ]
+  },
+  {
+    "hotel_id": "H050",
+    "hotel_name": "Hotel Ayala",
+    "stars": 3,
+    "rating": 3.3,
+    "city_id": "C12",
+    "city": "Nueva York",
+    "address": "Viaducto Saucedo 847 Edif. 918 , Depto. 895, Nueva York",
+    "average_nightly_rate": 3462.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1940.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 2590.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 4400.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 4920.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "desayuno incluido",
+      "centro de negocios",
+      "room service"
+    ]
+  },
+  {
+    "hotel_id": "H051",
+    "hotel_name": "Hotel Mirador",
+    "stars": 3,
+    "rating": 3.8,
+    "city_id": "C12",
+    "city": "Nueva York",
+    "address": "Corredor Guerrero 824 886, Nueva York",
+    "average_nightly_rate": 4380.0,
+    "room_types": [
+      {
+        "type": "Junior Suite",
+        "price": 3790.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 4230.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 5120.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "desayuno incluido",
+      "room service",
+      "centro de negocios"
+    ]
+  },
+  {
+    "hotel_id": "H052",
+    "hotel_name": "Hotel Boutique Caraballo",
+    "stars": 3,
+    "rating": 3.8,
+    "city_id": "C12",
+    "city": "Nueva York",
+    "address": "Pasaje Guajardo 688 283, Nueva York",
+    "average_nightly_rate": 5135.0,
+    "room_types": [
+      {
+        "type": "Familiar",
+        "price": 4650.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 5620.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "spa",
+      "traslado al aeropuerto",
+      "estacionamiento"
+    ]
+  },
+  {
+    "hotel_id": "H053",
+    "hotel_name": "Hotel Mirador",
+    "stars": 5,
+    "rating": 4.6,
+    "city_id": "C13",
+    "city": "Los Ángeles",
+    "address": "Privada Tailandia 568 Interior 983, Los Ángeles",
+    "average_nightly_rate": 11487.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 6100.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 10570.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 13830.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 15450.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "desayuno incluido",
+      "centro de negocios",
+      "club infantil",
+      "lavandería",
+      "restaurante",
+      "gimnasio",
+      "bar",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H054",
+    "hotel_name": "Hotel Zepeda",
+    "stars": 4,
+    "rating": 4.2,
+    "city_id": "C13",
+    "city": "Los Ángeles",
+    "address": "Calle Sudán del Sur 004 Edif. 422 , Depto. 485, Los Ángeles",
+    "average_nightly_rate": 4960.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 4310.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 5610.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "estacionamiento",
+      "lavandería",
+      "restaurante",
+      "desayuno incluido",
+      "alberca",
+      "traslado al aeropuerto"
+    ]
+  },
+  {
+    "hotel_id": "H055",
+    "hotel_name": "Gran Hotel Continental",
+    "stars": 3,
+    "rating": 3.8,
+    "city_id": "C13",
+    "city": "Los Ángeles",
+    "address": "Callejón Tonga 226 978, Los Ángeles",
+    "average_nightly_rate": 5675.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 3440.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 7910.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "estacionamiento",
+      "gimnasio",
+      "lavandería",
+      "bar",
+      "centro de negocios",
+      "club infantil"
+    ]
+  },
+  {
+    "hotel_id": "H056",
+    "hotel_name": "Hotel Boutique Anaya",
+    "stars": 2,
+    "rating": 3.0,
+    "city_id": "C13",
+    "city": "Los Ángeles",
+    "address": "Periférico Kirguistán 176 Edif. 252 , Depto. 807, Los Ángeles",
+    "average_nightly_rate": 4295.0,
+    "room_types": [
+      {
+        "type": "Junior Suite",
+        "price": 3650.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 4940.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "estacionamiento",
+      "room service",
+      "spa",
+      "pet friendly",
+      "traslado al aeropuerto",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H057",
+    "hotel_name": "Hotel Boutique Aguilar",
+    "stars": 3,
+    "rating": 3.5,
+    "city_id": "C13",
+    "city": "Los Ángeles",
+    "address": "Corredor Villa 450 Edif. 283 , Depto. 166, Los Ángeles",
+    "average_nightly_rate": 3815.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 2650.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 3050.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 3450.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 6110.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "restaurante",
+      "desayuno incluido",
+      "estacionamiento",
+      "centro de negocios",
+      "alberca",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H058",
+    "hotel_name": "Hotel Plaza Central",
+    "stars": 3,
+    "rating": 3.4,
+    "city_id": "C14",
+    "city": "Miami",
+    "address": "Cerrada Suecia 352 Interior 866, Miami",
+    "average_nightly_rate": 4340.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 3300.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 3730.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 4880.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 5450.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "pet friendly",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H059",
+    "hotel_name": "Rico Suites",
+    "stars": 1,
+    "rating": 2.9,
+    "city_id": "C14",
+    "city": "Miami",
+    "address": "Circunvalación Seychelles 789 Edif. 713 , Depto. 311, Miami",
+    "average_nightly_rate": 2270.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 1480.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 1700.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2510.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 3390.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "centro de negocios",
+      "estacionamiento"
+    ]
+  },
+  {
+    "hotel_id": "H060",
+    "hotel_name": "Posada Moreno",
+    "stars": 3,
+    "rating": 4.2,
+    "city_id": "C14",
+    "city": "Miami",
+    "address": "Callejón Figueroa 636 Edif. 082 , Depto. 445, Miami",
+    "average_nightly_rate": 4377.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2210.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 2940.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 5590.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 6770.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "lavandería",
+      "estacionamiento",
+      "bar",
+      "desayuno incluido",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H061",
+    "hotel_name": "Gran Hotel Continental",
+    "stars": 4,
+    "rating": 4.7,
+    "city_id": "C14",
+    "city": "Miami",
+    "address": "Periférico Norte Laboy 721 Interior 283, Miami",
+    "average_nightly_rate": 8610.0,
+    "room_types": [
+      {
+        "type": "Junior Suite",
+        "price": 8130.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 9090.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "desayuno incluido"
+    ]
+  },
+  {
+    "hotel_id": "H062",
+    "hotel_name": "Resort Muñoz",
+    "stars": 1,
+    "rating": 2.4,
+    "city_id": "C14",
+    "city": "Miami",
+    "address": "Retorno Sur Valencia 417 Interior 758, Miami",
+    "average_nightly_rate": 1145.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 840.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 1450.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "alberca",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H063",
+    "hotel_name": "Sotelo Suites",
+    "stars": 4,
+    "rating": 4.2,
+    "city_id": "C14",
+    "city": "Miami",
+    "address": "Circunvalación Baja California Sur 901 879, Miami",
+    "average_nightly_rate": 4445.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 3510.0,
+        "capacity": 1
+      },
+      {
+        "type": "Queen",
+        "price": 5380.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "desayuno incluido",
+      "spa",
+      "lavandería",
+      "estacionamiento",
+      "traslado al aeropuerto"
+    ]
+  },
+  {
+    "hotel_id": "H064",
+    "hotel_name": "Hotel Boutique Cardona",
+    "stars": 5,
+    "rating": 4.2,
+    "city_id": "C15",
+    "city": "Chicago",
+    "address": "Retorno Norte Toledo 252 016, Chicago",
+    "average_nightly_rate": 7880.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 7400.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 8360.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "alberca",
+      "pet friendly"
+    ]
+  },
+  {
+    "hotel_id": "H065",
+    "hotel_name": "Caballero Suites",
+    "stars": 1,
+    "rating": 2.4,
+    "city_id": "C15",
+    "city": "Chicago",
+    "address": "Ampliación Baja California Sur 198 Edif. 152 , Depto. 473, Chicago",
+    "average_nightly_rate": 1955.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 1300.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 2610.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "centro de negocios",
+      "spa"
+    ]
+  },
+  {
+    "hotel_id": "H066",
+    "hotel_name": "Hotel Boutique Medina",
+    "stars": 1,
+    "rating": 2.5,
+    "city_id": "C15",
+    "city": "Chicago",
+    "address": "Diagonal Filipinas 560 Edif. 739 , Depto. 273, Chicago",
+    "average_nightly_rate": 1163.33,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 660.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 1150.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 1680.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "lavandería"
+    ]
+  },
+  {
+    "hotel_id": "H067",
+    "hotel_name": "Carrera Suites",
+    "stars": 5,
+    "rating": 4.9,
+    "city_id": "C16",
+    "city": "San Francisco",
+    "address": "Peatonal Sur Samaniego 608 724, San Francisco",
+    "average_nightly_rate": 10045.0,
+    "room_types": [
+      {
+        "type": "Junior Suite",
+        "price": 9490.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 10600.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "lavandería",
+      "gimnasio"
+    ]
+  },
+  {
+    "hotel_id": "H068",
+    "hotel_name": "Hotel Boutique Guajardo",
+    "stars": 5,
+    "rating": 5.0,
+    "city_id": "C16",
+    "city": "San Francisco",
+    "address": "Eje vial Baja California 982 Interior 819, San Francisco",
+    "average_nightly_rate": 8480.0,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 6240.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 8160.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 11040.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "gimnasio",
+      "club infantil",
+      "pet friendly",
+      "lavandería",
+      "spa",
+      "alberca",
+      "room service"
+    ]
+  },
+  {
+    "hotel_id": "H069",
+    "hotel_name": "Hotel Negrete",
+    "stars": 2,
+    "rating": 3.6,
+    "city_id": "C16",
+    "city": "San Francisco",
+    "address": "Privada de la Rosa 611 Interior 660, San Francisco",
+    "average_nightly_rate": 2390.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1240.0,
+        "capacity": 1
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2800.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 3130.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "room service",
+      "traslado al aeropuerto",
+      "lavandería",
+      "gimnasio"
+    ]
+  },
+  {
+    "hotel_id": "H070",
+    "hotel_name": "Gran Hotel San Francisco",
+    "stars": 5,
+    "rating": 4.2,
+    "city_id": "C16",
+    "city": "San Francisco",
+    "address": "Circuito de la O 451 Edif. 420 , Depto. 381, San Francisco",
+    "average_nightly_rate": 7206.67,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 3730.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 6460.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 11430.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "lavandería",
+      "estacionamiento",
+      "traslado al aeropuerto",
+      "pet friendly"
+    ]
+  },
+  {
+    "hotel_id": "H071",
+    "hotel_name": "Hotel Plaza Central",
+    "stars": 5,
+    "rating": 4.3,
+    "city_id": "C17",
+    "city": "Madrid",
+    "address": "Pasaje Baja California Sur 704 121, Madrid",
+    "average_nightly_rate": 8956.67,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 6590.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 8620.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 11660.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "club infantil",
+      "restaurante"
+    ]
+  },
+  {
+    "hotel_id": "H072",
+    "hotel_name": "Leiva Suites",
+    "stars": 4,
+    "rating": 4.2,
+    "city_id": "C17",
+    "city": "Madrid",
+    "address": "Circunvalación Armas 418 Interior 288, Madrid",
+    "average_nightly_rate": 5393.33,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 3110.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 5910.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 7160.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "estacionamiento",
+      "spa",
+      "bar",
+      "centro de negocios",
+      "gimnasio"
+    ]
+  },
+  {
+    "hotel_id": "H073",
+    "hotel_name": "Hotel Vergara Inn",
+    "stars": 2,
+    "rating": 3.0,
+    "city_id": "C17",
+    "city": "Madrid",
+    "address": "Andador Norte Gil 671 Edif. 300 , Depto. 668, Madrid",
+    "average_nightly_rate": 1900.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1160.0,
+        "capacity": 1
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2640.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "pet friendly",
+      "lavandería",
+      "estacionamiento"
+    ]
+  },
+  {
+    "hotel_id": "H074",
+    "hotel_name": "Posada Burgos",
+    "stars": 2,
+    "rating": 2.8,
+    "city_id": "C17",
+    "city": "Madrid",
+    "address": "Callejón Fiji 838 564, Madrid",
+    "average_nightly_rate": 1635.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 1210.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2060.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "pet friendly",
+      "desayuno incluido",
+      "centro de negocios",
+      "club infantil",
+      "room service"
+    ]
+  },
+  {
+    "hotel_id": "H075",
+    "hotel_name": "Hotel de la Garza",
+    "stars": 1,
+    "rating": 2.7,
+    "city_id": "C17",
+    "city": "Madrid",
+    "address": "Ampliación Montañez 298 372, Madrid",
+    "average_nightly_rate": 1685.0,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 1220.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 1590.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 1780.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 2150.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "estacionamiento",
+      "alberca"
+    ]
+  },
+  {
+    "hotel_id": "H076",
+    "hotel_name": "Hotel Medrano",
+    "stars": 3,
+    "rating": 3.8,
+    "city_id": "C17",
+    "city": "Madrid",
+    "address": "Privada Sur Chávez 617 695, Madrid",
+    "average_nightly_rate": 3465.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 2390.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 4540.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "gimnasio",
+      "bar"
+    ]
+  },
+  {
+    "hotel_id": "H077",
+    "hotel_name": "Resort Sepúlveda",
+    "stars": 4,
+    "rating": 3.8,
+    "city_id": "C18",
+    "city": "Barcelona",
+    "address": "Prolongación Alonso 431 Edif. 634 , Depto. 999, Barcelona",
+    "average_nightly_rate": 7835.0,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 5660.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 10010.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "desayuno incluido",
+      "centro de negocios",
+      "traslado al aeropuerto",
+      "gimnasio",
+      "alberca",
+      "bar",
+      "room service",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H078",
+    "hotel_name": "Hotel Boutique Duarte",
+    "stars": 4,
+    "rating": 4.4,
+    "city_id": "C18",
+    "city": "Barcelona",
+    "address": "Ampliación Monroy 279 Edif. 137 , Depto. 298, Barcelona",
+    "average_nightly_rate": 3270.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2800.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 3740.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "traslado al aeropuerto",
+      "bar"
+    ]
+  },
+  {
+    "hotel_id": "H079",
+    "hotel_name": "Romo Suites",
+    "stars": 3,
+    "rating": 4.0,
+    "city_id": "C18",
+    "city": "Barcelona",
+    "address": "Calle Acuña 842 Edif. 640 , Depto. 794, Barcelona",
+    "average_nightly_rate": 3145.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 2950.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 3340.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "lavandería",
+      "desayuno incluido",
+      "alberca",
+      "spa"
+    ]
+  },
+  {
+    "hotel_id": "H080",
+    "hotel_name": "Resort Corona",
+    "stars": 2,
+    "rating": 3.7,
+    "city_id": "C18",
+    "city": "Barcelona",
+    "address": "Pasaje Villagómez 135 716, Barcelona",
+    "average_nightly_rate": 2405.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 2090.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 2720.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "pet friendly",
+      "restaurante",
+      "lavandería",
+      "club infantil",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H081",
+    "hotel_name": "Resort Lara",
+    "stars": 3,
+    "rating": 4.2,
+    "city_id": "C18",
+    "city": "Barcelona",
+    "address": "Circunvalación Norte Ramírez 967 Edif. 452 , Depto. 198, Barcelona",
+    "average_nightly_rate": 4583.33,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 3070.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 4540.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 6140.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "traslado al aeropuerto",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H082",
+    "hotel_name": "Posada Angulo",
+    "stars": 1,
+    "rating": 2.5,
+    "city_id": "C18",
+    "city": "Barcelona",
+    "address": "Circunvalación Tuvalu 352 Interior 136, Barcelona",
+    "average_nightly_rate": 1125.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 820.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 1430.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "centro de negocios"
+    ]
+  },
+  {
+    "hotel_id": "H083",
+    "hotel_name": "Posada Cazares",
+    "stars": 1,
+    "rating": 2.9,
+    "city_id": "C19",
+    "city": "París",
+    "address": "Calzada Norte Torres 645 Edif. 732 , Depto. 840, París",
+    "average_nightly_rate": 1570.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 1180.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 1960.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "estacionamiento"
+    ]
+  },
+  {
+    "hotel_id": "H084",
+    "hotel_name": "Posada Estévez",
+    "stars": 2,
+    "rating": 3.2,
+    "city_id": "C19",
+    "city": "París",
+    "address": "Eje vial Suriname 276 Edif. 709 , Depto. 409, París",
+    "average_nightly_rate": 1767.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1150.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 1540.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 1770.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2610.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "lavandería",
+      "spa",
+      "traslado al aeropuerto"
+    ]
+  },
+  {
+    "hotel_id": "H085",
+    "hotel_name": "Posada Serrano",
+    "stars": 4,
+    "rating": 4.6,
+    "city_id": "C19",
+    "city": "París",
+    "address": "Eje vial México 884 Edif. 985 , Depto. 568, París",
+    "average_nightly_rate": 4987.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2800.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 3730.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 6340.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 7080.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "pet friendly",
+      "traslado al aeropuerto"
+    ]
+  },
+  {
+    "hotel_id": "H086",
+    "hotel_name": "Hotel Boutique Garay",
+    "stars": 4,
+    "rating": 4.6,
+    "city_id": "C19",
+    "city": "París",
+    "address": "Periférico Norte Ontiveros 538 Edif. 965 , Depto. 013, París",
+    "average_nightly_rate": 5815.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2790.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 4840.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 7070.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 8560.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "pet friendly",
+      "desayuno incluido",
+      "room service",
+      "estacionamiento"
+    ]
+  },
+  {
+    "hotel_id": "H087",
+    "hotel_name": "Gran Hotel París",
+    "stars": 3,
+    "rating": 3.5,
+    "city_id": "C19",
+    "city": "París",
+    "address": "Retorno Norte Rojas 683 508, París",
+    "average_nightly_rate": 3090.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 2290.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 2630.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 4350.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "lavandería",
+      "restaurante",
+      "bar"
+    ]
+  },
+  {
+    "hotel_id": "H088",
+    "hotel_name": "Gran Hotel Roma",
+    "stars": 4,
+    "rating": 3.9,
+    "city_id": "C20",
+    "city": "Roma",
+    "address": "Calzada Otero 795 816, Roma",
+    "average_nightly_rate": 6215.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 4300.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 4860.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 7100.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 8600.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "bar",
+      "desayuno incluido",
+      "estacionamiento",
+      "restaurante",
+      "alberca"
+    ]
+  },
+  {
+    "hotel_id": "H089",
+    "hotel_name": "Hotel Gollum",
+    "stars": 3,
+    "rating": 3.3,
+    "city_id": "C20",
+    "city": "Roma",
+    "address": "Ampliación Chiapas 527 611, Roma",
+    "average_nightly_rate": 2723.33,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1700.0,
+        "capacity": 1
+      },
+      {
+        "type": "Queen",
+        "price": 2610.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3860.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "restaurante",
+      "desayuno incluido",
+      "club infantil",
+      "bar"
+    ]
+  },
+  {
+    "hotel_id": "H090",
+    "hotel_name": "Espino Suites",
+    "stars": 3,
+    "rating": 3.9,
+    "city_id": "C20",
+    "city": "Roma",
+    "address": "Retorno Guerrero 153 277, Roma",
+    "average_nightly_rate": 2880.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 1950.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 2540.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3320.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 3710.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "traslado al aeropuerto",
+      "restaurante",
+      "pet friendly",
+      "alberca",
+      "desayuno incluido"
+    ]
+  },
+  {
+    "hotel_id": "H091",
+    "hotel_name": "Hotel Boutique Camacho",
+    "stars": 3,
+    "rating": 3.5,
+    "city_id": "C21",
+    "city": "Londres",
+    "address": "Avenida Antigua y Barbuda 761 Edif. 770 , Depto. 775, Londres",
+    "average_nightly_rate": 3233.33,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1800.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 2390.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 5510.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "gimnasio",
+      "desayuno incluido",
+      "room service",
+      "bar",
+      "traslado al aeropuerto"
+    ]
+  },
+  {
+    "hotel_id": "H092",
+    "hotel_name": "Hotel Plaza Central",
+    "stars": 5,
+    "rating": 4.7,
+    "city_id": "C21",
+    "city": "Londres",
+    "address": "Callejón Norte Barrientos 883 Interior 615, Londres",
+    "average_nightly_rate": 6677.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 3930.0,
+        "capacity": 1
+      },
+      {
+        "type": "Queen",
+        "price": 6020.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 6810.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 9950.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "bar",
+      "room service",
+      "alberca",
+      "pet friendly",
+      "estacionamiento"
+    ]
+  },
+  {
+    "hotel_id": "H093",
+    "hotel_name": "de la Garza Suites",
+    "stars": 3,
+    "rating": 3.8,
+    "city_id": "C21",
+    "city": "Londres",
+    "address": "Retorno San Marino 461 Interior 351, Londres",
+    "average_nightly_rate": 2725.0,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 2360.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3090.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "lavandería",
+      "gimnasio",
+      "desayuno incluido"
+    ]
+  },
+  {
+    "hotel_id": "H094",
+    "hotel_name": "Hotel Boutique Partida",
+    "stars": 4,
+    "rating": 4.1,
+    "city_id": "C21",
+    "city": "Londres",
+    "address": "Continuación Tamaulipas 943 Edif. 982 , Depto. 864, Londres",
+    "average_nightly_rate": 7285.0,
+    "room_types": [
+      {
+        "type": "Familiar",
+        "price": 6590.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 7980.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "restaurante",
+      "alberca",
+      "pet friendly",
+      "desayuno incluido",
+      "club infantil",
+      "lavandería"
+    ]
+  },
+  {
+    "hotel_id": "H095",
+    "hotel_name": "Hotel Mirador",
+    "stars": 1,
+    "rating": 3.3,
+    "city_id": "C21",
+    "city": "Londres",
+    "address": "Circunvalación Norte Hurtado 972 584, Londres",
+    "average_nightly_rate": 1450.0,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 1050.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 1850.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "centro de negocios"
+    ]
+  },
+  {
+    "hotel_id": "H096",
+    "hotel_name": "Jaimes Suites",
+    "stars": 3,
+    "rating": 3.5,
+    "city_id": "C21",
+    "city": "Londres",
+    "address": "Retorno Gurule 399 551, Londres",
+    "average_nightly_rate": 3612.5,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 2510.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 2890.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 3270.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 5780.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "gimnasio",
+      "desayuno incluido",
+      "bar",
+      "lavandería",
+      "estacionamiento",
+      "traslado al aeropuerto"
+    ]
+  },
+  {
+    "hotel_id": "H097",
+    "hotel_name": "Hotel Boutique Miramontes",
+    "stars": 4,
+    "rating": 3.9,
+    "city_id": "C22",
+    "city": "Lisboa",
+    "address": "Retorno Norte Ocampo 156 Edif. 795 , Depto. 965, Lisboa",
+    "average_nightly_rate": 5243.33,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 3880.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 4470.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 7380.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "alberca",
+      "bar",
+      "restaurante",
+      "club infantil",
+      "traslado al aeropuerto",
+      "estacionamiento"
+    ]
+  },
+  {
+    "hotel_id": "H098",
+    "hotel_name": "Posada Alcaraz",
+    "stars": 3,
+    "rating": 3.7,
+    "city_id": "C22",
+    "city": "Lisboa",
+    "address": "Corredor Norte Rosado 567 090, Lisboa",
+    "average_nightly_rate": 4140.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 2760.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 5520.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "restaurante",
+      "centro de negocios",
+      "club infantil",
+      "bar"
+    ]
+  },
+  {
+    "hotel_id": "H099",
+    "hotel_name": "Hotel Lozano",
+    "stars": 4,
+    "rating": 4.4,
+    "city_id": "C22",
+    "city": "Lisboa",
+    "address": "Continuación Preciado 644 Interior 033, Lisboa",
+    "average_nightly_rate": 4912.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2560.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 3420.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 5810.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 7860.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "gimnasio",
+      "bar"
+    ]
+  },
+  {
+    "hotel_id": "H100",
+    "hotel_name": "Baeza Suites",
+    "stars": 4,
+    "rating": 3.9,
+    "city_id": "C22",
+    "city": "Lisboa",
+    "address": "Callejón Azerbaiyán 598 Edif. 719 , Depto. 889, Lisboa",
+    "average_nightly_rate": 4030.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2950.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 5110.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "traslado al aeropuerto",
+      "spa",
+      "alberca"
+    ]
+  },
+  {
+    "hotel_id": "H101",
+    "hotel_name": "Hotel Boutique Ayala",
+    "stars": 4,
+    "rating": 4.2,
+    "city_id": "C22",
+    "city": "Lisboa",
+    "address": "Boulevard Maldivas 111 196, Lisboa",
+    "average_nightly_rate": 3492.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2180.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 2910.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 3350.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 5530.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "gimnasio",
+      "desayuno incluido"
+    ]
+  },
+  {
+    "hotel_id": "H102",
+    "hotel_name": "Posada Arce",
+    "stars": 2,
+    "rating": 3.7,
+    "city_id": "C22",
+    "city": "Lisboa",
+    "address": "Privada Sur Llamas 587 Interior 306, Lisboa",
+    "average_nightly_rate": 1712.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1040.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 1380.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 1800.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 2630.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "estacionamiento",
+      "room service",
+      "gimnasio",
+      "bar"
+    ]
+  },
+  {
+    "hotel_id": "H103",
+    "hotel_name": "Posada Marrero",
+    "stars": 4,
+    "rating": 4.5,
+    "city_id": "C23",
+    "city": "Ámsterdam",
+    "address": "Viaducto Guanajuato 601 Edif. 796 , Depto. 772, Ámsterdam",
+    "average_nightly_rate": 3010.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2380.0,
+        "capacity": 1
+      },
+      {
+        "type": "Queen",
+        "price": 3640.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "estacionamiento",
+      "bar",
+      "desayuno incluido"
+    ]
+  },
+  {
+    "hotel_id": "H104",
+    "hotel_name": "Gran Hotel Continental",
+    "stars": 4,
+    "rating": 4.0,
+    "city_id": "C23",
+    "city": "Ámsterdam",
+    "address": "Calle Posada 478 923, Ámsterdam",
+    "average_nightly_rate": 4480.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2650.0,
+        "capacity": 1
+      },
+      {
+        "type": "Queen",
+        "price": 4070.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 6720.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "restaurante",
+      "centro de negocios"
+    ]
+  },
+  {
+    "hotel_id": "H105",
+    "hotel_name": "Posada Medina",
+    "stars": 4,
+    "rating": 3.7,
+    "city_id": "C23",
+    "city": "Ámsterdam",
+    "address": "Ampliación Chiapas 761 561, Ámsterdam",
+    "average_nightly_rate": 3000.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2570.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 3430.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "room service",
+      "bar"
+    ]
+  },
+  {
+    "hotel_id": "H106",
+    "hotel_name": "Hotel Boutique Alarcón",
+    "stars": 4,
+    "rating": 3.8,
+    "city_id": "C24",
+    "city": "Bogotá",
+    "address": "Circuito Urías 354 148, Bogotá",
+    "average_nightly_rate": 2900.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 2340.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3460.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "lavandería",
+      "pet friendly",
+      "club infantil",
+      "bar",
+      "alberca",
+      "desayuno incluido",
+      "restaurante"
+    ]
+  },
+  {
+    "hotel_id": "H107",
+    "hotel_name": "Hotel Valenzuela Inn",
+    "stars": 4,
+    "rating": 4.7,
+    "city_id": "C24",
+    "city": "Bogotá",
+    "address": "Cerrada Rivera 522 Edif. 238 , Depto. 416, Bogotá",
+    "average_nightly_rate": 3653.33,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 2650.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 3000.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 5310.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "alberca"
+    ]
+  },
+  {
+    "hotel_id": "H108",
+    "hotel_name": "Hotel Heredia Inn",
+    "stars": 5,
+    "rating": 4.5,
+    "city_id": "C24",
+    "city": "Bogotá",
+    "address": "Calzada Hidalgo 571 929, Bogotá",
+    "average_nightly_rate": 5082.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 2560.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 3420.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 6490.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 7860.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "centro de negocios",
+      "gimnasio"
+    ]
+  },
+  {
+    "hotel_id": "H109",
+    "hotel_name": "Hotel Mirador",
+    "stars": 5,
+    "rating": 4.9,
+    "city_id": "C25",
+    "city": "Cartagena",
+    "address": "Cerrada Nayarit 042 Interior 476, Cartagena",
+    "average_nightly_rate": 7780.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 3510.0,
+        "capacity": 1
+      },
+      {
+        "type": "Junior Suite",
+        "price": 7960.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 8890.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 10760.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "lavandería",
+      "room service",
+      "spa"
+    ]
+  },
+  {
+    "hotel_id": "H110",
+    "hotel_name": "Resort Candelaria",
+    "stars": 2,
+    "rating": 3.1,
+    "city_id": "C25",
+    "city": "Cartagena",
+    "address": "Boulevard Morelos 617 Edif. 544 , Depto. 201, Cartagena",
+    "average_nightly_rate": 1762.5,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 1270.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 1670.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 1860.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 2250.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "bar",
+      "traslado al aeropuerto",
+      "room service"
+    ]
+  },
+  {
+    "hotel_id": "H111",
+    "hotel_name": "Posada Lovato",
+    "stars": 3,
+    "rating": 4.0,
+    "city_id": "C25",
+    "city": "Cartagena",
+    "address": "Calzada Fierro 005 Edif. 305 , Depto. 147, Cartagena",
+    "average_nightly_rate": 2625.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1430.0,
+        "capacity": 1
+      },
+      {
+        "type": "Queen",
+        "price": 2200.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3240.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 3630.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "traslado al aeropuerto",
+      "desayuno incluido",
+      "bar",
+      "room service",
+      "club infantil",
+      "lavandería"
+    ]
+  },
+  {
+    "hotel_id": "H112",
+    "hotel_name": "Gran Hotel Lima",
+    "stars": 4,
+    "rating": 4.1,
+    "city_id": "C26",
+    "city": "Lima",
+    "address": "Privada México 597 760, Lima",
+    "average_nightly_rate": 2336.67,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1400.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 2430.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3180.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "estacionamiento",
+      "desayuno incluido",
+      "room service",
+      "bar",
+      "alberca",
+      "restaurante"
+    ]
+  },
+  {
+    "hotel_id": "H113",
+    "hotel_name": "Hotel Boutique Monroy",
+    "stars": 5,
+    "rating": 4.2,
+    "city_id": "C26",
+    "city": "Lima",
+    "address": "Privada Gambia 856 Edif. 810 , Depto. 670, Lima",
+    "average_nightly_rate": 4650.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 3320.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 4320.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 6310.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "traslado al aeropuerto",
+      "centro de negocios",
+      "alberca",
+      "estacionamiento",
+      "spa",
+      "lavandería"
+    ]
+  },
+  {
+    "hotel_id": "H114",
+    "hotel_name": "Posada Zamora",
+    "stars": 4,
+    "rating": 4.2,
+    "city_id": "C26",
+    "city": "Lima",
+    "address": "Calle Norte Páez 514 136, Lima",
+    "average_nightly_rate": 2250.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 2110.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 2390.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "restaurante",
+      "lavandería",
+      "bar",
+      "spa",
+      "traslado al aeropuerto"
+    ]
+  },
+  {
+    "hotel_id": "H115",
+    "hotel_name": "Hotel Garza",
+    "stars": 3,
+    "rating": 4.1,
+    "city_id": "C26",
+    "city": "Lima",
+    "address": "Calzada Veracruz de Ignacio de la Llave 010 Edif. 875 , Depto. 262, Lima",
+    "average_nightly_rate": 2333.33,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 1500.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 2490.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 3010.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "traslado al aeropuerto",
+      "bar"
+    ]
+  },
+  {
+    "hotel_id": "H116",
+    "hotel_name": "Posada Farías",
+    "stars": 4,
+    "rating": 4.7,
+    "city_id": "C27",
+    "city": "Cusco",
+    "address": "Circunvalación Zimbabwe 466 Interior 863, Cusco",
+    "average_nightly_rate": 2716.67,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 1970.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2920.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 3260.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "alberca",
+      "estacionamiento",
+      "lavandería",
+      "room service"
+    ]
+  },
+  {
+    "hotel_id": "H117",
+    "hotel_name": "Gran Hotel Cusco",
+    "stars": 4,
+    "rating": 4.4,
+    "city_id": "C27",
+    "city": "Cusco",
+    "address": "Corredor Sur Zúñiga 997 Edif. 453 , Depto. 581, Cusco",
+    "average_nightly_rate": 2730.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 1980.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 2240.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 3970.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "traslado al aeropuerto",
+      "alberca",
+      "restaurante",
+      "gimnasio",
+      "estacionamiento"
+    ]
+  },
+  {
+    "hotel_id": "H118",
+    "hotel_name": "Esquivel Suites",
+    "stars": 3,
+    "rating": 4.1,
+    "city_id": "C27",
+    "city": "Cusco",
+    "address": "Avenida Montenegro 334 967, Cusco",
+    "average_nightly_rate": 1960.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 1450.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2470.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "traslado al aeropuerto",
+      "room service",
+      "gimnasio",
+      "pet friendly"
+    ]
+  },
+  {
+    "hotel_id": "H119",
+    "hotel_name": "Hotel Rentería Inn",
+    "stars": 1,
+    "rating": 2.8,
+    "city_id": "C27",
+    "city": "Cusco",
+    "address": "Circunvalación Colima 047 Edif. 516 , Depto. 886, Cusco",
+    "average_nightly_rate": 802.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 400.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 690.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 900.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 1220.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "bar",
+      "traslado al aeropuerto",
+      "pet friendly"
+    ]
+  },
+  {
+    "hotel_id": "H120",
+    "hotel_name": "Hotel Boutique Martínez",
+    "stars": 4,
+    "rating": 4.0,
+    "city_id": "C28",
+    "city": "Buenos Aires",
+    "address": "Boulevard Lemus 082 359, Buenos Aires",
+    "average_nightly_rate": 3325.0,
+    "room_types": [
+      {
+        "type": "King",
+        "price": 2880.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 3770.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "traslado al aeropuerto",
+      "centro de negocios",
+      "room service",
+      "pet friendly",
+      "restaurante"
+    ]
+  },
+  {
+    "hotel_id": "H121",
+    "hotel_name": "Posada Matías",
+    "stars": 3,
+    "rating": 3.8,
+    "city_id": "C28",
+    "city": "Buenos Aires",
+    "address": "Retorno Nayarit 429 474, Buenos Aires",
+    "average_nightly_rate": 1886.67,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 1230.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2090.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 2340.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "restaurante",
+      "desayuno incluido",
+      "traslado al aeropuerto",
+      "centro de negocios",
+      "lavandería"
+    ]
+  },
+  {
+    "hotel_id": "H122",
+    "hotel_name": "Rico Suites",
+    "stars": 2,
+    "rating": 3.4,
+    "city_id": "C28",
+    "city": "Buenos Aires",
+    "address": "Circuito Granada 026 Interior 195, Buenos Aires",
+    "average_nightly_rate": 953.33,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 570.0,
+        "capacity": 1
+      },
+      {
+        "type": "King",
+        "price": 990.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 1300.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "restaurante",
+      "estacionamiento",
+      "traslado al aeropuerto",
+      "spa",
+      "bar"
+    ]
+  },
+  {
+    "hotel_id": "H123",
+    "hotel_name": "Páez Suites",
+    "stars": 1,
+    "rating": 2.7,
+    "city_id": "C28",
+    "city": "Buenos Aires",
+    "address": "Avenida Baca 052 007, Buenos Aires",
+    "average_nightly_rate": 547.5,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 350.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 460.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 600.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 780.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "desayuno incluido",
+      "spa",
+      "room service",
+      "restaurante"
+    ]
+  },
+  {
+    "hotel_id": "H124",
+    "hotel_name": "Hotel Boutique Ávalos",
+    "stars": 3,
+    "rating": 3.4,
+    "city_id": "C28",
+    "city": "Buenos Aires",
+    "address": "Pasaje Ávalos 927 330, Buenos Aires",
+    "average_nightly_rate": 2266.67,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 1650.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 2430.0,
+        "capacity": 3
+      },
+      {
+        "type": "Familiar",
+        "price": 2720.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "restaurante",
+      "club infantil",
+      "alberca",
+      "desayuno incluido"
+    ]
+  },
+  {
+    "hotel_id": "H125",
+    "hotel_name": "Niño Suites",
+    "stars": 4,
+    "rating": 3.8,
+    "city_id": "C29",
+    "city": "Río de Janeiro",
+    "address": "Calzada Arce 887 Interior 781, Río de Janeiro",
+    "average_nightly_rate": 6335.0,
+    "room_types": [
+      {
+        "type": "Familiar",
+        "price": 5730.0,
+        "capacity": 5
+      },
+      {
+        "type": "Suite",
+        "price": 6940.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "gimnasio",
+      "restaurante",
+      "alberca",
+      "centro de negocios",
+      "estacionamiento",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H126",
+    "hotel_name": "Posada Peres",
+    "stars": 4,
+    "rating": 4.1,
+    "city_id": "C29",
+    "city": "Río de Janeiro",
+    "address": "Boulevard Magaña 351 Interior 102, Río de Janeiro",
+    "average_nightly_rate": 4225.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 3410.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 5040.0,
+        "capacity": 3
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "restaurante",
+      "centro de negocios",
+      "traslado al aeropuerto",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H127",
+    "hotel_name": "Posada Anaya",
+    "stars": 3,
+    "rating": 4.2,
+    "city_id": "C29",
+    "city": "Río de Janeiro",
+    "address": "Andador Azerbaiyán 030 Interior 042, Río de Janeiro",
+    "average_nightly_rate": 2336.67,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 1670.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 2170.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 3170.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "gimnasio",
+      "estacionamiento",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H128",
+    "hotel_name": "Hotel Boutique Orellana",
+    "stars": 5,
+    "rating": 4.7,
+    "city_id": "C29",
+    "city": "Río de Janeiro",
+    "address": "Avenida Norte Salcedo 552 930, Río de Janeiro",
+    "average_nightly_rate": 6045.0,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 4170.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 7920.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "estacionamiento",
+      "lavandería",
+      "desayuno incluido",
+      "pet friendly",
+      "spa"
+    ]
+  },
+  {
+    "hotel_id": "H129",
+    "hotel_name": "Gran Hotel Río de Janeiro",
+    "stars": 3,
+    "rating": 4.0,
+    "city_id": "C29",
+    "city": "Río de Janeiro",
+    "address": "Pasaje Sur Segura 129 Edif. 770 , Depto. 579, Río de Janeiro",
+    "average_nightly_rate": 2260.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 1110.0,
+        "capacity": 1
+      },
+      {
+        "type": "Suite",
+        "price": 3410.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "spa",
+      "lavandería",
+      "room service",
+      "club infantil",
+      "acceso a la playa"
+    ]
+  },
+  {
+    "hotel_id": "H130",
+    "hotel_name": "Resort Viera",
+    "stars": 5,
+    "rating": 4.5,
+    "city_id": "C29",
+    "city": "Río de Janeiro",
+    "address": "Retorno Palau 337 027, Río de Janeiro",
+    "average_nightly_rate": 6282.5,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 4480.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 5070.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 6620.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 8960.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "lavandería",
+      "room service"
+    ]
+  },
+  {
+    "hotel_id": "H131",
+    "hotel_name": "Hotel Campos",
+    "stars": 5,
+    "rating": 5.0,
+    "city_id": "C30",
+    "city": "Tokio",
+    "address": "Corredor Valdez 299 914, Tokio",
+    "average_nightly_rate": 8630.0,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 5320.0,
+        "capacity": 1
+      },
+      {
+        "type": "Doble",
+        "price": 7090.0,
+        "capacity": 2
+      },
+      {
+        "type": "Familiar",
+        "price": 13480.0,
+        "capacity": 5
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "pet friendly",
+      "lavandería",
+      "estacionamiento",
+      "gimnasio",
+      "bar",
+      "room service",
+      "desayuno incluido",
+      "traslado al aeropuerto"
+    ]
+  },
+  {
+    "hotel_id": "H132",
+    "hotel_name": "Hotel Boutique Sáenz",
+    "stars": 4,
+    "rating": 4.1,
+    "city_id": "C30",
+    "city": "Tokio",
+    "address": "Peatonal Norte Martínez 850 Interior 663, Tokio",
+    "average_nightly_rate": 5247.5,
+    "room_types": [
+      {
+        "type": "Doble",
+        "price": 3410.0,
+        "capacity": 2
+      },
+      {
+        "type": "Queen",
+        "price": 3930.0,
+        "capacity": 2
+      },
+      {
+        "type": "Junior Suite",
+        "price": 5800.0,
+        "capacity": 3
+      },
+      {
+        "type": "Suite",
+        "price": 7850.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "club infantil",
+      "desayuno incluido",
+      "gimnasio",
+      "restaurante",
+      "alberca",
+      "pet friendly",
+      "room service"
+    ]
+  },
+  {
+    "hotel_id": "H133",
+    "hotel_name": "Posada Mendoza",
+    "stars": 4,
+    "rating": 3.8,
+    "city_id": "C30",
+    "city": "Tokio",
+    "address": "Peatonal Norte Sisneros 597 348, Tokio",
+    "average_nightly_rate": 4423.33,
+    "room_types": [
+      {
+        "type": "Sencilla",
+        "price": 3110.0,
+        "capacity": 1
+      },
+      {
+        "type": "Queen",
+        "price": 4770.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 5390.0,
+        "capacity": 2
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "alberca",
+      "centro de negocios",
+      "traslado al aeropuerto",
+      "spa"
+    ]
+  },
+  {
+    "hotel_id": "H134",
+    "hotel_name": "Hotel Bustos",
+    "stars": 5,
+    "rating": 4.7,
+    "city_id": "C30",
+    "city": "Tokio",
+    "address": "Boulevard Veracruz de Ignacio de la Llave 264 Edif. 366 , Depto. 282, Tokio",
+    "average_nightly_rate": 9500.0,
+    "room_types": [
+      {
+        "type": "Queen",
+        "price": 6900.0,
+        "capacity": 2
+      },
+      {
+        "type": "King",
+        "price": 7800.0,
+        "capacity": 2
+      },
+      {
+        "type": "Suite",
+        "price": 13800.0,
+        "capacity": 4
+      }
+    ],
+    "included_amenities": [
+      "wifi",
+      "room service",
+      "lavandería",
+      "restaurante",
+      "gimnasio",
+      "club infantil",
+      "spa",
+      "bar",
+      "traslado al aeropuerto"
+    ]
+  }
+]

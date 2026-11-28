@@ -1,0 +1,920 @@
+[
+  {
+    "attraction_id": "A001",
+    "attraction_name": "Galerías Vega",
+    "destination_id": "D01",
+    "category_id": "CAT07"
+  },
+  {
+    "attraction_id": "A002",
+    "attraction_name": "Bahía Alvarado",
+    "destination_id": "D01",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A003",
+    "attraction_name": "Terraza Vanesa",
+    "destination_id": "D01",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A004",
+    "attraction_name": "Jardín Botánico Delgado",
+    "destination_id": "D02",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A005",
+    "attraction_name": "Club de Playa Alejandro",
+    "destination_id": "D02",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A006",
+    "attraction_name": "Monumento a Lourdes",
+    "destination_id": "D02",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A007",
+    "attraction_name": "Mercado Gustavo",
+    "destination_id": "D03",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A008",
+    "attraction_name": "Club de Playa Marín",
+    "destination_id": "D03",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A009",
+    "attraction_name": "Bar Correa",
+    "destination_id": "D03",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A010",
+    "attraction_name": "Jardín Botánico Salma",
+    "destination_id": "D04",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A011",
+    "attraction_name": "Club de Playa Correa",
+    "destination_id": "D04",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A012",
+    "attraction_name": "Parque Natural Amador",
+    "destination_id": "D04",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A013",
+    "attraction_name": "Mirador Sergio",
+    "destination_id": "D04",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A014",
+    "attraction_name": "Parque Natural Héctor",
+    "destination_id": "D04",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A015",
+    "attraction_name": "Terraza Páez",
+    "destination_id": "D05",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A016",
+    "attraction_name": "Club de Playa Dávila",
+    "destination_id": "D05",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A017",
+    "attraction_name": "Mercado Solorio",
+    "destination_id": "D05",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A018",
+    "attraction_name": "Bar Garrido",
+    "destination_id": "D05",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A019",
+    "attraction_name": "Club de Playa Robles",
+    "destination_id": "D06",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A020",
+    "attraction_name": "Parque de Aventura Alvarado",
+    "destination_id": "D06",
+    "category_id": "CAT03"
+  },
+  {
+    "attraction_id": "A021",
+    "attraction_name": "Jardín Botánico Villegas",
+    "destination_id": "D06",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A022",
+    "attraction_name": "Playa Nava",
+    "destination_id": "D06",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A023",
+    "attraction_name": "Club Armendáriz",
+    "destination_id": "D07",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A024",
+    "attraction_name": "Bahía Olivas",
+    "destination_id": "D07",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A025",
+    "attraction_name": "Ruta de Senderismo Clemente",
+    "destination_id": "D07",
+    "category_id": "CAT03"
+  },
+  {
+    "attraction_id": "A026",
+    "attraction_name": "Club de Playa Sonia",
+    "destination_id": "D07",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A027",
+    "attraction_name": "Tour Gastronómico Gerardo",
+    "destination_id": "D08",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A028",
+    "attraction_name": "Centro Cultural Torres",
+    "destination_id": "D08",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A029",
+    "attraction_name": "Palacio Soliz",
+    "destination_id": "D08",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A030",
+    "attraction_name": "Mercado Villalobos",
+    "destination_id": "D09",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A031",
+    "attraction_name": "Plaza Histórica Vaca",
+    "destination_id": "D09",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A032",
+    "attraction_name": "Teatro Rascón",
+    "destination_id": "D09",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A033",
+    "attraction_name": "Plaza Histórica Agustín",
+    "destination_id": "D09",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A034",
+    "attraction_name": "Plaza Histórica Lugo",
+    "destination_id": "D10",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A035",
+    "attraction_name": "Museo Germán",
+    "destination_id": "D10",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A036",
+    "attraction_name": "Museo Marroquín",
+    "destination_id": "D10",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A037",
+    "attraction_name": "Palacio Gerardo",
+    "destination_id": "D11",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A038",
+    "attraction_name": "Plaza Francisca",
+    "destination_id": "D11",
+    "category_id": "CAT07"
+  },
+  {
+    "attraction_id": "A039",
+    "attraction_name": "Teatro Magdalena",
+    "destination_id": "D11",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A040",
+    "attraction_name": "Tour Gastronómico Carlos",
+    "destination_id": "D11",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A041",
+    "attraction_name": "Centro Cultural Fernando",
+    "destination_id": "D12",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A042",
+    "attraction_name": "Tirolesa Miguel Ángel",
+    "destination_id": "D12",
+    "category_id": "CAT03"
+  },
+  {
+    "attraction_id": "A043",
+    "attraction_name": "Palacio Miguel",
+    "destination_id": "D12",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A044",
+    "attraction_name": "Centro Cultural Collazo",
+    "destination_id": "D12",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A045",
+    "attraction_name": "Monumento a Montalvo",
+    "destination_id": "D12",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A046",
+    "attraction_name": "Bar Domínguez",
+    "destination_id": "D13",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A047",
+    "attraction_name": "Restaurante Olivo",
+    "destination_id": "D13",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A048",
+    "attraction_name": "Teatro Villareal",
+    "destination_id": "D13",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A049",
+    "attraction_name": "Mercado Nava",
+    "destination_id": "D13",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A050",
+    "attraction_name": "Teatro Elvira",
+    "destination_id": "D13",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A051",
+    "attraction_name": "Tour Gastronómico Esquivel",
+    "destination_id": "D14",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A052",
+    "attraction_name": "Plaza Histórica Rodrígez",
+    "destination_id": "D14",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A053",
+    "attraction_name": "Teatro Lorena",
+    "destination_id": "D14",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A054",
+    "attraction_name": "Restaurante Homero",
+    "destination_id": "D14",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A055",
+    "attraction_name": "Mirador Rocha",
+    "destination_id": "D15",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A056",
+    "attraction_name": "Museo Citlali",
+    "destination_id": "D15",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A057",
+    "attraction_name": "Plaza Histórica Apodaca",
+    "destination_id": "D15",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A058",
+    "attraction_name": "Palacio Segura",
+    "destination_id": "D15",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A059",
+    "attraction_name": "Jardín Botánico Cepeda",
+    "destination_id": "D16",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A060",
+    "attraction_name": "Ruta de Senderismo Eugenio",
+    "destination_id": "D16",
+    "category_id": "CAT03"
+  },
+  {
+    "attraction_id": "A061",
+    "attraction_name": "Parque de Aventura Nayeli",
+    "destination_id": "D16",
+    "category_id": "CAT03"
+  },
+  {
+    "attraction_id": "A062",
+    "attraction_name": "Playa Conchita",
+    "destination_id": "D17",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A063",
+    "attraction_name": "Jardín Botánico Rosario",
+    "destination_id": "D17",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A064",
+    "attraction_name": "Jardín Botánico Flavio",
+    "destination_id": "D17",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A065",
+    "attraction_name": "Club de Playa del Río",
+    "destination_id": "D17",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A066",
+    "attraction_name": "Mirador Cabrera",
+    "destination_id": "D18",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A067",
+    "attraction_name": "Tour Gastronómico Espinal",
+    "destination_id": "D18",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A068",
+    "attraction_name": "Restaurante Tafoya",
+    "destination_id": "D18",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A069",
+    "attraction_name": "Parque Natural Ana María",
+    "destination_id": "D18",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A070",
+    "attraction_name": "Tour Gastronómico Concepción",
+    "destination_id": "D18",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A071",
+    "attraction_name": "Mercado Cornelio",
+    "destination_id": "D19",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A072",
+    "attraction_name": "Mercado de Artesanías Reséndez",
+    "destination_id": "D19",
+    "category_id": "CAT07"
+  },
+  {
+    "attraction_id": "A073",
+    "attraction_name": "Museo Arguello",
+    "destination_id": "D19",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A074",
+    "attraction_name": "Galerías Alfredo",
+    "destination_id": "D20",
+    "category_id": "CAT07"
+  },
+  {
+    "attraction_id": "A075",
+    "attraction_name": "Bar de la Crúz",
+    "destination_id": "D20",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A076",
+    "attraction_name": "Playa Cazares",
+    "destination_id": "D20",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A077",
+    "attraction_name": "Bahía Gallardo",
+    "destination_id": "D20",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A078",
+    "attraction_name": "Galerías Tórrez",
+    "destination_id": "D20",
+    "category_id": "CAT07"
+  },
+  {
+    "attraction_id": "A079",
+    "attraction_name": "Plaza Cristal",
+    "destination_id": "D21",
+    "category_id": "CAT07"
+  },
+  {
+    "attraction_id": "A080",
+    "attraction_name": "Terraza Mónica",
+    "destination_id": "D21",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A081",
+    "attraction_name": "Club de Playa Celia",
+    "destination_id": "D21",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A082",
+    "attraction_name": "Club de Playa Zaragoza",
+    "destination_id": "D21",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A083",
+    "attraction_name": "Bar Mesa",
+    "destination_id": "D21",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A084",
+    "attraction_name": "Tour Gastronómico Flores",
+    "destination_id": "D22",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A085",
+    "attraction_name": "Centro Cultural Ramiro",
+    "destination_id": "D22",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A086",
+    "attraction_name": "Tour Gastronómico García",
+    "destination_id": "D22",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A087",
+    "attraction_name": "Mercado Gilberto",
+    "destination_id": "D22",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A088",
+    "attraction_name": "Parque Natural Irma",
+    "destination_id": "D23",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A089",
+    "attraction_name": "Mercado Lucero",
+    "destination_id": "D23",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A090",
+    "attraction_name": "Museo Ortega",
+    "destination_id": "D23",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A091",
+    "attraction_name": "Club Matos",
+    "destination_id": "D24",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A092",
+    "attraction_name": "Plaza Histórica Mayorga",
+    "destination_id": "D24",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A093",
+    "attraction_name": "Mercado Armando",
+    "destination_id": "D24",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A094",
+    "attraction_name": "Centro Cultural Cristobal",
+    "destination_id": "D24",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A095",
+    "attraction_name": "Bar Ferrer",
+    "destination_id": "D25",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A096",
+    "attraction_name": "Bahía Nájera",
+    "destination_id": "D25",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A097",
+    "attraction_name": "Mercado Casares",
+    "destination_id": "D25",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A098",
+    "attraction_name": "Centro Cultural Camilo",
+    "destination_id": "D25",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A099",
+    "attraction_name": "Palacio Carlos",
+    "destination_id": "D26",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A100",
+    "attraction_name": "Tour Gastronómico Pulido",
+    "destination_id": "D26",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A101",
+    "attraction_name": "Galerías Julio",
+    "destination_id": "D26",
+    "category_id": "CAT07"
+  },
+  {
+    "attraction_id": "A102",
+    "attraction_name": "Teatro Rubio",
+    "destination_id": "D26",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A103",
+    "attraction_name": "Centro Cultural David",
+    "destination_id": "D27",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A104",
+    "attraction_name": "Monumento a Rojo",
+    "destination_id": "D27",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A105",
+    "attraction_name": "Restaurante Beltrán",
+    "destination_id": "D27",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A106",
+    "attraction_name": "Museo Soledad",
+    "destination_id": "D27",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A107",
+    "attraction_name": "Teatro Castañeda",
+    "destination_id": "D27",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A108",
+    "attraction_name": "Palacio de la O",
+    "destination_id": "D28",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A109",
+    "attraction_name": "Plaza Jimínez",
+    "destination_id": "D28",
+    "category_id": "CAT07"
+  },
+  {
+    "attraction_id": "A110",
+    "attraction_name": "Museo Gastélum",
+    "destination_id": "D28",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A111",
+    "attraction_name": "Monumento a Gracia",
+    "destination_id": "D29",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A112",
+    "attraction_name": "Mercado Navarrete",
+    "destination_id": "D29",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A113",
+    "attraction_name": "Museo Beltrán",
+    "destination_id": "D29",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A114",
+    "attraction_name": "Plaza Histórica Delia",
+    "destination_id": "D30",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A115",
+    "attraction_name": "Club Mireles",
+    "destination_id": "D30",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A116",
+    "attraction_name": "Centro Cultural María Luisa",
+    "destination_id": "D30",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A117",
+    "attraction_name": "Restaurante Navarro",
+    "destination_id": "D31",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A118",
+    "attraction_name": "Teatro Aranda",
+    "destination_id": "D31",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A119",
+    "attraction_name": "Museo Villegas",
+    "destination_id": "D31",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A120",
+    "attraction_name": "Centro Cultural María Teresa",
+    "destination_id": "D31",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A121",
+    "attraction_name": "Club de Playa Palomo",
+    "destination_id": "D32",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A122",
+    "attraction_name": "Palacio Trejo",
+    "destination_id": "D32",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A123",
+    "attraction_name": "Centro Cultural Alemán",
+    "destination_id": "D32",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A124",
+    "attraction_name": "Teatro Fernando",
+    "destination_id": "D32",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A125",
+    "attraction_name": "Monumento a Meléndez",
+    "destination_id": "D33",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A126",
+    "attraction_name": "Museo Hernandes",
+    "destination_id": "D33",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A127",
+    "attraction_name": "Mercado Mariano",
+    "destination_id": "D33",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A128",
+    "attraction_name": "Parque de Aventura Flavio",
+    "destination_id": "D34",
+    "category_id": "CAT03"
+  },
+  {
+    "attraction_id": "A129",
+    "attraction_name": "Palacio Ontiveros",
+    "destination_id": "D34",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A130",
+    "attraction_name": "Jardín Botánico Bermúdez",
+    "destination_id": "D34",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A131",
+    "attraction_name": "Plaza Histórica Benito",
+    "destination_id": "D34",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A132",
+    "attraction_name": "Tirolesa Esquivel",
+    "destination_id": "D35",
+    "category_id": "CAT03"
+  },
+  {
+    "attraction_id": "A133",
+    "attraction_name": "Teatro Rosario",
+    "destination_id": "D35",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A134",
+    "attraction_name": "Palacio Alvaro",
+    "destination_id": "D35",
+    "category_id": "CAT08"
+  },
+  {
+    "attraction_id": "A135",
+    "attraction_name": "Museo Colunga",
+    "destination_id": "D35",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A136",
+    "attraction_name": "Centro Cultural Díaz",
+    "destination_id": "D36",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A137",
+    "attraction_name": "Bar Montoya",
+    "destination_id": "D36",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A138",
+    "attraction_name": "Tour Gastronómico Abreu",
+    "destination_id": "D36",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A139",
+    "attraction_name": "Bahía Jacobo",
+    "destination_id": "D37",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A140",
+    "attraction_name": "Jardín Botánico Cardona",
+    "destination_id": "D37",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A141",
+    "attraction_name": "Terraza Moreno",
+    "destination_id": "D37",
+    "category_id": "CAT06"
+  },
+  {
+    "attraction_id": "A142",
+    "attraction_name": "Parque Natural Covarrubias",
+    "destination_id": "D37",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A143",
+    "attraction_name": "Playa Abel",
+    "destination_id": "D37",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A144",
+    "attraction_name": "Plaza Barbara",
+    "destination_id": "D38",
+    "category_id": "CAT07"
+  },
+  {
+    "attraction_id": "A145",
+    "attraction_name": "Centro Cultural Carvajal",
+    "destination_id": "D38",
+    "category_id": "CAT02"
+  },
+  {
+    "attraction_id": "A146",
+    "attraction_name": "Tour Gastronómico Bravo",
+    "destination_id": "D38",
+    "category_id": "CAT04"
+  },
+  {
+    "attraction_id": "A147",
+    "attraction_name": "Jardín Botánico Ricardo",
+    "destination_id": "D39",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A148",
+    "attraction_name": "Tirolesa Tapia",
+    "destination_id": "D39",
+    "category_id": "CAT03"
+  },
+  {
+    "attraction_id": "A149",
+    "attraction_name": "Parque Natural Hernán",
+    "destination_id": "D39",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A150",
+    "attraction_name": "Parque Natural Olga",
+    "destination_id": "D39",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A151",
+    "attraction_name": "Playa Henríquez",
+    "destination_id": "D40",
+    "category_id": "CAT01"
+  },
+  {
+    "attraction_id": "A152",
+    "attraction_name": "Mirador Carrión",
+    "destination_id": "D40",
+    "category_id": "CAT05"
+  },
+  {
+    "attraction_id": "A153",
+    "attraction_name": "Tour Gastronómico Segovia",
+    "destination_id": "D40",
+    "category_id": "CAT04"
+  }
+]
