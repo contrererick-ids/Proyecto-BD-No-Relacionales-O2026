@@ -24,23 +24,23 @@ MENU = [
     },
     {
         "title": "Mis reservaciones",
-        "description": "Consulta tus reservaciones, hoteles y cancelaciones, y el detalle de cualquiera de ellas.",
-        "inputs": ["id de vuelo o de reserva de hotel (para ver el detalle)"],
+        "description": "Consulta tus reservaciones, hoteles y cancelaciones, y el detalle de un vuelo o una reserva de hotel tuyos.",
+        "inputs": ["id de vuelo (lo ves en el detalle de tu itinerario) o id de reserva de hotel"],
         "queries": [
             ("C6", "Reservaciones del usuario ordenadas por precio"),
             ("C8", "Historial de hoteles reservados"),
             ("C3", "Reservaciones canceladas"),
-            ("M2", "Detalle de un vuelo"),
+            ("M2", "Detalle de un vuelo reservado"),
             ("M3", "Detalle de una reserva de hotel"),
         ],
     },
     {
-        "title": "Itinerarios y paquetes",
-        "description": "Busca itinerarios por presupuesto o ciudad, revisa uno a detalle o compara varios.",
+        "title": "Mis itinerarios",
+        "description": "Busca los itinerarios que has contratado por presupuesto o ciudad, revisa uno a detalle o compara varios.",
         "inputs": ["rango de precios", "ciudad", "uno o más ids de itinerario"],
         "queries": [
-            ("M5", "Itinerarios dentro de un rango de precios"),
-            ("M8", "Itinerarios que incluyen una ciudad"),
+            ("M5", "Mis itinerarios dentro de un rango de precios"),
+            ("M8", "Mis itinerarios que incluyen una ciudad"),
             ("M1", "Detalle de un itinerario"),
             ("M6", "Resumen de días, noches y horas de vuelo del itinerario"),
             ("M7", "Resumen y costos totales de varios itinerarios"),
@@ -49,7 +49,7 @@ MENU = [
     {
         "title": "Hoteles",
         "description": "Descubre hoteles de una ciudad recomendados por tus amigos y consulta su información.",
-        "inputs": ["ciudad", "hotel elegido"],
+        "inputs": ["ciudad", "nombre del hotel elegido"],
         "queries": [
             ("D7", "Hoteles de la ciudad recomendados por amigos (calificación de 4 o más)"),
             ("M4", "Información completa del hotel elegido"),
