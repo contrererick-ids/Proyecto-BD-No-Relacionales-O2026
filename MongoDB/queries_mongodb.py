@@ -176,3 +176,177 @@ def get_hotel_info(db, hotel_name, city):
         {"_id": 0, "hotel_name": 1, "rating": 1, "city": 1, "address": 1,
          "average_nightly_rate": 1, "room_types": 1, "included_amenities": 1},
     )
+
+PROMPTS = {
+    "itinerary_id": "Id del itinerario (ej. IT001)",
+    "itinerary_ids": "Ids de los itinerarios separados por coma (ej. IT001, IT004)",
+    "flight_id": "Id del vuelo (ej. F0001, lo ves en el detalle de tu itinerario)",
+    "booking_id": "Id de la reserva de hotel (ej. B0001)",
+    "min_price": "Precio mínimo",
+    "max_price": "Precio máximo",
+    "city": "Ciudad (ej. Cancún, Guadalajara, Madrid)",
+    "hotel_name": "Nombre del hotel",
+}
+
+
+def _city_exists(db, params):
+    return db.hotels.find_one({"city": params["city"]}, {"_id": 1}) is not None
+
+
+def _hotel_exists(db, params):
+    return db.hotels.find_one({"hotel_name": params["hotel_name"], "city": params["city"]},
+                              {"_id": 1}) is not None
+
+
+# Datos que deben existir en MongoDB: si no existen, se vuelven a pedir.
+EXISTS = {
+    "city": (_city_exists, "No existe esa ciudad (revisa mayúsculas y acentos)"),
+    "hotel_name": (_hotel_exists, "No existe ese hotel en esa ciudad (revisa mayúsculas y acentos)"),
+}
+
+
+def _parse(param, text):
+    """Convierte el texto capturado al tipo del dato. Lanza ValueError si no es valido."""
+    if param in ("min_price", "max_price"):
+        try:
+            value = float(text.replace(",", "").replace("$", ""))
+        except ValueError:
+            raise ValueError("Escribe solo números, por ejemplo 15000.") from None
+        if value < 0:
+            raise ValueError("El precio no puede ser negativo.")
+        return value
+    if param == "itinerary_ids":
+        ids = list(dict.fromkeys(p.strip().upper() for p in text.split(",") if p.strip()))
+        if len(ids) < 2:
+            raise ValueError("Se necesitan al menos dos ids de itinerario distintos.")
+        return ids
+    if param.endswith("_id"):
+        return text.upper()
+    return text
+
+
+def ask(db, param, params):
+    """
+    Pide un dato hasta que sea valido y, si aplica, exista en MongoDB.
+    Regresa False si el usuario lo deja vacio para cancelar la consulta.
+    """
+    while True:
+        text = input(f"{PROMPTS[param]} (Enter vacío para cancelar): ").strip()
+        if not text:
+            return False
+        try:
+            params[param] = _parse(param, text)
+        except ValueError as e:
+            print(f"    {e}")
+            continue
+        check = EXISTS.get(param)
+        if check and not check[0](db, params):
+            print(f"    {check[1]}: '{text}'. Intenta de nuevo.")
+            continue
+        return True
+
+
+def _date(value):
+    return value.strftime("%Y-%m-%d")
+
+
+def _datetime(value):
+    return value.strftime("%Y-%m-%d %H:%M")
+
+
+def m1(db, p):
+    it = get_itinerary_detail(db, p["email"], p["itinerary_id"])
+    if not it:
+        return None
+    flights = [{**f, "departure_date_and_time": _datetime(f["departure_date_and_time"])}
+               for f in it.pop("planned_flights")]
+    it.update(start_date=_date(it["start_date"]), end_date=_date(it["end_date"]))
+    return {"itinerary": [it], "planned_flights": flights}
+
+
+def m2(db, p):
+    f = get_flight_booking(db, p["email"], p["flight_id"])
+    if not f:
+        return None
+    f.update(departure_date_and_time=_datetime(f["departure_date_and_time"]),
+             arrival_date_and_time=_datetime(f["arrival_date_and_time"]))
+    return {"flight": [f]}
+
+
+def m3(db, p):
+    b = get_hotel_booking(db, p["email"], p["booking_id"])
+    if not b:
+        return None
+    b.update(check_in_date=_date(b["check_in_date"]), check_out_date=_date(b["check_out_date"]))
+    return {"booking": [b]}
+
+
+def m4(db, p):
+    h = get_hotel_info(db, p["hotel_name"], p["city"])
+    if not h:
+        return None
+    return {"hotel": [h], "room_types": h.pop("room_types")}
+
+
+def m5(db, p):
+    low, high = sorted((p["min_price"], p["max_price"]))
+    rows = get_itineraries_by_price(db, p["email"], low, high)
+    return {"itineraries": rows} if rows else None
+
+
+def m6(db, p):
+    s = get_itinerary_summary(db, p["email"], p["itinerary_id"])
+    return {"summary": [s]} if s else None
+
+
+def m7(db, p):
+    r = get_itineraries_summary(db, p["email"], p["itinerary_ids"])
+    if not r["summary"]:
+        return None
+    rows = [{**it, "start_date": _date(it["start_date"]), "end_date": _date(it["end_date"])}
+            for it in r["itineraries"]]
+    if len(rows) < len(p["itinerary_ids"]):
+        print(f"    Se encontraron {len(rows)} de {len(p['itinerary_ids'])} itinerarios; "
+              "los demás no existen o no son tuyos.")
+    return {"itineraries": rows, "summary": [r["summary"]]}
+
+
+def m8(db, p):
+    rows = get_itineraries_by_city(db, p["email"], p["city"])
+    return {"itineraries": rows} if rows else None
+
+
+ITINERARY_LIST = ["itinerary_id", "tour_name", "price", "destinations"]
+
+MONGO = {
+    "M1": (m1, ["itinerary_id"], [
+        ("itinerary", None, ["tour_name", "start_date", "end_date", "price", "destinations"]),
+        ("planned_flights", "Vuelos planeados",
+         ["flight_id", "passenger_name", "origin", "destination", "departure_date_and_time",
+          "flight_duration"]),
+    ]),
+    "M2": (m2, ["flight_id"], [
+        ("flight", None, ["origin", "destination", "passenger_name", "seat_preference", "travel_class",
+                          "departure_date_and_time", "flight_duration", "arrival_date_and_time"]),
+    ]),
+    "M3": (m3, ["booking_id"], [
+        ("booking", None, ["booking_guest", "number_of_guests", "number_of_rooms", "room_types",
+                           "check_in_date", "check_out_date"]),
+    ]),
+    "M4": (m4, ["city", "hotel_name"], [
+        ("hotel", None, ["hotel_name", "rating", "city", "address", "average_nightly_rate",
+                         "included_amenities"]),
+        ("room_types", "Tipos de habitación", ["type", "price", "capacity"]),
+    ]),
+    "M5": (m5, ["min_price", "max_price"], [("itineraries", None, ITINERARY_LIST)]),
+    "M6": (m6, ["itinerary_id"], [
+        ("summary", None, ["tour_name", "total_itinerary_days", "total_nights_stayed",
+                           "total_flight_hours"]),
+    ]),
+    "M7": (m7, ["itinerary_ids"], [
+        ("itineraries", "Itinerarios", ["tour_name", "start_date", "end_date"]),
+        ("summary", "Resumen", ["total_itinerary_days", "total_nights_stayed", "total_flight_hours",
+                                "total_cost", "average_cost"]),
+    ]),
+    "M8": (m8, ["city"], [("itineraries", None, ITINERARY_LIST)]),
+}
