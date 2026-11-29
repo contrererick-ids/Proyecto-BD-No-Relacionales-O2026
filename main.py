@@ -3,17 +3,14 @@ main.py — Menu de consultas de la Plataforma de Reservaciones de Viajes.
 
 Al iniciar la sesion se pide el email del usuario y se guarda en la variable
 global users_email_session, que se envia como parametro a cada consulta.
-
-Por ahora el menu solo muestra que datos pedira cada opcion y que consultas
-ejecutara. La logica se implementara despues.
 """
 
 import sys
 from pymongo.errors import PyMongoError
 from connect import get_mongo_db
+from Dgraph import queries as dgraph_queries
 
-# Email del usuario que inicia la aplicación (usuario que entra al menú).
-# Se captura y guarda al principio.
+
 users_email_session = None
 
 MENU = [
@@ -88,12 +85,10 @@ DB_NAMES = {"C": "Cassandra", "M": "MongoDB", "D": "Dgraph"}
 
 
 def find_session_user(db, user_email):
-    """Busca el email en la colección users de MongoDB. Regresa el usuario o None si no existe."""
     return db.users.find_one({"user_email": user_email}, {"_id": 0, "user_email": 1, "user_name": 1})
 
 
 def ask_session_email():
-    """Pide el email hasta que capture uno registrado en MongoDB y lo regresa."""
     try:
         client, db = get_mongo_db()
     except PyMongoError:
@@ -118,6 +113,21 @@ def ask_session_email():
     finally:
         client.close()
 
+
+_dgraph = {"stub": None, "client": None}
+
+
+def dgraph_client():
+    if _dgraph["client"] is None:
+        _dgraph["stub"], _dgraph["client"] = dgraph_queries.get_dgraph_client()
+    return _dgraph["client"]
+
+
+def close_connections():
+    if _dgraph["stub"] is not None:
+        _dgraph["stub"].close()
+
+
 def print_menu(user_email):
     print("\n" + "=" * 60)
     print("  PLATAFORMA DE RESERVACIONES DE VIAJES")
@@ -125,6 +135,7 @@ def print_menu(user_email):
     print("=" * 60)
     for i, option in enumerate(MENU, start=1):
         print(f"  {i}. {option['title']}")
+    print(f"  {len(MENU) + 1}. Cambiar de usuario")
     print("  0. Salir")
 
 
@@ -132,29 +143,88 @@ def show_option(option, user_email):
     print(f"\n--- {option['title']} ---")
     print(option["description"])
     print(f"\nUsuario de la sesión: {user_email}")
-    print("Datos que se pedirán: " + (", ".join(option["inputs"]) or "ninguno adicional"))
-    print("Consultas que se ejecutarán:")
-    for key, name in option["queries"]:
-        print(f"  [{DB_NAMES[key[0]]:<9} {key}] {name}")
-    print("\n(Pendiente de implementar)")
+    print("Datos que se pedirán: " + (", ".join(option.get("inputs", [])) or "ninguno adicional"))
+    print("\nConsultas:")
+    for i, (key, name) in enumerate(option["queries"], start=1):
+        print(f"  {i}. [{DB_NAMES[key[0]]:<9} {key}] {name}")
+    print("  0. Regresar al menú principal")
+
+
+def run_option(option):
+    while True:
+        show_option(option, users_email_session)
+        choice = input("\nSelecciona una consulta: ").strip()
+        if choice == "0":
+            return
+        if not choice.isdigit() or not 1 <= int(choice) <= len(option["queries"]):
+            print("Opción no válida, intenta de nuevo.")
+            continue
+        key, name = option["queries"][int(choice) - 1]
+        run_query(key, name)
+        input("\nPresiona Enter para continuar...")
+
+
+def run_query(key, name):
+    print(f"\n[{DB_NAMES[key[0]]} {key}] {name}")
+    if key.startswith("D"):
+        run_dgraph_query(key)
+    elif key.startswith("C"):
+        run_cassandra_query(key)
+    elif key.startswith("M"):
+        run_mongo_query(key)
+
+
+def run_dgraph_query(key):
+    try:
+        client = dgraph_client()
+    except Exception as e:
+        print(f"    [ERROR] No se pudo conectar a Dgraph: {e}")
+        print("    ¿Está corriendo el contenedor? Puedes levantarlo con: python connect.py --up")
+        return
+
+    func, needed, columns = dgraph_queries.DGRAPH[key]
+    params = {"email": users_email_session}
+    for param in needed:
+        if param != "email":
+            dgraph_queries.ask(client, param, params)
+    print()
+    try:
+        dgraph_queries.print_rows(func(client, params), columns)
+    except Exception as e:
+        print(f"    [ERROR] {e}")
+
+
+def run_cassandra_query(key):
+    print("    Esta consulta de Cassandra está por completarse.")
+
+
+def run_mongo_query(key):
+    print("    Esta consulta de MongoDB está por completarse.")
 
 
 def main():
     global users_email_session
     users_email_session = ask_session_email()
 
-    while True:
-        print_menu(users_email_session)
-        choice = input("\nSelecciona una opción: ").strip()
+    try:
+        while True:
+            print_menu(users_email_session)
+            choice = input("\nSelecciona una opción: ").strip()
 
-        if choice == "0":
-            print("Hasta luego.")
-            break
-        if not choice.isdigit() or not 1 <= int(choice) <= len(MENU):
-            print("Opción no válida, intenta de nuevo.")
-            continue
+            if choice == "0":
+                print("Hasta luego.")
+                break
+            if choice == str(len(MENU) + 1):
+                users_email_session = ask_session_email()
+                continue
+            if not choice.isdigit() or not 1 <= int(choice) <= len(MENU):
+                print("Opción no válida, intenta de nuevo.")
+                continue
 
-        show_option(MENU[int(choice) - 1], users_email_session)
+            run_option(MENU[int(choice) - 1])
+    finally:
+        close_connections()
+
 
 if __name__ == "__main__":
     main()
