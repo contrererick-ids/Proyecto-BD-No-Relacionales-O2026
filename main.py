@@ -9,7 +9,7 @@ import sys
 from pymongo.errors import PyMongoError
 from connect import get_mongo_db
 from Dgraph import queries as dgraph_queries
-
+from MongoDB import queries_mongodb as mongo_queries
 
 users_email_session = None
 
@@ -113,19 +113,25 @@ def ask_session_email():
     finally:
         client.close()
 
-
+# Clientes de las DB
 _dgraph = {"stub": None, "client": None}
-
+_mongo = {"client": None, "db": None}
 
 def dgraph_client():
     if _dgraph["client"] is None:
         _dgraph["stub"], _dgraph["client"] = dgraph_queries.get_dgraph_client()
     return _dgraph["client"]
 
+def mongo_db():
+    if _mongo["db"] is None:
+        _mongo["client"], _mongo["db"] = get_mongo_db()
+    return _mongo["db"]
 
 def close_connections():
     if _dgraph["stub"] is not None:
         _dgraph["stub"].close()
+    if _mongo["client"] is not None:
+        _mongo["client"].close()
 
 
 def print_menu(user_email):
@@ -199,7 +205,32 @@ def run_cassandra_query(key):
 
 
 def run_mongo_query(key):
-    print("    Esta consulta de MongoDB está por completarse.")
+    try:
+        db = mongo_db()
+    except PyMongoError as e:
+        print(f"    [ERROR] No se pudo conectar a MongoDB: {e}")
+        print("    ¿Está corriendo el contenedor? Puedes levantarlo con: python connect.py --up")
+        return
+
+    func, needed, tables = mongo_queries.MONGO[key]
+    params = {"email": users_email_session}
+    try:
+        for param in needed:
+            if not mongo_queries.ask(db, param, params):
+                print("    Consulta cancelada.")
+                return
+        print()
+        result = func(db, params)
+    except PyMongoError as e:
+        print(f"    [ERROR] {e}")
+        return
+    if not result:
+        print("    Sin resultados.")
+        return
+    for name, title, columns in tables:
+        if title:
+            print(f"  {title}:")
+        dgraph_queries.print_rows(result[name], columns)
 
 
 def main():
