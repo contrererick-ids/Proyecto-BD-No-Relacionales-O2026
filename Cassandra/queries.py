@@ -1,5 +1,4 @@
 import argparse
-import datetime
 import sys
 import uuid
 from decimal import Decimal
@@ -7,20 +6,18 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from cassandra.util import Date, datetime_from_uuid1   
+from cassandra.util import datetime_from_uuid1   
 
 from connect import get_cassandra_session   
 
-C1_QUERY = "SELECT * FROM searches_by_user WHERE user_email = ?"
-C2_QUERY = "SELECT * FROM flight_searches_by_user_destination WHERE user_email = ? AND destination = ?"
-C3_QUERY = "SELECT * FROM cancellations_by_user WHERE user_email = ?"
-C4_QUERY = "SELECT * FROM reviews_by_user WHERE user_email = ?"
-C5_QUERY = "SELECT * FROM review_by_hotel WHERE hotel_id = ?"
-C6_QUERY = "SELECT * FROM bookings_by_user_price WHERE user_email = ?"
-C7_QUERY = "SELECT * FROM bookings_by_hotel_price WHERE hotel_id = ?"
-C8_QUERY = "SELECT * FROM hotel_stays_by_user WHERE user_email = ?"
-
-_prepared = {}
+C1_QUERY = "SELECT * FROM searches_by_user WHERE user_email = %s"
+C2_QUERY = "SELECT * FROM flight_searches_by_user_destination WHERE user_email = %s AND destination = %s"
+C3_QUERY = "SELECT * FROM cancellations_by_user WHERE user_email = %s"
+C4_QUERY = "SELECT * FROM reviews_by_user WHERE user_email = %s"
+C5_QUERY = "SELECT * FROM review_by_hotel WHERE hotel_id = %s"
+C6_QUERY = "SELECT * FROM bookings_by_user_price WHERE user_email = %s"
+C7_QUERY = "SELECT * FROM bookings_by_hotel_price WHERE hotel_id = %s"
+C8_QUERY = "SELECT * FROM hotel_stays_by_user WHERE user_email = %s"
 
 
 def to_value(value):
@@ -28,21 +25,12 @@ def to_value(value):
         return datetime_from_uuid1(value).strftime("%Y-%m-%d %H:%M:%S")
     if isinstance(value, Decimal):
         return float(value)
-    if isinstance(value, (Date, datetime.date)):
-        return str(value)
     return value
 
 
 def run_cassandra(session, query, values):
-    key = (id(session), query)
-    if key not in _prepared:
-        _prepared[key] = session.prepare(query)
-    rows = session.execute(_prepared[key], values)
-    result = []
-    for row in rows:
-        data = row._asdict() if hasattr(row, "_asdict") else dict(row)
-        result.append({k: to_value(v) for k, v in data.items()})
-    return result
+    rows = session.execute(query, values)
+    return [{k: to_value(v) for k, v in row._asdict().items()} for row in rows]
 
 
 def c1(session, p):
