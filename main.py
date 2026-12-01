@@ -8,6 +8,7 @@ global users_email_session, que se envia como parametro a cada consulta.
 import sys
 from pymongo.errors import PyMongoError
 from connect import get_mongo_db
+from Cassandra import queries as cassandra_queries
 from Dgraph import queries as dgraph_queries
 from MongoDB import queries_mongodb as mongo_queries
 
@@ -17,7 +18,7 @@ MENU = [
     {
         "title": "Mi actividad de búsqueda",
         "description": "Revisa qué has buscado, cuándo y hacia dónde.",
-        "inputs": ["fecha (para la actividad de un día)", "destino (opcional)"],
+        "inputs": ["destino (para las búsquedas de vuelos)"],
         "queries": [
             ("C1", "Historial de búsquedas del usuario, de la más reciente a la más antigua"),
             ("C2", "Búsquedas de vuelos hacia un destino"),
@@ -50,7 +51,7 @@ MENU = [
     {
         "title": "Hoteles",
         "description": "Descubre hoteles de una ciudad recomendados por tus amigos y consulta su información.",
-        "inputs": ["ciudad", "nombre del hotel elegido"],
+        "inputs": ["ciudad", "nombre del hotel elegido", "id del hotel (para sus reseñas y reservaciones)"],
         "queries": [
             ("D7", "Hoteles de la ciudad recomendados por amigos (calificación de 4 o más)"),
             ("M4", "Información completa del hotel elegido"),
@@ -116,6 +117,7 @@ def ask_session_email():
 # Clientes de las DB
 _dgraph = {"stub": None, "client": None}
 _mongo = {"client": None, "db": None}
+_cassandra = {"cluster": None, "session": None}
 
 def dgraph_client():
     if _dgraph["client"] is None:
@@ -127,11 +129,18 @@ def mongo_db():
         _mongo["client"], _mongo["db"] = get_mongo_db()
     return _mongo["db"]
 
+def cassandra_session():
+    if _cassandra["session"] is None:
+        _cassandra["cluster"], _cassandra["session"] = cassandra_queries.get_cassandra_session(retries=1)
+    return _cassandra["session"]
+
 def close_connections():
     if _dgraph["stub"] is not None:
         _dgraph["stub"].close()
     if _mongo["client"] is not None:
         _mongo["client"].close()
+    if _cassandra["cluster"] is not None:
+        _cassandra["cluster"].shutdown()
 
 
 def print_menu(user_email):
@@ -201,7 +210,24 @@ def run_dgraph_query(key):
 
 
 def run_cassandra_query(key):
-    print("    Esta consulta de Cassandra está por completarse.")
+    try:
+        session = cassandra_session()
+    except Exception as e:
+        print(f"    [ERROR] No se pudo conectar a Cassandra: {e}")
+        print("    ¿Está corriendo el contenedor? Puedes levantarlo con: python connect.py --up")
+        return
+
+    func, needed, columns = cassandra_queries.CASSANDRA[key]
+    params = {"email": users_email_session}
+    for param in needed:
+        if param != "email" and not cassandra_queries.ask(param, params):
+            print("    Consulta cancelada.")
+            return
+    print()
+    try:
+        cassandra_queries.print_rows(func(session, params), columns)
+    except Exception as e:
+        print(f"    [ERROR] {e}")
 
 
 def run_mongo_query(key):
